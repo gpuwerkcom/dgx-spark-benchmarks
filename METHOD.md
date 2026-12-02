@@ -48,3 +48,23 @@ Change the input and output lengths, prompt count and concurrency per the table.
 - Single-request decode is bounded by memory bandwidth divided by the bytes of
   weights read per token: 273 GB/s over about 37 GB for a 70B model at 4-bit
   caps it near 7.4 tok/s; the measured 6.0 is about 80% of that.
+
+## 1 December 2026 chat runs
+
+| | |
+|---|---|
+| Machines | One ASUS GX10 and one NVIDIA DGX Spark (GB10, 128 GB each), one model at a time; the machine is in every row |
+| Engine | vLLM 0.34.1rc1 nightly, container image `vllm/vllm-openai@sha256:3f80650e4049…` (full digest in `run.sh`), NVIDIA driver 580.159.03 |
+| Server flags | `--max-model-len 32768 --max-num-seqs 16 --no-enable-prefix-caching`, `--gpu-memory-utilization` 0.6 to 0.78; per-model flags are in each log's `docker run` line |
+| Prompts | 12 fixed chat prompts (4 code, 4 prose, 2 JSON, 2 reasoning), each with a unique first line. At 16 concurrent, 32 requests per run |
+| Requests | `max_tokens` 512, temperature 0, reasoning left at each model's default, streamed |
+| Runs | Three at each of 1, 4 and 16 concurrent requests, after two warm-up requests |
+
+- `decode_mean_tok_s` is the mean over requests of (completion tokens - 1)
+  divided by the time from first to last token. `decode_code_tok_s` and the
+  others are the same for one prompt type.
+- `total_output_tok_s` is all completion tokens divided by the wall time of the
+  batch. Token counts come from the server's usage field.
+- `build.py` checks that every batch line follows from its per-request lines.
+- Drafting is speculative decoding: MTP (the model's own draft heads) or DSpark.
+- Some models stop before 512 tokens; `generated_tokens` has the actual count.
