@@ -1,0 +1,76 @@
+### 2026-12-03T00:55:57Z start llama.cpp b12931
+NVIDIA GB10, 580.159.03
+NVIDIA_DGX_Spark
+docker.io/nvidia/cuda:13.0.3-devel-ubuntu24.04
+nvidia/cuda@sha256:b7ae301dea2c162444795462ce17a05f6a516e5a75944b57af5b88540a1a2266
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.0.3
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+debconf: delaying package configuration, since apt-utils is not installed
+Note: switching to 'cdaf1d9e8741c7e859ff88ed99d737737d3e2a64'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+commit cdaf1d9e8741c7e859ff88ed99d737737d3e2a64 2026-12-02T10:22:35+02:00
+version: 1.1.0-dev (build 1, commit cdaf1d9)
+built with GNU 13.3.0 for Linux aarch64
+-rw-r--r-- 1 root root 22663387424 Dec  3 01:08 models/Qwen3.6-35B-A3B-UD-Q4_K_M.gguf
+-rw-r--r-- 1 root root 37801097504 Dec  3 01:16 models/Qwen3.6-35B-A3B-Q8_0.gguf
+-rw-r--r-- 1 root root 16564259744 Dec  3 01:21 models/Qwen3.8-27B-UD-Q4_K_M.gguf
+-rw-r--r-- 1 root root 63387346208 Dec  3 01:39 models/gpt-oss-120b-MXFP4.gguf
+-rw-r--r-- 1 root root 849103296 Dec  3 01:39 models/eagle3-gpt-oss-120b-Q8_0.gguf
+c1283d8b80c3e38b2735ddbc9766d3b3126f44d6c484be419d4e101d09a76131  models/Qwen3.6-35B-A3B-Q8_0.gguf
+0b21525e972670ed59e1812e170b27c26355381f0656ecc4e25617ece7dac58b  models/Qwen3.6-35B-A3B-UD-Q4_K_M.gguf
+1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529  models/Qwen3.8-27B-UD-Q4_K_M.gguf
+1f428ef9de7e761a34392253a6371b4a027595ccdafa18212b06d38a8db34b41  models/eagle3-gpt-oss-120b-Q8_0.gguf
+582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d  models/gpt-oss-120b-MXFP4.gguf
+### 2026-12-03T01:40:57Z lcpp-qwen36-q4 np=16 ctx=262144 args=
+Mem:          124610       35969        4302         609       88822       88640
+warmup {'tag': 'w1', 'ptok': 31, 'ctok': 128, 'ttft': 0.3553163129836321, 'e2e': 2.2737902216613293, 'finish': 'length', 'decode': 66.20059927117751} {'tag': 'w2', 'ptok': 34, 'ctok': 128, 'ttft': 0.1095799789763987, 'e2e': 2.0264271767809987, 'finish': 'length', 'decode': 66.2562748800772}
+### 2026-12-03T01:51:30Z done lcpp-qwen36-q4
+### 2026-12-03T01:51:30Z lcpp-qwen36-q4-mtp np=16 ctx=262144 args=--spec-type draft-mtp --spec-draft-n-min 0 --spec-draft-n-max 3 --spec-draft-p-min 0.1
+Mem:          124610       38037        6936         694       84773       86573
+warmup {'tag': 'w1', 'ptok': 33, 'ctok': 128, 'ttft': 0.5606692000292242, 'e2e': 1.8087888318113983, 'finish': 'length', 'decode': 101.75753955458349} {'tag': 'w2', 'ptok': 36, 'ctok': 128, 'ttft': 0.1530148610472679, 'e2e': 1.2759579489938915, 'finish': 'length', 'decode': 113.10212654107458}
+### 2026-12-03T01:59:30Z done lcpp-qwen36-q4-mtp
+### 2026-12-03T01:59:30Z lcpp-gptoss120b np=16 ctx=262144 args=
+Mem:          124610       79603        5189         685       44420       45006
+warmup {'tag': 'w1', 'ptok': 86, 'ctok': 128, 'ttft': 0.6619156850501895, 'e2e': 2.8660838482901454, 'finish': 'length', 'decode': 57.619820275399526} {'tag': 'w2', 'ptok': 89, 'ctok': 128, 'ttft': 0.2345870854333043, 'e2e': 2.444717448204756, 'finish': 'length', 'decode': 57.46496223823437}
+### 2026-12-03T02:16:43Z done lcpp-gptoss120b
+### 2026-12-03T02:16:43Z lcpp-gptoss120b-eagle3 np=16 ctx=262144 args=-md /var/tmp/gwbench/models/eagle3-gpt-oss-120b-Q8_0.gguf --spec-type draft-eagle3 -ngld 99
+Mem:          124610       81924       10821         762       36619       42685
+warmup {'tag': 'w1', 'ptok': 89, 'ctok': 128, 'ttft': 0.7986963908188045, 'e2e': 3.447212787810713, 'finish': 'length', 'decode': 47.95426129691632} {'tag': 'w2', 'ptok': 92, 'ctok': 128, 'ttft': 0.25001243920996785, 'e2e': 2.7802720880135894, 'finish': 'length', 'decode': 50.19554095961297}
+### 2026-12-03T02:36:21Z done lcpp-gptoss120b-eagle3
+### 2026-12-03T02:36:21Z lcpp-qwen38-q4 np=16 ctx=262144 args=
+Mem:          124610       43904        4446         800       81629       80705
+warmup {'tag': 'w1', 'ptok': 73, 'ctok': 128, 'ttft': 0.4643977708183229, 'e2e': 10.774423247668892, 'finish': 'length', 'decode': 12.318227323392833} {'tag': 'w2', 'ptok': 76, 'ctok': 128, 'ttft': 0.34693367732688785, 'e2e': 10.495593344327062, 'finish': 'length', 'decode': 12.514092954201676}
+### 2026-12-03T03:14:36Z done lcpp-qwen38-q4
+### 2026-12-03T03:14:36Z lcpp-qwen36-q8 np=16 ctx=262144 args=
+Mem:          124610       50618        6643         609       72229       73992
+warmup {'tag': 'w1', 'ptok': 31, 'ctok': 128, 'ttft': 0.3735063676722348, 'e2e': 2.5125304497778416, 'finish': 'length', 'decode': 59.374598248891004} {'tag': 'w2', 'ptok': 34, 'ctok': 128, 'ttft': 0.13712948327884078, 'e2e': 2.2762987799942493, 'finish': 'length', 'decode': 59.370188744150454}
+### 2026-12-03T03:27:54Z done lcpp-qwen36-q8
+### 2026-12-03T03:27:54Z ALLDONE

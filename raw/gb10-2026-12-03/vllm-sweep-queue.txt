@@ -1,0 +1,35 @@
+### 2026-12-03T00:51:40Z start vLLM sweep
+NVIDIA GB10, 580.159.03
+NVIDIA_DGX_Spark
+docker.io/vllm/vllm-openai@sha256:3f80650e404965216b36042caca709598d4163342366d86c4247a06541eca81d
+### 2026-12-03T00:57:33Z vllm-qwen36 nvidia/Qwen3.6-35B-A3B-NVFP4@1355db6a0524 util=0.6 args=--kv-cache-dtype fp8 --reasoning-parser qwen3
+{"version":"0.34.1rc1.dev353+g94e09ea83"}
+Mem:          124609       84009        4765         107       40687       40600
+warmup {'tag': 'w1', 'ptok': 30, 'ctok': 128, 'ttft': 0.08031670702621341, 'e2e': 1.6222962448373437, 'finish': 'length', 'decode': 82.36458303831395} {'tag': 'w2', 'ptok': 33, 'ctok': 128, 'ttft': 0.04725614981725812, 'e2e': 1.5921977115795016, 'finish': 'length', 'decode': 82.20600154392295}
+### 2026-12-03T01:20:16Z done vllm-qwen36
+### 2026-12-03T01:20:16Z vllm-qwen36-mtp3 nvidia/Qwen3.6-35B-A3B-NVFP4@1355db6a0524 util=0.6 args=--kv-cache-dtype fp8 --reasoning-parser qwen3 --trust-remote-code --speculative-config {"method":"mtp","num_speculative_tokens":3,"moe_backend":"triton"}
+{"version":"0.34.1rc1.dev353+g94e09ea83"}
+Mem:          124609       84984        4784         107       40578       39625
+warmup {'tag': 'w1', 'ptok': 33, 'ctok': 128, 'ttft': 0.06601480022072792, 'e2e': 0.9973487942479551, 'finish': 'length', 'decode': 136.4197350009569} {'tag': 'w2', 'ptok': 36, 'ctok': 128, 'ttft': 0.06947374204173684, 'e2e': 1.0036087590269744, 'finish': 'length', 'decode': 135.96857737102954}
+### 2026-12-03T01:32:13Z done vllm-qwen36-mtp3
+### 2026-12-03T01:32:13Z vllm-gptoss120b openai/gpt-oss-120b@b5c939de8f75 util=0.72 args=
+{"version":"0.34.1rc1.dev353+g94e09ea83"}
+Mem:          124609       97405        7684          83       23443       27204
+warmup {'tag': 'w1', 'ptok': 87, 'ctok': 128, 'ttft': 0.5794134926982224, 'e2e': 4.223624835722148, 'finish': 'length', 'decode': 34.850617648801894} {'tag': 'w2', 'ptok': 90, 'ctok': 128, 'ttft': 0.2799046621657908, 'e2e': 3.9105947092175484, 'finish': 'length', 'decode': 34.98034689355019}
+### 2026-12-03T02:26:33Z done vllm-gptoss120b
+### 2026-12-03T02:26:33Z vllm-gptoss20b openai/gpt-oss-20b@6cee5e81ee83 util=0.6 args=
+{"version":"0.34.1rc1.dev353+g94e09ea83"}
+Mem:          124609       85628        4213          83       40313       38981
+warmup {'tag': 'w1', 'ptok': 87, 'ctok': 128, 'ttft': 0.4387172260321677, 'e2e': 3.02244581701234, 'finish': 'length', 'decode': 49.15536927523286} {'tag': 'w2', 'ptok': 90, 'ctok': 128, 'ttft': 0.129556096624583, 'e2e': 2.709115015808493, 'finish': 'length', 'decode': 49.234210183158474}
+### 2026-12-03T02:47:56Z done vllm-gptoss20b
+### 2026-12-03T02:47:56Z vllm-qwen38-mtp3 nvidia/Qwen3.8-27B-NVFP4@482ca0f38322 util=0.6 args=--kv-cache-dtype fp8 --reasoning-parser qwen3 --speculative-config {"method":"mtp","num_speculative_tokens":3}
+{"version":"0.34.1rc1.dev353+g94e09ea83"}
+Mem:          124609       86210        5096         107       39999       38399
+warmup {'tag': 'w1', 'ptok': 75, 'ctok': 128, 'ttft': 0.1284453859552741, 'e2e': 4.306054633110762, 'finish': 'length', 'decode': 30.40142094253019} {'tag': 'w2', 'ptok': 78, 'ctok': 128, 'ttft': 0.20411496795713902, 'e2e': 4.7133018472231925, 'finish': 'length', 'decode': 28.165183949642437}
+### 2026-12-03T03:27:04Z done vllm-qwen38-mtp3
+### 2026-12-03T03:27:04Z vllm-qwen38 nvidia/Qwen3.8-27B-NVFP4@482ca0f38322 util=0.6 args=--kv-cache-dtype fp8 --reasoning-parser qwen3
+{"version":"0.34.1rc1.dev353+g94e09ea83"}
+Mem:          124609       85912        4606         107       40295       38697
+warmup {'tag': 'w1', 'ptok': 72, 'ctok': 128, 'ttft': 0.12510387785732746, 'e2e': 10.38528990605846, 'finish': 'length', 'decode': 12.37808265470731} {'tag': 'w2', 'ptok': 75, 'ctok': 128, 'ttft': 0.10403470927849412, 'e2e': 10.388423782307655, 'finish': 'length', 'decode': 12.34890075626376}
+### 2026-12-03T04:14:55Z done vllm-qwen38
+### 2026-12-03T04:14:55Z ALLDONE

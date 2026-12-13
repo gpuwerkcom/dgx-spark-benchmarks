@@ -1,0 +1,65 @@
+### 2026-12-03T05:55:20Z start
+NVIDIA GB10, 580.159.03
+NVIDIA_DGX_Spark
+docker.io/nvidia/cuda:13.0.3-devel-ubuntu24.04
+nvidia/cuda@sha256:b7ae301dea2c162444795462ce17a05f6a516e5a75944b57af5b88540a1a2266
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.0.3
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+debconf: delaying package configuration, since apt-utils is not installed
+Note: switching to 'f70247610e588c7f843349f769c9a6fe7f683695'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+commit f70247610e588c7f843349f769c9a6fe7f683695 2026-11-25T17:34:54-08:00
+version: 0.7.0-dev (build 1, commit f702476)
+built with GNU 13.3.0 for Linux aarch64
+-rw-r--r-- 1 root root 6232818944 Dec  3 06:01 models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf
+-rw-r--r-- 1 root root 3803452480 Dec  3 06:02 models/Bonsai-27B-Q1_0.gguf
+17ef842e47450caeb8eaa3ebfbbab5d2f2278b62b79be107985fb69a2f819aa0  models/Bonsai-27B-Q1_0.gguf
+e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431  models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf
+### llama-bench Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B PTQ1_0 - 1.75 bpw ternary (group 128) |   5.79 GiB |    27.32 B | CUDA       |  99 |   1 |           pp512 |      1299.37 ± 11.90 |
+| qwen35 27B PTQ1_0 - 1.75 bpw ternary (group 128) |   5.79 GiB |    27.32 B | CUDA       |  99 |   1 |           tg128 |         36.84 ± 0.02 |
+### llama-bench Bonsai-27B-Q1_0.gguf
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q1_0                |   3.53 GiB |    26.90 B | CUDA       |  99 |   1 |           pp512 |       1264.87 ± 7.48 |
+| qwen35 27B Q1_0                |   3.53 GiB |    26.90 B | CUDA       |  99 |   1 |           tg128 |         52.37 ± 0.05 |
+### 2026-12-03T06:02:56Z bonsai25-mtp np=16 ctx=262144 args=--spec-type draft-mtp --spec-draft-n-min 0 --spec-draft-n-max 3 --spec-draft-p-min 0.1
+warmup {'tag': 'w1', 'ptok': 71, 'ctok': 128, 'ttft': 0.6785355280153453, 'e2e': 2.686228176113218, 'finish': 'length', 'decode': 63.260596381579525} {'tag': 'w2', 'ptok': 74, 'ctok': 128, 'ttft': 0.24417135398834944, 'e2e': 2.282073638867587, 'finish': 'length', 'decode': 62.321928680764735}
+### 2026-12-03T06:16:47Z done bonsai25-mtp
+### 2026-12-03T06:16:47Z bonsai25-plain np=16 ctx=262144 args=
+warmup {'tag': 'w1', 'ptok': 71, 'ctok': 128, 'ttft': 0.44154273299500346, 'e2e': 3.9489692952483892, 'finish': 'length', 'decode': 36.210740401184886} {'tag': 'w2', 'ptok': 74, 'ctok': 128, 'ttft': 0.22464694175869226, 'e2e': 3.7275468558073044, 'finish': 'length', 'decode': 36.25620850411308}
+### 2026-12-03T06:34:25Z done bonsai25-plain
+### 2026-12-03T06:34:25Z bonsai1-plain np=16 ctx=262144 args=
+warmup {'tag': 'w1', 'ptok': 28, 'ctok': 128, 'ttft': 0.12827096693217754, 'e2e': 2.593963755760342, 'finish': 'length', 'decode': 51.50803313093534} {'tag': 'w2', 'ptok': 31, 'ctok': 128, 'ttft': 0.14630917506292462, 'e2e': 2.6049729231745005, 'finish': 'length', 'decode': 51.65504950724632}
+### 2026-12-03T06:48:16Z done bonsai1-plain
+### 2026-12-03T06:48:16Z ALLDONE

@@ -32,9 +32,28 @@ unified memory), parsed into two tables:
   November 2026.
 - **`chat_runs`** (108 rows): the same 12 chat prompts against 8 models on
   1 December 2026; three were run with and without drafting.
+- **`raw/gb10-2026-12-03/`, `raw/gb10-2026-12-04/`, `raw/gb10-2026-12-06/`**:
+  vLLM load sweeps up to 64 concurrent requests, `llama.cpp` vs vLLM
+  comparisons, `Qwen4-35B-A3B`, `Ternary Bonsai 2.5 27B`, ConnectX-7 QSFP link
+  test, and a 5-machine GB10 clock check.
 
 The two tables use different scripts, prompts and vLLM builds. Do not compare a
 row in one with a row in the other.
+
+## 3 to 6 December 2026: load sweeps, llama.cpp vs vLLM, Qwen4 and hardware checks
+
+Raw logs and scripts from 3, 4 and 6 December 2026 on rented GPUwerk DGX Sparks:
+
+| Date | Model / test | Engine & setup | Headline result | Raw log |
+|---|---|---|---|---|
+| 3 Dec 2026 | Qwen3.6-35B-A3B | vLLM 0.34.1rc1, NVFP4 + MTP (3) | 120.0 tok/s (1 user); 20+ tok/s per request up to 32 concurrent | `raw/gb10-2026-12-03/vllm-qwen36-mtp3.txt` |
+| 3 Dec 2026 | gpt-oss-20b | vLLM 0.34.1rc1, MXFP4 | 797 tok/s total output at 64 concurrent | `raw/gb10-2026-12-03/vllm-gptoss20b.txt` |
+| 3 Dec 2026 | gpt-oss-120b | llama.cpp b12931 vs vLLM 0.34.1rc1 | 55.3 tok/s (llama.cpp) vs 34.9 tok/s (vLLM) for 1 user | `raw/gb10-2026-12-03/lcpp-gptoss120b.txt` |
+| 3 Dec 2026 | Ternary Bonsai 2.5 27B | PrismML llama.cpp fork + MTP | 61.3 tok/s for 1 user (6.2 GB weights) | `raw/gb10-2026-12-03/bonsai25-mtp.txt` |
+| 4 Dec 2026 | Qwen4-35B-A3B | llama.cpp v1.1.1, Q4 + MTP | 65.8 tok/s for 1 user | `raw/gb10-2026-12-04/lcpp-qwen4-q4-mtp.txt` |
+| 6 Dec 2026 | Qwen4-35B-A3B | llama.cpp Q4_K_M + MTP; vLLM FP8 + MTP | 64.4 tok/s (llama.cpp, 1 user); 261.8 tok/s total at 32 users (vLLM FP8) | `raw/gb10-2026-12-06/qwen4-vllm-fp8-mtp3.txt` |
+| 6 Dec 2026 | ConnectX-7 200 GbE link | Two linked Sparks (QSFP) | Raw link test log | `raw/gb10-2026-12-06/qsfp-link-test.txt` |
+| 6 Dec 2026 | GB10 clock check | Five GB10 machines | Sustained clock log | `raw/gb10-2026-12-06/gb10-clock-check.txt` |
 
 ## 1 December 2026: 8 models, same prompts
 
@@ -90,6 +109,8 @@ Every figure in this section is a row in `data/runs.csv` and a block in `raw/`.
 | `raw/gb10-2026-12-01/` | The 1 December logs: server command, batch results, per-request results, and power, clock and temperature every 2 s. The two failed starts are short logs |
 | `data/chat_runs.csv`, `data/chat_runs.jsonl` | One row per batch: model, weights and revision, precision, drafting, machine, concurrency, run, throughput, decode speed by prompt type, time to first token |
 | `scripts/gb10-2026-12-01/` | `bench.py` (the prompts and the client) and `run.sh` (the server launch) |
+| `raw/gb10-2026-12-03/`, `raw/gb10-2026-12-04/`, `raw/gb10-2026-12-06/` | Load sweeps up to 64 concurrent requests, llama.cpp vs vLLM runs, Qwen4-35B-A3B, Bonsai 2.5 27B, ConnectX-7 link test, and GB10 clock check |
+| `scripts/gb10-2026-12-03/`, `scripts/gb10-2026-12-04/`, `scripts/gb10-2026-12-06/` | Harness and launch scripts for the 3–6 December 2026 runs |
 | `build.py` | Regenerates `data/` from `raw/` (Python standard library only). `python3 build.py --check` fails if they differ |
 | `METHOD.md` | How the runs were made and how to repeat them |
 | `LICENSE` | CC BY 4.0 |
