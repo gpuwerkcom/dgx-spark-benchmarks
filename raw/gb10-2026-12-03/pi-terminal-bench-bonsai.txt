@@ -1,0 +1,31 @@
+Terminal-Bench 2.1 rev 3e235dff6880252a587fa479c09bcb1e16edf2eb, Harbor 0.27.0, Pi 1.7.0, 3 December 2026.
+Model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF, file Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf (rev 28a7093c), PrismML llama.cpp prism-b12232-f702476, MTP on.
+Arms: nothink = thinking off, temperature 0.8 (as the Qwen3.8 arms of 1 December); think = the model default (thinking on), temperature 0.8.
+One server per arm, two slots each, both arms at the same time on one DGX Spark. Same 12 tasks and agent flags as 1 December.
+reward 1 = all verifier tests passed. agent_s = agent wall time in seconds. Tokens as reported by Harbor.
+
+task,arm,reward,exception,agent_s,input_tokens,output_tokens
+adaptive-rejection-sampler,nothink,0.0,AgentTimeoutError,1197,462108,25368
+build-pmars,nothink,1.0,,511,1014179,6331
+extract-elf,nothink,0.0,AgentTimeoutError,1197,874850,19926
+gcode-to-text,nothink,0.0,,268,1000676,1764
+headless-terminal,nothink,1.0,AgentTimeoutError,1197,1588338,21244
+hf-model-inference,nothink,1.0,,111,21263,1495
+password-recovery,nothink,0.0,AgentTimeoutError,1197,2602233,15670
+pytorch-model-recovery,nothink,0.0,AgentTimeoutError,1197,971840,16057
+regex-log,nothink,0.0,,831,12744,15700
+sparql-university,nothink,0.0,AgentTimeoutError,1197,2259596,19239
+sqlite-db-truncate,nothink,1.0,,535,64605,9349
+vulnerable-secret,nothink,1.0,,386,213982,5727
+adaptive-rejection-sampler,think,0.0,,724,2146,16384
+build-pmars,think,0.0,,529,266913,8528
+extract-elf,think,0.0,AgentTimeoutError,1197,119579,16370
+gcode-to-text,think,0.0,AgentTimeoutError,1197,95771,4736
+headless-terminal,think,1.0,AgentTimeoutError,1197,240508,20666
+hf-model-inference,think,1.0,,288,65568,5413
+password-recovery,think,1.0,,1073,546025,20194
+pytorch-model-recovery,think,0.0,AgentTimeoutError,1197,37896,10961
+regex-log,think,0.0,,971,1797,16384
+sparql-university,think,0.0,AgentTimeoutError,1197,654512,22350
+sqlite-db-truncate,think,0.0,AgentTimeoutError,1197,23358,12518
+vulnerable-secret,think,1.0,,361,175436,19974

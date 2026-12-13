@@ -1,0 +1,7 @@
+# llama-bench on one DGX Spark, llama.cpp v1.1.1 (commit 1579b02), 4 December 2026
+# command: llama-bench -m Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 99 -fa 1 -p 512,4096 -n 128 -r 3
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen4exp 35B.A3B Q4_K - Medium |  33.74 GiB |    56.38 B | CUDA       |  99 |   1 |           pp512 |      2313.20 ± 17.10 |
+| qwen4exp 35B.A3B Q4_K - Medium |  33.74 GiB |    56.38 B | CUDA       |  99 |   1 |          pp4096 |       2366.65 ± 2.92 |
+| qwen4exp 35B.A3B Q4_K - Medium |  33.74 GiB |    56.38 B | CUDA       |  99 |   1 |           tg128 |         46.99 ± 0.01 |

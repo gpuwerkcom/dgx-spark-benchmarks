@@ -1,0 +1,144 @@
+# GB10 clock check, 6 December 2026. Five DGX Sparks on the GPUwerk platform, nothing else on the GPU.
+# Per machine: firmware versions (dmidecode -t 45), kernel RTC options, time sync daemons, whether the hardware
+# clock (rtc0) advances, uptime, idle GPU state, then clockcheck.py: 45 s of bf16 8192^3 matmuls in PyTorch with
+# nvidia-smi sampled once a second. Output JSON: tflops, median/min SM clock (MHz), median/max power (W),
+# max temperature, active clock event reasons. Machines B to E also: count of 'insufficient power' and AER fatal
+# lines in dmesg. Script: clockcheck.py.txt in this folder; facts.sh below.
+
+=================== Machine A (NVIDIA DGX Spark)
+### 2026-12-06T20:29:52Z facts
+NVIDIA_DGX_Spark
+5.36_0ACUM027
+Firmware Component Name: SoCFSVN	Firmware Version: SoC_Flash_SVN-1.0.0
+Firmware ID: Not Specified	Firmware Component Name: SoCDSVN
+Firmware Version: SoC_Driver_SVN-1.0.0	Firmware ID: Not Specified
+Firmware Component Name: FLASH	Firmware Version: SBP:R:2.155.11
+Firmware ID: Not Specified	Firmware Component Name: UEFI
+Firmware Version: R:1.110.13	Firmware ID: Not Specified
+Firmware Component Name: EC Firmware	Firmware Version: 3.5.8
+Firmware ID: Not Specified	Firmware Component Name: PD Firmware
+Firmware Version: PD0 FW1: 5.22, FW2: 5.0	Firmware ID: Not Specified
+Firmware Component Name: PD Firmware	Firmware Version: PD1 FW1: 5.22, FW2: 5.0
+Firmware ID: Not Specified	
+DGX_SWBUILD_DATE="2026-03-23-18-44-19"
+6.17.0-1022-nvidia
+580.159.03, 9A.0B.2D.00.00
+CONFIG_RTC_SYSTOHC=y
+CONFIG_RTC_SYSTOHC_DEVICE="rtc0"
+CONFIG_RTC_DRV_EFI=y
+systemd-timesyncd=active chrony=inactive chronyd=inactive ptp4l=inactive phc2sys=inactive 
+rtcsync: not set (or chrony absent)
+rtc0 advanced 5 s in 5 s
+up 4 weeks, 1 day, 8 hours, 2 minutes
+208 MHz, 4.09 W, 43, 0 %
+{"tflops": 96.8, "seconds": 45.2, "matmuls": 3980, "mhz_median": 2249.0, "mhz_min": 2203.0, "w_median": 91.5, "w_max": 95.42, "temp_max": 76.0, "reasons": ["0x0000000000000000"], "samples": 44, "torch": "2.13.0+cu130"}
+
+=================== Machine B (Lenovo ThinkStation PGX)
+### 2026-12-06T20:46:37Z facts
+30KL0002GF
+S0QKT0EA
+Firmware Component Name: FLASH	Firmware Version: SBP:R:2.155.11
+Firmware Version: OEM_UEFI_2.0.14	Firmware ID: Not Specified
+Firmware Component Name: EC Firmware	Firmware Version: 3.5.8
+Firmware Version: PD0 FW1: 5.22, FW2: 5.0	Firmware ID: Not Specified
+Firmware Component Name: PD Firmware	Firmware Version: PD1 FW1: 5.22, FW2: 5.0
+DGX_SWBUILD_DATE="2026-03-23-18-44-19"
+6.17.0-1022-nvidia
+580.159.03, 9A.0B.2D.00.00
+CONFIG_RTC_SYSTOHC=y
+CONFIG_RTC_SYSTOHC_DEVICE="rtc0"
+CONFIG_RTC_DRV_EFI=y
+systemd-timesyncd=active chrony=inactive chronyd=inactive ptp4l=inactive phc2sys=inactive 
+rtcsync: not set (or chrony absent)
+rtc0 advanced 5 s in 5 s
+up 5 days, 5 hours, 1 minute
+208 MHz, 3.08 W, 39, 0 %
+{"tflops": 96.7, "seconds": 45.0, "matmuls": 3960, "mhz_median": 2252.0, "mhz_min": 2190.0, "w_median": 90.7, "w_max": 94.71, "temp_max": 74.0, "reasons": ["0x0000000000000000"], "samples": 44, "torch": "2.13.0+cu130"}
+dmesg 27W: 0, AER fatal: 0
+=================== Machine C (ASUS Ascent GX10)
+### 2026-12-06T20:47:36Z facts
+GX10
+GX10DGX.0106.2026.0707.0731
+Firmware Component Name: FLASH	Firmware Version: SBP:R:2.155.14
+Firmware Version: ASUS_UEFI_0106	Firmware ID: Not Specified
+Firmware Component Name: EC Firmware	Firmware Version: 3.5.11
+Firmware Version: PD0 FW1: 5.22, FW2: 5.22	Firmware ID: Not Specified
+Firmware Component Name: PD Firmware	Firmware Version: PD1 FW1: 5.22, FW2: 5.22
+DGX_SWBUILD_DATE="2026-03-23-18-44-19"
+6.17.0-1022-nvidia
+580.159.03, 9A.0B.2D.00.00
+CONFIG_RTC_SYSTOHC=y
+CONFIG_RTC_SYSTOHC_DEVICE="rtc0"
+CONFIG_RTC_DRV_EFI=y
+systemd-timesyncd=active chrony=inactive chronyd=inactive ptp4l=inactive phc2sys=inactive 
+rtcsync: not set (or chrony absent)
+rtc0 advanced 5 s in 5 s
+up 5 days, 4 hours, 22 minutes
+208 MHz, 3.83 W, 42, 0 %
+{"tflops": 96.6, "seconds": 45.1, "matmuls": 3960, "mhz_median": 2271.5, "mhz_min": 2216.0, "w_median": 92.7, "w_max": 95.67, "temp_max": 74.0, "reasons": ["0x0000000000000000"], "samples": 44, "torch": "2.13.0+cu130"}
+dmesg 27W: 0, AER fatal: 0
+=================== Machine D (NVIDIA DGX Spark)
+### 2026-12-06T20:48:42Z facts
+NVIDIA_DGX_Spark
+5.36_0ACUM018
+Firmware Component Name: FLASH	Firmware Version: SBP:R:2.155.11
+Firmware Version: R:1.110.13	Firmware ID: Not Specified
+Firmware Component Name: EC Firmware	Firmware Version: 3.5.8
+Firmware Version: PD0 FW1: 5.22, FW2: 4.10	Firmware ID: Not Specified
+Firmware Component Name: PD Firmware	Firmware Version: PD1 FW1: 5.22, FW2: 4.10
+DGX_SWBUILD_DATE="2026-03-23-18-44-19"
+6.17.0-1022-nvidia
+580.159.03, 9A.0B.2D.00.00
+CONFIG_RTC_SYSTOHC=y
+CONFIG_RTC_SYSTOHC_DEVICE="rtc0"
+CONFIG_RTC_DRV_EFI=y
+systemd-timesyncd=active chrony=inactive chronyd=inactive ptp4l=inactive phc2sys=inactive 
+rtcsync: not set (or chrony absent)
+rtc0 advanced 5 s in 5 s
+up 1 week, 2 days, 12 minutes
+208 MHz, 5.11 W, 47, 0 %
+{"tflops": 95.2, "seconds": 45.0, "matmuls": 3900, "mhz_median": 2184.0, "mhz_min": 2132.0, "w_median": 89.7, "w_max": 94.06, "temp_max": 81.0, "reasons": ["0x0000000000000000"], "samples": 43, "torch": "2.13.0+cu130"}
+dmesg 27W: 0, AER fatal: 0
+=================== Machine E (NVIDIA DGX Spark)
+### 2026-12-06T20:49:47Z facts
+NVIDIA_DGX_Spark
+5.36_0ACUM018
+Firmware Component Name: FLASH	Firmware Version: SBP:R:2.155.11
+Firmware Version: R:1.110.13	Firmware ID: Not Specified
+Firmware Component Name: EC Firmware	Firmware Version: 3.5.8
+Firmware Version: PD0 FW1: 5.0, FW2: 5.22	Firmware ID: Not Specified
+Firmware Component Name: PD Firmware	Firmware Version: PD1 FW1: 5.0, FW2: 5.22
+DGX_SWBUILD_DATE="2026-03-23-18-44-19"
+6.17.0-1022-nvidia
+580.159.03, 9A.0B.2D.00.00
+CONFIG_RTC_SYSTOHC=y
+CONFIG_RTC_SYSTOHC_DEVICE="rtc0"
+CONFIG_RTC_DRV_EFI=y
+systemd-timesyncd=active chrony=inactive chronyd=inactive ptp4l=inactive phc2sys=inactive 
+rtcsync: not set (or chrony absent)
+rtc0 advanced 5 s in 5 s
+up 5 days, 22 hours, 32 minutes
+208 MHz, 4.14 W, 45, 0 %
+{"tflops": 94.1, "seconds": 45.1, "matmuls": 3860, "mhz_median": 2145.0, "mhz_min": 2099.0, "w_median": 90.7, "w_max": 94.64, "temp_max": 79.0, "reasons": ["0x0000000000000000"], "samples": 44, "torch": "2.13.0+cu130"}
+dmesg 27W: 0, AER fatal: 0
+
+## facts.sh
+#!/bin/bash
+# facts.sh: read-only facts for the clock article. Firmware versions, kernel RTC options, time sync,
+# whether the hardware clock is ticking (the EC-latch symptom), then the 45 s clock check.
+# Usage: facts.sh IMAGE   (an image on the node that has python3 + torch)
+IMG=$1; W=/var/tmp/gwbench; mkdir -p $W/out; cd $W
+{
+echo "### $(date -u +%FT%TZ) facts"
+cat /sys/class/dmi/id/product_name; cat /sys/class/dmi/id/bios_version
+dmidecode -t 45 2>/dev/null | grep -A2 -E "UEFI|EC|PD|FLASH|SoC" | grep -E "Name|Version|Firmware" | sed 's/^\s*//' | paste - - | head -12
+grep -E "DGX_SWBUILD_DATE|DGX_OTA_VERSION" /etc/dgx-release | tail -2; uname -r
+nvidia-smi --query-gpu=driver_version,vbios_version --format=csv,noheader
+grep -E "^CONFIG_RTC_SYSTOHC=|^CONFIG_RTC_DRV_EFI=|^CONFIG_RTC_SYSTOHC_DEVICE=" /boot/config-$(uname -r)
+for s in systemd-timesyncd chrony chronyd ptp4l phc2sys; do printf '%s=%s ' $s "$(systemctl is-active $s 2>/dev/null)"; done; echo
+grep -sE "^\s*rtcsync" /etc/chrony/chrony.conf /etc/chrony.conf || echo "rtcsync: not set (or chrony absent)"
+r1=$(cat /sys/class/rtc/rtc0/since_epoch); sleep 5; r2=$(cat /sys/class/rtc/rtc0/since_epoch); echo "rtc0 advanced $((r2-r1)) s in 5 s"
+uptime -p
+nvidia-smi --query-gpu=clocks.sm,power.draw,temperature.gpu,utilization.gpu --format=csv,noheader
+docker run --rm --gpus all --entrypoint python3 -v $W:$W $IMG $W/clockcheck.py 45
+} 2>&1 | tee -a out/facts.log

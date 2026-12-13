@@ -1,0 +1,226 @@
+### 2026-12-06T20:31:32Z start Qwen4
+NVIDIA GB10, 580.159.03
+NVIDIA_DGX_Spark
+docker.io/vllm/vllm-openai:qwen4
+vllm/vllm-openai@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286 arm64
+57G	/var/tmp/gwbench/models/qwen4-fp8
+-rw-r--r-- 1 root root 10948032 Dec  6 20:44 models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf
+-rw-r--r-- 1 root root 27989660224 Dec  6 20:52 models/Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf
+-rw-r--r-- 1 root root 4897230240 Dec  6 20:54 models/Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf
+-rw-r--r-- 1 root root 2006806176 Dec  6 20:54 models/mtp-Qwen4-35B-A3B-Q8_0.gguf
+3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c  models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf
+5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634  models/Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf
+70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7  models/Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf
+665a2bdff3350c3fece326cb27c93d181ef1a24eeaf7490cc07b9127714ab0e4  models/mtp-Qwen4-35B-A3B-Q8_0.gguf
+### 2026-12-06T20:55:08Z vllm-qwen4-fp8-mtp3 args=--speculative-config {"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}
+{"version":"0.1.dev26393+gf247de72b","rust_frontend_version":"0.1.dev26393+gf247de72b"}
+Mem:          124610      101829        3165       32859       56010       22780
+[N/A]
+warmup {'tag': 'w1', 'ptok': 47, 'ctok': 128, 'ttft': 0.17333814222365618, 'e2e': 3.09652655525133, 'finish': 'length', 'decode': 43.446818566111425} {'tag': 'w2', 'ptok': 50, 'ctok': 128, 'ttft': 0.1911285249516368, 'e2e': 3.122863289900124, 'finish': 'length', 'decode': 43.3200050613406}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 1, "run": 1, "n": 12, "failed": 0, "wall_s": 163.04, "ctok": 6144, "agg_tok_s": 37.7, "decode_mean": 38.6, "ttft_median_ms": 194, "decode_code": 39.4, "decode_prose": 34.9, "decode_json": 37.7, "decode_reason": 45.1}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 1, "run": 2, "n": 12, "failed": 0, "wall_s": 165.71, "ctok": 6144, "agg_tok_s": 37.1, "decode_mean": 37.9, "ttft_median_ms": 194, "decode_code": 37.9, "decode_prose": 34.4, "decode_json": 39.0, "decode_reason": 43.5}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 4, "run": 1, "n": 12, "failed": 0, "wall_s": 72.77, "ctok": 6144, "agg_tok_s": 84.4, "decode_mean": 21.9, "ttft_median_ms": 375, "decode_code": 22.4, "decode_prose": 20.2, "decode_json": 21.2, "decode_reason": 25.2}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 4, "run": 2, "n": 12, "failed": 0, "wall_s": 72.62, "ctok": 6144, "agg_tok_s": 84.6, "decode_mean": 22.1, "ttft_median_ms": 376, "decode_code": 22.3, "decode_prose": 20.9, "decode_json": 20.8, "decode_reason": 25.4}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 16, "run": 1, "n": 32, "failed": 0, "wall_s": 98.41, "ctok": 16384, "agg_tok_s": 166.5, "decode_mean": 11.3, "ttft_median_ms": 553, "decode_code": 11.3, "decode_prose": 10.2, "decode_json": 11.1, "decode_reason": 13.1}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 16, "run": 2, "n": 32, "failed": 0, "wall_s": 95.21, "ctok": 16384, "agg_tok_s": 172.1, "decode_mean": 11.4, "ttft_median_ms": 587, "decode_code": 11.3, "decode_prose": 10.7, "decode_json": 11.3, "decode_reason": 13.4}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 32, "run": 1, "n": 64, "failed": 0, "wall_s": 124.87, "ctok": 32768, "agg_tok_s": 262.4, "decode_mean": 8.8, "ttft_median_ms": 906, "decode_code": 8.8, "decode_prose": 8.2, "decode_json": 8.6, "decode_reason": 10.4}
+{"label": "vllm-qwen4-fp8-mtp3", "conc": 32, "run": 2, "n": 64, "failed": 0, "wall_s": 125.44, "ctok": 32768, "agg_tok_s": 261.2, "decode_mean": 8.8, "ttft_median_ms": 825, "decode_code": 9.0, "decode_prose": 8.1, "decode_json": 8.5, "decode_reason": 10.3}
+### 2026-12-06T21:13:45Z done vllm-qwen4-fp8-mtp3
+### 2026-12-06T21:13:45Z vllm-qwen4-fp8 args=
+{"version":"0.1.dev26393+gf247de72b","rust_frontend_version":"0.1.dev26393+gf247de72b"}
+Mem:          124610      101770        2034       32859       57188       22839
+[N/A]
+warmup {'tag': 'w1', 'ptok': 44, 'ctok': 128, 'ttft': 0.17460237722843885, 'e2e': 4.244016447104514, 'finish': 'length', 'decode': 31.20896471244043} {'tag': 'w2', 'ptok': 47, 'ctok': 128, 'ttft': 0.13132198294624686, 'e2e': 4.219397239852697, 'finish': 'length', 'decode': 31.06629575326614}
+{"label": "vllm-qwen4-fp8", "conc": 1, "run": 1, "n": 12, "failed": 0, "wall_s": 199.89, "ctok": 6144, "agg_tok_s": 30.7, "decode_mean": 31.0, "ttft_median_ms": 151, "decode_code": 31.0, "decode_prose": 31.0, "decode_json": 31.0, "decode_reason": 31.0}
+{"label": "vllm-qwen4-fp8", "conc": 1, "run": 2, "n": 12, "failed": 0, "wall_s": 199.89, "ctok": 6144, "agg_tok_s": 30.7, "decode_mean": 31.0, "ttft_median_ms": 148, "decode_code": 31.0, "decode_prose": 31.0, "decode_json": 31.0, "decode_reason": 31.0}
+{"label": "vllm-qwen4-fp8", "conc": 4, "run": 1, "n": 12, "failed": 0, "wall_s": 75.22, "ctok": 6144, "agg_tok_s": 81.7, "decode_mean": 20.7, "ttft_median_ms": 369, "decode_code": 21.1, "decode_prose": 20.8, "decode_json": 20.2, "decode_reason": 20.3}
+{"label": "vllm-qwen4-fp8", "conc": 4, "run": 2, "n": 12, "failed": 0, "wall_s": 75.16, "ctok": 6144, "agg_tok_s": 81.7, "decode_mean": 20.6, "ttft_median_ms": 211, "decode_code": 21.0, "decode_prose": 20.7, "decode_json": 20.1, "decode_reason": 20.2}
+{"label": "vllm-qwen4-fp8", "conc": 16, "run": 1, "n": 32, "failed": 0, "wall_s": 109.77, "ctok": 16384, "agg_tok_s": 149.3, "decode_mean": 9.4, "ttft_median_ms": 538, "decode_code": 9.4, "decode_prose": 9.4, "decode_json": 9.4, "decode_reason": 9.4}
+{"label": "vllm-qwen4-fp8", "conc": 16, "run": 2, "n": 32, "failed": 0, "wall_s": 109.47, "ctok": 16384, "agg_tok_s": 149.7, "decode_mean": 9.4, "ttft_median_ms": 514, "decode_code": 9.4, "decode_prose": 9.4, "decode_json": 9.4, "decode_reason": 9.4}
+{"label": "vllm-qwen4-fp8", "conc": 32, "run": 1, "n": 64, "failed": 0, "wall_s": 157.8, "ctok": 32768, "agg_tok_s": 207.7, "decode_mean": 6.5, "ttft_median_ms": 807, "decode_code": 6.5, "decode_prose": 6.5, "decode_json": 6.5, "decode_reason": 6.5}
+{"label": "vllm-qwen4-fp8", "conc": 32, "run": 2, "n": 64, "failed": 0, "wall_s": 158.45, "ctok": 32768, "agg_tok_s": 206.8, "decode_mean": 6.5, "ttft_median_ms": 801, "decode_code": 6.5, "decode_prose": 6.5, "decode_json": 6.5, "decode_reason": 6.5}
+### 2026-12-06T21:34:19Z done vllm-qwen4-fp8
+### 2026-12-06T21:34:19Z vllm-qwen4-fp8-mtp3-nothink args=--speculative-config {"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}
+{"version":"0.1.dev26393+gf247de72b","rust_frontend_version":"0.1.dev26393+gf247de72b"}
+Mem:          124610      101782        3153       32859       56050       22827
+[N/A]
+warmup {'tag': 'w1', 'ptok': 50, 'ctok': 128, 'ttft': 0.17817286401987076, 'e2e': 2.4678452401421964, 'finish': 'length', 'decode': 55.46823021938249} {'tag': 'w2', 'ptok': 53, 'ctok': 128, 'ttft': 0.14606861397624016, 'e2e': 2.8763447678647935, 'finish': 'length', 'decode': 46.51649236922696}
+{"label": "vllm-qwen4-fp8-mtp3-nothink", "conc": 1, "run": 1, "n": 12, "failed": 0, "wall_s": 156.67, "ctok": 6045, "agg_tok_s": 38.6, "decode_mean": 40.2, "ttft_median_ms": 197, "decode_code": 42.7, "decode_prose": 32.9, "decode_json": 44.8, "decode_reason": 45.2}
+{"label": "vllm-qwen4-fp8-mtp3-nothink", "conc": 1, "run": 2, "n": 12, "failed": 0, "wall_s": 159.01, "ctok": 6055, "agg_tok_s": 38.1, "decode_mean": 39.5, "ttft_median_ms": 218, "decode_code": 42.0, "decode_prose": 33.0, "decode_json": 43.3, "decode_reason": 43.7}
+{"label": "vllm-qwen4-fp8-mtp3-nothink", "conc": 4, "run": 1, "n": 12, "failed": 0, "wall_s": 70.39, "ctok": 6022, "agg_tok_s": 85.6, "decode_mean": 23.1, "ttft_median_ms": 389, "decode_code": 25.0, "decode_prose": 19.6, "decode_json": 24.1, "decode_reason": 25.6}
+{"label": "vllm-qwen4-fp8-mtp3-nothink", "conc": 4, "run": 2, "n": 12, "failed": 0, "wall_s": 71.48, "ctok": 6055, "agg_tok_s": 84.7, "decode_mean": 22.6, "ttft_median_ms": 374, "decode_code": 24.2, "decode_prose": 19.2, "decode_json": 23.6, "decode_reason": 25.2}
+{"label": "vllm-qwen4-fp8-mtp3-nothink", "conc": 16, "run": 1, "n": 32, "failed": 0, "wall_s": 98.27, "ctok": 16253, "agg_tok_s": 165.4, "decode_mean": 11.7, "ttft_median_ms": 572, "decode_code": 12.2, "decode_prose": 9.6, "decode_json": 12.7, "decode_reason": 12.5}
+{"label": "vllm-qwen4-fp8-mtp3-nothink", "conc": 16, "run": 2, "n": 32, "failed": 0, "wall_s": 99.26, "ctok": 16279, "agg_tok_s": 164.0, "decode_mean": 11.6, "ttft_median_ms": 631, "decode_code": 12.3, "decode_prose": 9.5, "decode_json": 12.2, "decode_reason": 12.7}
+### 2026-12-06T21:48:00Z done vllm-qwen4-fp8-mtp3-nothink
+docker.io/nvidia/cuda:13.0.3-devel-ubuntu24.04
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.0.3
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+debconf: delaying package configuration, since apt-utils is not installed
+Note: switching to '1579b02545274244eb159d204218d8dfab37baf0'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+commit 1579b02545274244eb159d204218d8dfab37baf0 2026-12-04T09:17:21+02:00
+BUILD FAILED
+[335/348] Building CXX object tools/server/CMakeFiles/server-context.dir/server-tools.cpp.o
+[336/348] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-image.cpp.o
+[337/348] Building CXX object tools/server/CMakeFiles/server-context.dir/server-context.cpp.o
+[338/348] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd.cpp.o
+[339/348] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper-gen.cpp.o
+[340/348] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-subcontext.cpp.o
+[341/348] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-models.cpp.o
+[342/348] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper.cpp.o
+[343/348] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-model.cpp.o
+[344/348] Linking CXX shared library bin/libmtmd.so.1.1.1
+[345/348] Creating library symlink bin/libmtmd.so.1 bin/libmtmd.so
+[346/348] Linking CXX static library tools/server/libserver-context.a
+[347/348] Linking CXX shared library bin/libllama-server-impl.so
+[348/348] Linking CXX executable bin/llama-server
+FAILED: bin/llama-server 
+: && /usr/bin/c++ -O3 -DNDEBUG  tools/server/CMakeFiles/llama-server.dir/main.cpp.o -o bin/llama-server  -Wl,-rpath,/var/tmp/gwbench/llama.cpp/build/bin:  bin/libllama-server-impl.so  tools/server/libserver-context.a  bin/libllama-common.so.1.1.1  common/libllama-common-base.a  bin/libmtmd.so.1.1.1  bin/libllama.so.1.1.1  bin/libggml.so.1.2.0  bin/libggml-cpu.so.1.2.0  bin/libggml-cuda.so.1.2.0  bin/libggml-base.so.1.2.0  vendor/hash/libvendor-hash.a  ui/apps/chat/libllama-ui.a  vendor/cpp-httplib/libcpp-httplib.a && :
+/usr/bin/ld: warning: libcuda.so.1, needed by bin/libggml-cuda.so.1.2.0, not found (try using -rpath or -rpath-link)
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemRelease'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuDeviceGetAttribute'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemSetAccess'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemMap'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemUnmap'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuDeviceGet'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuGetErrorString'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemCreate'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemAddressReserve'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemGetAllocationGranularity'
+/usr/bin/ld: bin/libggml-cuda.so.1.2.0: undefined reference to `cuMemAddressFree'
+collect2: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.
+### 2026-12-06T21:52:13Z lcpp-qwen4-q4 args=
+SERVE FAILED lcpp-qwen4-q4
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.0.3
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+/opt/nvidia/nvidia_entrypoint.sh: line 67: /var/tmp/gwbench/llama.cpp/build/bin/llama-server: No such file or directory
+### 2026-12-06T21:52:14Z lcpp-qwen4-q4-mtp args=-md /var/tmp/gwbench/models/mtp-Qwen4-35B-A3B-Q8_0.gguf --spec-type draft-mtp --spec-draft-n-max 3
+SERVE FAILED lcpp-qwen4-q4-mtp
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.0.3
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+/opt/nvidia/nvidia_entrypoint.sh: line 67: /var/tmp/gwbench/llama.cpp/build/bin/llama-server: No such file or directory
+
+### 2026-12-06T21:52:14Z ALLDONE
+### 2026-12-06T21:52:46Z start Qwen4 llama.cpp rerun
+NVIDIA GB10, 580.159.03
+NVIDIA_DGX_Spark
+docker.io/vllm/vllm-openai:qwen4
+vllm/vllm-openai@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286 arm64
+docker.io/nvidia/cuda:13.0.3-devel-ubuntu24.04
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.0.3
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+debconf: delaying package configuration, since apt-utils is not installed
+Note: switching to '1579b02545274244eb159d204218d8dfab37baf0'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+commit 1579b02545274244eb159d204218d8dfab37baf0 2026-12-04T09:17:21+02:00
+version: 1.1.1-dev (build 1, commit 1579b02)
+built with GNU 13.3.0 for Linux aarch64
+### 2026-12-06T21:56:01Z lcpp-qwen4-q4 args=
+Mem:          124610       47492        6167         665       75404       77117
+[N/A]
+warmup {'tag': 'w1', 'ptok': 42, 'ctok': 128, 'ttft': 0.5041915588080883, 'e2e': 2.7842613207176328, 'finish': 'length', 'decode': 55.70187121528093} {'tag': 'w2', 'ptok': 45, 'ctok': 128, 'ttft': 0.14229078637436032, 'e2e': 2.4900928330607712, 'finish': 'length', 'decode': 54.09473976684347}
+{"label": "lcpp-qwen4-q4", "conc": 1, "run": 1, "n": 12, "failed": 0, "wall_s": 114.6, "ctok": 6144, "agg_tok_s": 53.6, "decode_mean": 54.4, "ttft_median_ms": 159, "decode_code": 54.7, "decode_prose": 53.9, "decode_json": 54.7, "decode_reason": 54.7}
+{"label": "lcpp-qwen4-q4", "conc": 1, "run": 2, "n": 12, "failed": 0, "wall_s": 113.71, "ctok": 6144, "agg_tok_s": 54.0, "decode_mean": 54.9, "ttft_median_ms": 163, "decode_code": 56.1, "decode_prose": 55.0, "decode_json": 53.5, "decode_reason": 53.6}
+{"label": "lcpp-qwen4-q4", "conc": 4, "run": 1, "n": 12, "failed": 0, "wall_s": 47.04, "ctok": 6144, "agg_tok_s": 130.6, "decode_mean": 33.5, "ttft_median_ms": 433, "decode_code": 33.7, "decode_prose": 33.7, "decode_json": 33.0, "decode_reason": 33.3}
+{"label": "lcpp-qwen4-q4", "conc": 4, "run": 2, "n": 12, "failed": 0, "wall_s": 47.41, "ctok": 6144, "agg_tok_s": 129.6, "decode_mean": 33.5, "ttft_median_ms": 512, "decode_code": 34.4, "decode_prose": 33.4, "decode_json": 32.5, "decode_reason": 32.6}
+{"label": "lcpp-qwen4-q4", "conc": 16, "run": 1, "n": 32, "failed": 0, "wall_s": 74.85, "ctok": 16384, "agg_tok_s": 218.9, "decode_mean": 14.2, "ttft_median_ms": 1574, "decode_code": 14.2, "decode_prose": 14.3, "decode_json": 14.3, "decode_reason": 14.3}
+{"label": "lcpp-qwen4-q4", "conc": 16, "run": 2, "n": 32, "failed": 0, "wall_s": 75.34, "ctok": 16384, "agg_tok_s": 217.5, "decode_mean": 14.3, "ttft_median_ms": 1812, "decode_code": 14.2, "decode_prose": 14.3, "decode_json": 14.3, "decode_reason": 14.3}
+### 2026-12-06T22:04:37Z done lcpp-qwen4-q4
+### 2026-12-06T22:04:37Z lcpp-qwen4-q4-mtp args=-md /var/tmp/gwbench/models/mtp-Qwen4-35B-A3B-Q8_0.gguf --spec-type draft-mtp --spec-draft-n-max 3
+Mem:          124610       51361        2962        1329       75406       73248
+[N/A]
+warmup {'tag': 'w1', 'ptok': 44, 'ctok': 128, 'ttft': 0.6827509249560535, 'e2e': 2.3174004000611603, 'finish': 'length', 'decode': 77.69498638694533} {'tag': 'w2', 'ptok': 47, 'ctok': 128, 'ttft': 0.17852057795971632, 'e2e': 2.128522587940097, 'finish': 'length', 'decode': 65.13069351797519}
+{"label": "lcpp-qwen4-q4-mtp", "conc": 1, "run": 1, "n": 12, "failed": 0, "wall_s": 98.37, "ctok": 6144, "agg_tok_s": 62.5, "decode_mean": 64.3, "ttft_median_ms": 191, "decode_code": 64.1, "decode_prose": 59.5, "decode_json": 63.7, "decode_reason": 74.7}
+{"label": "lcpp-qwen4-q4-mtp", "conc": 1, "run": 2, "n": 12, "failed": 0, "wall_s": 97.92, "ctok": 6144, "agg_tok_s": 62.7, "decode_mean": 64.6, "ttft_median_ms": 194, "decode_code": 63.6, "decode_prose": 59.7, "decode_json": 66.0, "decode_reason": 74.8}
+{"label": "lcpp-qwen4-q4-mtp", "conc": 4, "run": 1, "n": 12, "failed": 0, "wall_s": 46.79, "ctok": 6144, "agg_tok_s": 131.3, "decode_mean": 35.0, "ttft_median_ms": 538, "decode_code": 35.5, "decode_prose": 31.8, "decode_json": 34.3, "decode_reason": 41.2}
+{"label": "lcpp-qwen4-q4-mtp", "conc": 4, "run": 2, "n": 12, "failed": 0, "wall_s": 46.85, "ctok": 6144, "agg_tok_s": 131.1, "decode_mean": 34.8, "ttft_median_ms": 504, "decode_code": 36.1, "decode_prose": 32.2, "decode_json": 32.5, "decode_reason": 39.5}
+{"label": "lcpp-qwen4-q4-mtp", "conc": 16, "run": 1, "n": 32, "failed": 0, "wall_s": 82.58, "ctok": 16384, "agg_tok_s": 198.4, "decode_mean": 14.0, "ttft_median_ms": 1130, "decode_code": 13.9, "decode_prose": 12.2, "decode_json": 14.5, "decode_reason": 17.8}
+{"label": "lcpp-qwen4-q4-mtp", "conc": 16, "run": 2, "n": 32, "failed": 0, "wall_s": 81.7, "ctok": 16384, "agg_tok_s": 200.5, "decode_mean": 14.2, "ttft_median_ms": 1477, "decode_code": 14.3, "decode_prose": 12.1, "decode_json": 14.4, "decode_reason": 17.6}
+### 2026-12-06T22:12:29Z done lcpp-qwen4-q4-mtp
+### 2026-12-06T22:12:29Z ALLDONE

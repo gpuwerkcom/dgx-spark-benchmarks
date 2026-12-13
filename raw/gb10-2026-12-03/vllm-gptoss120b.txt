@@ -1,0 +1,1412 @@
+warmup {'tag': 'w1', 'ptok': 87, 'ctok': 128, 'ttft': 0.5794134926982224, 'e2e': 4.223624835722148, 'finish': 'length', 'decode': 34.850617648801894} {'tag': 'w2', 'ptok': 90, 'ctok': 128, 'ttft': 0.2799046621657908, 'e2e': 3.9105947092175484, 'finish': 'length', 'decode': 34.98034689355019}
+{"label": "vllm-gptoss120b", "conc": 1, "run": 1, "n": 12, "failed": 0, "wall_s": 178.64, "ctok": 6144, "agg_tok_s": 34.4, "decode_mean": 35.0, "ttft_median_ms": 295, "ttft_p95_ms": 313, "decode_p10": 34.8, "decode_code": 35.2, "decode_prose": 35.1, "decode_json": 34.9, "decode_reason": 34.7}
+{"label": "vllm-gptoss120b", "conc": 1, "run": 2, "n": 12, "failed": 0, "wall_s": 180.24, "ctok": 6144, "agg_tok_s": 34.1, "decode_mean": 34.7, "ttft_median_ms": 297, "ttft_p95_ms": 309, "decode_p10": 34.3, "decode_code": 34.5, "decode_prose": 34.9, "decode_json": 34.8, "decode_reason": 34.8}
+{"label": "vllm-gptoss120b", "conc": 2, "run": 1, "n": 12, "failed": 0, "wall_s": 103.94, "ctok": 6144, "agg_tok_s": 59.1, "decode_mean": 30.2, "ttft_median_ms": 394, "ttft_p95_ms": 548, "decode_p10": 30.0, "decode_code": 30.1, "decode_prose": 30.5, "decode_json": 30.0, "decode_reason": 30.1}
+{"label": "vllm-gptoss120b", "conc": 2, "run": 2, "n": 12, "failed": 0, "wall_s": 104.77, "ctok": 6144, "agg_tok_s": 58.6, "decode_mean": 30.2, "ttft_median_ms": 521, "ttft_p95_ms": 550, "decode_p10": 29.9, "decode_code": 30.1, "decode_prose": 30.4, "decode_json": 29.9, "decode_reason": 30.1}
+{"label": "vllm-gptoss120b", "conc": 4, "run": 1, "n": 12, "failed": 0, "wall_s": 76.11, "ctok": 6144, "agg_tok_s": 80.7, "decode_mean": 20.6, "ttft_median_ms": 561, "ttft_p95_ms": 587, "decode_p10": 19.7, "decode_code": 20.7, "decode_prose": 21.5, "decode_json": 19.7, "decode_reason": 19.7}
+{"label": "vllm-gptoss120b", "conc": 4, "run": 2, "n": 12, "failed": 0, "wall_s": 74.77, "ctok": 6144, "agg_tok_s": 82.2, "decode_mean": 21.0, "ttft_median_ms": 589, "ttft_p95_ms": 606, "decode_p10": 20.4, "decode_code": 20.6, "decode_prose": 22.1, "decode_json": 20.4, "decode_reason": 20.4}
+{"label": "vllm-gptoss120b", "conc": 8, "run": 1, "n": 12, "failed": 0, "wall_s": 63.4, "ctok": 6144, "agg_tok_s": 96.9, "decode_mean": 16.1, "ttft_median_ms": 816, "ttft_p95_ms": 827, "decode_p10": 13.9, "decode_code": 13.9, "decode_prose": 13.9, "decode_json": 20.4, "decode_reason": 20.4}
+{"label": "vllm-gptoss120b", "conc": 8, "run": 2, "n": 12, "failed": 0, "wall_s": 63.73, "ctok": 6144, "agg_tok_s": 96.4, "decode_mean": 16.0, "ttft_median_ms": 804, "ttft_p95_ms": 816, "decode_p10": 13.8, "decode_code": 13.8, "decode_prose": 13.8, "decode_json": 20.4, "decode_reason": 20.4}
+{"label": "vllm-gptoss120b", "conc": 16, "run": 1, "n": 32, "failed": 0, "wall_s": 114.37, "ctok": 16384, "agg_tok_s": 143.3, "decode_mean": 9.1, "ttft_median_ms": 953, "ttft_p95_ms": 991, "decode_p10": 8.9, "decode_code": 9.0, "decode_prose": 9.1, "decode_json": 9.1, "decode_reason": 9.1}
+{"label": "vllm-gptoss120b", "conc": 16, "run": 2, "n": 32, "failed": 0, "wall_s": 117.05, "ctok": 16384, "agg_tok_s": 140.0, "decode_mean": 8.9, "ttft_median_ms": 967, "ttft_p95_ms": 1035, "decode_p10": 8.9, "decode_code": 8.9, "decode_prose": 8.9, "decode_json": 8.9, "decode_reason": 8.9}
+{"label": "vllm-gptoss120b", "conc": 32, "run": 1, "n": 64, "failed": 0, "wall_s": 166.85, "ctok": 32768, "agg_tok_s": 196.4, "decode_mean": 6.2, "ttft_median_ms": 1420, "ttft_p95_ms": 1476, "decode_p10": 6.2, "decode_code": 6.2, "decode_prose": 6.2, "decode_json": 6.2, "decode_reason": 6.2}
+{"label": "vllm-gptoss120b", "conc": 32, "run": 2, "n": 64, "failed": 0, "wall_s": 163.81, "ctok": 32768, "agg_tok_s": 200.0, "decode_mean": 6.4, "ttft_median_ms": 1417, "ttft_p95_ms": 1454, "decode_p10": 6.3, "decode_code": 6.4, "decode_prose": 6.4, "decode_json": 6.3, "decode_reason": 6.3}
+{"label": "vllm-gptoss120b", "conc": 64, "run": 1, "n": 96, "failed": 0, "wall_s": 189.1, "ctok": 49152, "agg_tok_s": 259.9, "decode_mean": 5.4, "ttft_median_ms": 2229, "ttft_p95_ms": 2447, "decode_p10": 4.8, "decode_code": 5.2, "decode_prose": 5.4, "decode_json": 5.4, "decode_reason": 5.4}
+{"label": "vllm-gptoss120b", "conc": 64, "run": 2, "n": 96, "failed": 0, "wall_s": 191.17, "ctok": 49152, "agg_tok_s": 257.1, "decode_mean": 5.3, "ttft_median_ms": 2266, "ttft_p95_ms": 2499, "decode_p10": 4.8, "decode_code": 5.2, "decode_prose": 5.4, "decode_json": 5.4, "decode_reason": 5.4}
+
+### per-request results (JSON lines)
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n0", "ptok": 111, "ctok": 512, "ttft": 0.29799511190503836, "e2e": 14.827847364824265, "finish": "length", "decode": 35.16907476641143, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n1", "ptok": 105, "ctok": 512, "ttft": 0.2916186908259988, "e2e": 14.782612255774438, "finish": "length", "decode": 35.26344226736733, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n2", "ptok": 145, "ctok": 512, "ttft": 0.3199404012411833, "e2e": 14.835770952980965, "finish": "length", "decode": 35.203023165391194, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n3", "ptok": 111, "ctok": 512, "ttft": 0.294971140101552, "e2e": 14.811588049866259, "finish": "length", "decode": 35.20114439804744, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n4", "ptok": 106, "ctok": 512, "ttft": 0.29007904464378953, "e2e": 14.837910818867385, "finish": "length", "decode": 35.12561111737864, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n5", "ptok": 109, "ctok": 512, "ttft": 0.2956859120167792, "e2e": 14.846229314338416, "finish": "length", "decode": 35.11906148397515, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n6", "ptok": 104, "ctok": 512, "ttft": 0.29070162773132324, "e2e": 14.876161858905107, "finish": "length", "decode": 35.035021950876946, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n7", "ptok": 107, "ctok": 512, "ttft": 0.2922802339307964, "e2e": 14.871376857161522, "finish": "length", "decode": 35.05026115686118, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n8", "ptok": 116, "ctok": 512, "ttft": 0.294338698964566, "e2e": 14.968920508865267, "finish": "length", "decode": 34.82219481545486, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n9", "ptok": 111, "ctok": 512, "ttft": 0.29144662665203214, "e2e": 14.936697497963905, "finish": "length", "decode": 34.891934289817414, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n10", "ptok": 133, "ctok": 512, "ttft": 0.3121339292265475, "e2e": 15.038153947331011, "finish": "length", "decode": 34.700653901644536, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 1, "tag": "c1r1n11", "ptok": 135, "ctok": 512, "ttft": 0.31321427691727877, "e2e": 15.008802202995867, "finish": "length", "decode": 34.77245165546079, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n0", "ptok": 111, "ctok": 512, "ttft": 0.2995438030920923, "e2e": 14.952145703136921, "finish": "length", "decode": 34.874554154863766, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n1", "ptok": 105, "ctok": 512, "ttft": 0.2948933942243457, "e2e": 15.172100812196732, "finish": "length", "decode": 34.34795566357223, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n2", "ptok": 145, "ctok": 512, "ttft": 0.3206871720030904, "e2e": 15.325107001699507, "finish": "length", "decode": 34.05670382319444, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n3", "ptok": 111, "ctok": 512, "ttft": 0.2975456602871418, "e2e": 15.08014009008184, "finish": "length", "decode": 34.56799758619593, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n4", "ptok": 106, "ctok": 512, "ttft": 0.2911792993545532, "e2e": 14.942390594165772, "finish": "length", "decode": 34.877852602732716, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n5", "ptok": 109, "ctok": 512, "ttft": 0.2981558432802558, "e2e": 14.911210555117577, "finish": "length", "decode": 34.96884651368158, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n6", "ptok": 104, "ctok": 512, "ttft": 0.28915533190593123, "e2e": 14.928148133680224, "finish": "length", "decode": 34.906853552366286, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n7", "ptok": 107, "ctok": 512, "ttft": 0.2961001321673393, "e2e": 14.997087393887341, "finish": "length", "decode": 34.75964545677028, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n8", "ptok": 116, "ctok": 512, "ttft": 0.29613612312823534, "e2e": 14.974213232751936, "finish": "length", "decode": 34.813899909470976, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n9", "ptok": 111, "ctok": 512, "ttft": 0.29313130397349596, "e2e": 14.98069640621543, "finish": "length", "decode": 34.79144813083779, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n10", "ptok": 133, "ctok": 512, "ttft": 0.30934123881161213, "e2e": 14.983816200867295, "finish": "length", "decode": 34.82244737895855, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 1, "tag": "c1r2n11", "ptok": 135, "ctok": 512, "ttft": 0.30945833632722497, "e2e": 14.992424482945353, "finish": "length", "decode": 34.802423149445254, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n0", "ptok": 111, "ctok": 512, "ttft": 0.308962264098227, "e2e": 17.21112657804042, "finish": "length", "decode": 30.232897507183203, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n1", "ptok": 105, "ctok": 512, "ttft": 0.3089380720630288, "e2e": 17.210844978224486, "finish": "length", "decode": 30.23331921829343, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n2", "ptok": 145, "ctok": 512, "ttft": 0.32036822428926826, "e2e": 17.36312092328444, "finish": "length", "decode": 29.983496191400658, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n3", "ptok": 111, "ctok": 512, "ttft": 0.32003199867904186, "e2e": 17.362717017997056, "finish": "length", "decode": 29.983651095857134, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n4", "ptok": 106, "ctok": 512, "ttft": 0.30551175493746996, "e2e": 17.111130345147103, "finish": "length", "decode": 30.406570993316492, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n5", "ptok": 109, "ctok": 512, "ttft": 0.30528282606974244, "e2e": 17.11122973728925, "finish": "length", "decode": 30.405978966609098, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n6", "ptok": 104, "ctok": 512, "ttft": 0.466962484177202, "e2e": 17.141636901069432, "finish": "length", "decode": 30.64535455901826, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n7", "ptok": 107, "ctok": 512, "ttft": 0.49656219501048326, "e2e": 17.169894798193127, "finish": "length", "decode": 30.647795862281455, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n8", "ptok": 116, "ctok": 512, "ttft": 0.49244773760437965, "e2e": 17.54017070075497, "finish": "length", "decode": 29.97485828915965, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n9", "ptok": 111, "ctok": 512, "ttft": 0.5278279879130423, "e2e": 17.569717649836093, "finish": "length", "decode": 29.985075826415155, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n10", "ptok": 133, "ctok": 512, "ttft": 0.547653669025749, "e2e": 17.51649710116908, "finish": "length", "decode": 30.1141409099217, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 2, "tag": "c2r1n11", "ptok": 135, "ctok": 512, "ttft": 0.5551857510581613, "e2e": 17.517215735279024, "finish": "length", "decode": 30.126182696204058, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n0", "ptok": 111, "ctok": 512, "ttft": 0.5027617388404906, "e2e": 17.424640588928014, "finish": "length", "decode": 30.19770485931445, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n1", "ptok": 105, "ctok": 512, "ttft": 0.47174888383597136, "e2e": 17.396537791006267, "finish": "length", "decode": 30.192597203597064, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n2", "ptok": 145, "ctok": 512, "ttft": 0.5127958171069622, "e2e": 17.547020060010254, "finish": "length", "decode": 29.99857796621485, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n3", "ptok": 111, "ctok": 512, "ttft": 0.5504436600022018, "e2e": 17.577220984734595, "finish": "length", "decode": 30.011662405429046, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n4", "ptok": 106, "ctok": 512, "ttft": 0.5167505508288741, "e2e": 17.38600444700569, "finish": "length", "decode": 30.29199061723709, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n5", "ptok": 109, "ctok": 512, "ttft": 0.5232472689822316, "e2e": 17.386054744943976, "finish": "length", "decode": 30.303592181748993, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n6", "ptok": 104, "ctok": 512, "ttft": 0.5132604432292283, "e2e": 17.24196069408208, "finish": "length", "decode": 30.546410752423782, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n7", "ptok": 107, "ctok": 512, "ttft": 0.5188682768493891, "e2e": 17.241874190978706, "finish": "length", "decode": 30.556872843509996, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n8", "ptok": 116, "ctok": 512, "ttft": 0.5231163278222084, "e2e": 17.596586524043232, "finish": "length", "decode": 29.929615752852488, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n9", "ptok": 111, "ctok": 512, "ttft": 0.5304133021272719, "e2e": 17.596778374165297, "finish": "length", "decode": 29.94202733219823, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n10", "ptok": 133, "ctok": 512, "ttft": 0.5424461020156741, "e2e": 17.54069113684818, "finish": "length", "decode": 30.062117242648714, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 2, "tag": "c2r2n11", "ptok": 135, "ctok": 512, "ttft": 0.5530154001899064, "e2e": 17.53949330514297, "finish": "length", "decode": 30.082822995222784, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n0", "ptok": 111, "ctok": 512, "ttft": 0.526450757868588, "e2e": 25.172154056839645, "finish": "length", "decode": 20.733902865043397, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n1", "ptok": 105, "ctok": 512, "ttft": 0.5589705891907215, "e2e": 25.212896551936865, "finish": "length", "decode": 20.726950714971508, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n2", "ptok": 145, "ctok": 512, "ttft": 0.557797338347882, "e2e": 25.212946872226894, "finish": "length", "decode": 20.72608794376267, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n3", "ptok": 111, "ctok": 512, "ttft": 0.5578795787878335, "e2e": 25.212848295923322, "finish": "length", "decode": 20.7260783949599, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n4", "ptok": 106, "ctok": 512, "ttft": 0.5365733909420669, "e2e": 24.284638105891645, "finish": "length", "decode": 21.517652995674737, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n5", "ptok": 109, "ctok": 512, "ttft": 0.5611676862463355, "e2e": 24.324174334295094, "finish": "length", "decode": 21.50407990393159, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n6", "ptok": 104, "ctok": 512, "ttft": 0.5605201809667051, "e2e": 24.32437233394012, "finish": "length", "decode": 21.503473463569733, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n7", "ptok": 107, "ctok": 512, "ttft": 0.5604938920587301, "e2e": 24.324536717962474, "finish": "length", "decode": 21.503110846811683, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n8", "ptok": 116, "ctok": 512, "ttft": 0.5992472399957478, "e2e": 26.56331846304238, "finish": "length", "decode": 19.681102016178897, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n9", "ptok": 111, "ctok": 512, "ttft": 0.5865217503160238, "e2e": 26.572977201081812, "finish": "length", "decode": 19.66412481965721, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n10", "ptok": 133, "ctok": 512, "ttft": 0.585949189029634, "e2e": 26.572690257336944, "finish": "length", "decode": 19.66389197338708, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 4, "tag": "c4r1n11", "ptok": 135, "ctok": 512, "ttft": 0.5855540200136602, "e2e": 26.572281808126718, "finish": "length", "decode": 19.663905109424817, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n0", "ptok": 111, "ctok": 512, "ttft": 0.5595992216840386, "e2e": 25.343062887899578, "finish": "length", "decode": 20.618687508626092, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n1", "ptok": 105, "ctok": 512, "ttft": 0.5902179670520127, "e2e": 25.384089720901102, "finish": "length", "decode": 20.609960968076233, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n2", "ptok": 145, "ctok": 512, "ttft": 0.5903004137799144, "e2e": 25.383937031961977, "finish": "length", "decode": 20.610145800481455, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n3", "ptok": 111, "ctok": 512, "ttft": 0.5894448938779533, "e2e": 25.38377860095352, "finish": "length", "decode": 20.609567040551934, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n4", "ptok": 106, "ctok": 512, "ttft": 0.5779255637899041, "e2e": 23.729318238794804, "finish": "length", "decode": 22.07220085557445, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n5", "ptok": 109, "ctok": 512, "ttft": 0.6059134537354112, "e2e": 23.762282494921237, "finish": "length", "decode": 22.067458420497566, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n6", "ptok": 104, "ctok": 512, "ttft": 0.6056578210555017, "e2e": 23.76267294306308, "finish": "length", "decode": 22.066804831794595, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n7", "ptok": 107, "ctok": 512, "ttft": 0.6054298370145261, "e2e": 23.76305660791695, "finish": "length", "decode": 22.066230684137757, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n8", "ptok": 116, "ctok": 512, "ttft": 0.5892946850508451, "e2e": 25.614720202982426, "finish": "length", "decode": 20.419317200079483, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n9", "ptok": 111, "ctok": 512, "ttft": 0.5807744027115405, "e2e": 25.623520970810205, "finish": "length", "decode": 20.405212638231834, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n10", "ptok": 133, "ctok": 512, "ttft": 0.5804052352905273, "e2e": 25.623538891319185, "finish": "length", "decode": 20.404930089089127, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 4, "tag": "c4r2n11", "ptok": 135, "ctok": 512, "ttft": 0.5800090739503503, "e2e": 25.623461819253862, "finish": "length", "decode": 20.404616780797053, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n0", "ptok": 111, "ctok": 512, "ttft": 0.7911201780661941, "e2e": 37.56585593521595, "finish": "length", "decode": 13.895433648401049, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n1", "ptok": 105, "ctok": 512, "ttft": 0.7510622511617839, "e2e": 37.49607690097764, "finish": "length", "decode": 13.906688908699316, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n2", "ptok": 145, "ctok": 512, "ttft": 0.8270099242217839, "e2e": 37.629837506916374, "finish": "length", "decode": 13.884841200029607, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n3", "ptok": 111, "ctok": 512, "ttft": 0.8269196199253201, "e2e": 37.6300423881039, "finish": "length", "decode": 13.884702966746591, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n4", "ptok": 106, "ctok": 512, "ttft": 0.8270922768861055, "e2e": 37.6303504682146, "finish": "length", "decode": 13.884713596626895, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n5", "ptok": 109, "ctok": 512, "ttft": 0.8267183573916554, "e2e": 37.630315012298524, "finish": "length", "decode": 13.88455200617839, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n6", "ptok": 104, "ctok": 512, "ttft": 0.8267117966897786, "e2e": 37.63068757299334, "finish": "length", "decode": 13.884386628136134, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n7", "ptok": 107, "ctok": 512, "ttft": 0.8266358282417059, "e2e": 37.63027737895027, "finish": "length", "decode": 13.88450544317685, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n8", "ptok": 116, "ctok": 512, "ttft": 0.8049274832010269, "e2e": 25.830914542078972, "finish": "length", "decode": 20.418853253042382, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n9", "ptok": 111, "ctok": 512, "ttft": 0.7722253580577672, "e2e": 25.802366834133863, "finish": "length", "decode": 20.41547110544301, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n10", "ptok": 133, "ctok": 512, "ttft": 0.7452043448574841, "e2e": 25.77239703014493, "finish": "length", "decode": 20.41784708922189, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 8, "tag": "c8r1n11", "ptok": 135, "ctok": 512, "ttft": 0.7451812881045043, "e2e": 25.772410246077925, "finish": "length", "decode": 20.417810056271247, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n0", "ptok": 111, "ctok": 512, "ttft": 0.7421695198863745, "e2e": 37.84572698595002, "finish": "length", "decode": 13.772298172882426, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n1", "ptok": 105, "ctok": 512, "ttft": 0.7802066039294004, "e2e": 37.91258803429082, "finish": "length", "decode": 13.761601618170772, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n2", "ptok": 145, "ctok": 512, "ttft": 0.8168748710304499, "e2e": 37.97297144681215, "finish": "length", "decode": 13.75279861004345, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n3", "ptok": 111, "ctok": 512, "ttft": 0.8162746937014163, "e2e": 37.97195502882823, "finish": "length", "decode": 13.752963290242935, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n4", "ptok": 106, "ctok": 512, "ttft": 0.8161469497717917, "e2e": 37.972018053755164, "finish": "length", "decode": 13.752881817052199, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n5", "ptok": 109, "ctok": 512, "ttft": 0.8158696382306516, "e2e": 37.97191859828308, "finish": "length", "decode": 13.752816412060685, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n6", "ptok": 104, "ctok": 512, "ttft": 0.8158730301074684, "e2e": 37.97215594211593, "finish": "length", "decode": 13.75273583531222, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n7", "ptok": 107, "ctok": 512, "ttft": 0.8158086137846112, "e2e": 37.97182123782113, "finish": "length", "decode": 13.752843067860375, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n8", "ptok": 116, "ctok": 512, "ttft": 0.791658797301352, "e2e": 25.809601416345686, "finish": "length", "decode": 20.4254701809784, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n9", "ptok": 111, "ctok": 512, "ttft": 0.7621096107177436, "e2e": 25.78541703009978, "finish": "length", "decode": 20.42106295443614, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n10", "ptok": 133, "ctok": 512, "ttft": 0.739856333937496, "e2e": 25.75839937897399, "finish": "length", "decode": 20.42495469318346, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 8, "tag": "c8r2n11", "ptok": 135, "ctok": 512, "ttft": 0.7387288119643927, "e2e": 25.75855342671275, "finish": "length", "decode": 20.423885123980206, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n0", "ptok": 111, "ctok": 512, "ttft": 0.9340499718673527, "e2e": 58.071244400925934, "finish": "length", "decode": 8.943397001011697, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n1", "ptok": 105, "ctok": 512, "ttft": 0.8924149270169437, "e2e": 57.952917848248035, "finish": "length", "decode": 8.955421319970347, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n2", "ptok": 145, "ctok": 512, "ttft": 0.9336001160554588, "e2e": 58.0711200167425, "finish": "length", "decode": 8.943340677395259, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n3", "ptok": 111, "ctok": 512, "ttft": 0.9336094600148499, "e2e": 58.072126674000174, "finish": "length", "decode": 8.943186495789494, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n4", "ptok": 106, "ctok": 512, "ttft": 0.9733993364498019, "e2e": 58.174598404206336, "finish": "length", "decode": 8.933387201751053, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n5", "ptok": 109, "ctok": 512, "ttft": 0.9733122000470757, "e2e": 58.17489312402904, "finish": "length", "decode": 8.933329819691775, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n6", "ptok": 104, "ctok": 512, "ttft": 0.9736193362623453, "e2e": 58.175377796869725, "finish": "length", "decode": 8.933298894845032, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n7", "ptok": 107, "ctok": 512, "ttft": 0.9727022321894765, "e2e": 58.17517094919458, "finish": "length", "decode": 8.933187379577465, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n8", "ptok": 116, "ctok": 512, "ttft": 0.9725549202412367, "e2e": 58.174296885263175, "finish": "length", "decode": 8.933301780938772, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n9", "ptok": 111, "ctok": 512, "ttft": 0.9724549036473036, "e2e": 58.174929844681174, "finish": "length", "decode": 8.933184888289066, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n10", "ptok": 133, "ctok": 512, "ttft": 0.972167591098696, "e2e": 58.174926340114325, "finish": "length", "decode": 8.93314119155792, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n11", "ptok": 135, "ctok": 512, "ttft": 0.9722153670154512, "e2e": 58.17441896442324, "finish": "length", "decode": 8.933225332227865, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n12", "ptok": 111, "ctok": 512, "ttft": 0.971826583147049, "e2e": 58.175236612092704, "finish": "length", "decode": 8.933040094301061, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n13", "ptok": 105, "ctok": 512, "ttft": 0.9717053682543337, "e2e": 58.17452374799177, "finish": "length", "decode": 8.933238663062946, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n14", "ptok": 145, "ctok": 512, "ttft": 0.9712736723013222, "e2e": 58.17358557227999, "finish": "length", "decode": 8.933211112336146, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n15", "ptok": 111, "ctok": 512, "ttft": 0.9713156241923571, "e2e": 58.173769844230264, "finish": "length", "decode": 8.93325258844375, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n16", "ptok": 106, "ctok": 512, "ttft": 1.0678028329275548, "e2e": 56.20881675975397, "finish": "length", "decode": 9.26716677830188, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n17", "ptok": 109, "ctok": 512, "ttft": 0.9913141829892993, "e2e": 56.19556504394859, "finish": "length", "decode": 9.25654951209291, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n18", "ptok": 104, "ctok": 512, "ttft": 0.991202519275248, "e2e": 56.195574660319835, "finish": "length", "decode": 9.256528148529547, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n19", "ptok": 107, "ctok": 512, "ttft": 0.9899275260977447, "e2e": 56.1949142110534, "finish": "length", "decode": 9.256422727389669, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n20", "ptok": 116, "ctok": 512, "ttft": 0.9276321120560169, "e2e": 56.18850797088817, "finish": "length", "decode": 9.247054369521743, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n21", "ptok": 111, "ctok": 512, "ttft": 0.9264921112917364, "e2e": 56.187800930347294, "finish": "length", "decode": 9.246994402475718, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n22", "ptok": 133, "ctok": 512, "ttft": 0.9254822549410164, "e2e": 56.18804099410772, "finish": "length", "decode": 9.246781303408424, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n23", "ptok": 135, "ctok": 512, "ttft": 0.9262027987278998, "e2e": 56.18847708962858, "finish": "length", "decode": 9.246820211263389, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n24", "ptok": 111, "ctok": 512, "ttft": 0.9264803039841354, "e2e": 56.18797374609858, "finish": "length", "decode": 9.24696381700258, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n25", "ptok": 105, "ctok": 512, "ttft": 0.925563087221235, "e2e": 56.188213570043445, "finish": "length", "decode": 9.246767443611196, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n26", "ptok": 145, "ctok": 512, "ttft": 0.9256797120906413, "e2e": 56.188464753795415, "finish": "length", "decode": 9.24674621906566, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n27", "ptok": 111, "ctok": 512, "ttft": 0.9248064151033759, "e2e": 56.18944027507678, "finish": "length", "decode": 9.246436284419104, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n28", "ptok": 106, "ctok": 512, "ttft": 0.9243779513053596, "e2e": 56.18844096316025, "finish": "length", "decode": 9.246533623688117, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n29", "ptok": 109, "ctok": 512, "ttft": 0.9249703041277826, "e2e": 56.18858461128548, "finish": "length", "decode": 9.246609361024149, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n30", "ptok": 104, "ctok": 512, "ttft": 0.9237768789753318, "e2e": 56.189591058995575, "finish": "length", "decode": 9.246235524724467, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 16, "tag": "c16r1n31", "ptok": 107, "ctok": 512, "ttft": 0.9237679499201477, "e2e": 56.18894424196333, "finish": "length", "decode": 9.246338885573282, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n0", "ptok": 111, "ctok": 512, "ttft": 0.8847639169543982, "e2e": 58.44286419823766, "finish": "length", "decode": 8.878003715332923, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n1", "ptok": 105, "ctok": 512, "ttft": 0.9266873812302947, "e2e": 58.5563762052916, "finish": "length", "decode": 8.866967384423617, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n2", "ptok": 145, "ctok": 512, "ttft": 0.9662436610087752, "e2e": 58.66291725076735, "finish": "length", "decode": 8.856670517714802, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n3", "ptok": 111, "ctok": 512, "ttft": 0.9658270049840212, "e2e": 58.66125473938882, "finish": "length", "decode": 8.8568676139751, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n4", "ptok": 106, "ctok": 512, "ttft": 0.965735309291631, "e2e": 58.661815186962485, "finish": "length", "decode": 8.856766600067434, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n5", "ptok": 109, "ctok": 512, "ttft": 0.9255078611895442, "e2e": 58.55466439714655, "finish": "length", "decode": 8.867051304840244, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n6", "ptok": 104, "ctok": 512, "ttft": 0.9255367247387767, "e2e": 58.55583586869761, "finish": "length", "decode": 8.866878482985381, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n7", "ptok": 107, "ctok": 512, "ttft": 0.9646042049862444, "e2e": 58.66226310702041, "finish": "length", "decode": 8.856517355166618, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n8", "ptok": 116, "ctok": 512, "ttft": 0.9643723489716649, "e2e": 58.661557762883604, "finish": "length", "decode": 8.856596497397156, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n9", "ptok": 111, "ctok": 512, "ttft": 0.964453003834933, "e2e": 58.6625132500194, "finish": "length", "decode": 8.856464748332849, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n10", "ptok": 133, "ctok": 512, "ttft": 0.9644083161838353, "e2e": 58.662776162382215, "finish": "length", "decode": 8.856421339620399, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n11", "ptok": 135, "ctok": 512, "ttft": 0.9642016920261085, "e2e": 58.66295017814264, "finish": "length", "decode": 8.856368525217169, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n12", "ptok": 111, "ctok": 512, "ttft": 0.9638922680169344, "e2e": 58.66320148995146, "finish": "length", "decode": 8.856279573441379, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n13", "ptok": 105, "ctok": 512, "ttft": 0.9640282359905541, "e2e": 58.66437105834484, "finish": "length", "decode": 8.856120152380221, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n14", "ptok": 145, "ctok": 512, "ttft": 0.9637367161922157, "e2e": 58.66327985795215, "finish": "length", "decode": 8.856243487338089, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n15", "ptok": 111, "ctok": 512, "ttft": 0.9635145557112992, "e2e": 58.663567553739995, "finish": "length", "decode": 8.856160871551868, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n16", "ptok": 106, "ctok": 512, "ttft": 1.106114734429866, "e2e": 58.390344973187894, "finish": "length", "decode": 8.920450492049739, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n17", "ptok": 109, "ctok": 512, "ttft": 1.035020265262574, "e2e": 58.38983214320615, "finish": "length", "decode": 8.909476842134145, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n18", "ptok": 104, "ctok": 512, "ttft": 1.034533048979938, "e2e": 58.3900544620119, "finish": "length", "decode": 8.909348394019055, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n19", "ptok": 107, "ctok": 512, "ttft": 1.0339195933192968, "e2e": 58.38993167830631, "finish": "length", "decode": 8.909294583659044, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n20", "ptok": 116, "ctok": 512, "ttft": 0.9722431101836264, "e2e": 58.38463224237785, "finish": "length", "decode": 8.900533881548224, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n21", "ptok": 111, "ctok": 512, "ttft": 0.9716466297395527, "e2e": 58.384412065614015, "finish": "length", "decode": 8.90047338613932, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n22", "ptok": 133, "ctok": 512, "ttft": 0.9712095740251243, "e2e": 58.38415070576593, "finish": "length", "decode": 8.900454800425589, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n23", "ptok": 135, "ctok": 512, "ttft": 0.970733926165849, "e2e": 58.383990274276584, "finish": "length", "decode": 8.900396615328667, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n24", "ptok": 111, "ctok": 512, "ttft": 0.9701307099312544, "e2e": 58.38374937791377, "finish": "length", "decode": 8.900347025433405, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n25", "ptok": 105, "ctok": 512, "ttft": 0.9698891737498343, "e2e": 58.38370680203661, "finish": "length", "decode": 8.900317648246642, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n26", "ptok": 145, "ctok": 512, "ttft": 0.9697320219129324, "e2e": 58.38369030598551, "finish": "length", "decode": 8.900296528268616, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n27", "ptok": 111, "ctok": 512, "ttft": 0.9691386139020324, "e2e": 58.38358990615234, "finish": "length", "decode": 8.900222344899225, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n28", "ptok": 106, "ctok": 512, "ttft": 0.9688115902245045, "e2e": 58.383443761151284, "finish": "length", "decode": 8.900189402155645, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n29", "ptok": 109, "ctok": 512, "ttft": 0.9686101502738893, "e2e": 58.38346756901592, "finish": "length", "decode": 8.900147490873554, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n30", "ptok": 104, "ctok": 512, "ttft": 0.967888421844691, "e2e": 58.38314465712756, "finish": "length", "decode": 8.900095604561479, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 16, "tag": "c16r2n31", "ptok": 107, "ctok": 512, "ttft": 0.9678037180565298, "e2e": 58.38322838488966, "finish": "length", "decode": 8.900067169075413, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n0", "ptok": 111, "ctok": 512, "ttft": 1.3214340703561902, "e2e": 83.58284881338477, "finish": "length", "decode": 6.211911594235758, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n1", "ptok": 105, "ctok": 512, "ttft": 1.3752369140274823, "e2e": 83.7494221040979, "finish": "length", "decode": 6.203408715669402, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n2", "ptok": 145, "ctok": 512, "ttft": 1.3751504980027676, "e2e": 83.74972112802789, "finish": "length", "decode": 6.203376422630206, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n3", "ptok": 111, "ctok": 512, "ttft": 1.4263058537617326, "e2e": 83.90841025998816, "finish": "length", "decode": 6.195290508114709, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n4", "ptok": 106, "ctok": 512, "ttft": 1.4264749577268958, "e2e": 83.90874355565757, "finish": "length", "decode": 6.195278715107889, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n5", "ptok": 109, "ctok": 512, "ttft": 1.4265837259590626, "e2e": 83.90983296371996, "finish": "length", "decode": 6.1952002370548085, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n6", "ptok": 104, "ctok": 512, "ttft": 1.4256747821345925, "e2e": 83.90911400411278, "finish": "length", "decode": 6.195187895213554, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n7", "ptok": 107, "ctok": 512, "ttft": 1.4260095343925059, "e2e": 83.90995458001271, "finish": "length", "decode": 6.19515779916436, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n8", "ptok": 116, "ctok": 512, "ttft": 1.4256184780970216, "e2e": 83.91028677206486, "finish": "length", "decode": 6.195093955958291, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n9", "ptok": 111, "ctok": 512, "ttft": 1.4255017740651965, "e2e": 83.9105279399082, "finish": "length", "decode": 6.195069251593089, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n10", "ptok": 133, "ctok": 512, "ttft": 1.4259836301207542, "e2e": 83.9108200520277, "finish": "length", "decode": 6.195086783048584, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n11", "ptok": 135, "ctok": 512, "ttft": 1.4249846702441573, "e2e": 83.91080573108047, "finish": "length", "decode": 6.195017227393982, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n12", "ptok": 111, "ctok": 512, "ttft": 1.4256080780178308, "e2e": 83.91110763512552, "finish": "length", "decode": 6.195034922020284, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n13", "ptok": 105, "ctok": 512, "ttft": 1.425286894198507, "e2e": 83.9125191392377, "finish": "length", "decode": 6.194909367684872, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n14", "ptok": 145, "ctok": 512, "ttft": 1.424499022308737, "e2e": 83.91134486719966, "finish": "length", "decode": 6.194939940824679, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n15", "ptok": 111, "ctok": 512, "ttft": 1.4245369578711689, "e2e": 83.91158665902913, "finish": "length", "decode": 6.19492203764314, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n16", "ptok": 106, "ctok": 512, "ttft": 1.4247949263080955, "e2e": 83.91249269107357, "finish": "length", "decode": 6.194867701646741, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n17", "ptok": 109, "ctok": 512, "ttft": 1.4242759817279875, "e2e": 83.91340745892376, "finish": "length", "decode": 6.194760588442729, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n18", "ptok": 104, "ctok": 512, "ttft": 1.424282781779766, "e2e": 83.9127275547944, "finish": "length", "decode": 6.194817890500689, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n19", "ptok": 107, "ctok": 512, "ttft": 1.4240270699374378, "e2e": 83.91349224327132, "finish": "length", "decode": 6.194741632581606, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n20", "ptok": 116, "ctok": 512, "ttft": 1.4758073701523244, "e2e": 84.14030838385224, "finish": "length", "decode": 6.181619289889404, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n21", "ptok": 111, "ctok": 512, "ttft": 1.4749880419112742, "e2e": 84.14031052822247, "finish": "length", "decode": 6.181555696687322, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n22", "ptok": 133, "ctok": 512, "ttft": 1.4748771940357983, "e2e": 84.14058193610981, "finish": "length", "decode": 6.181525433829828, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n23", "ptok": 135, "ctok": 512, "ttft": 1.4749672738835216, "e2e": 84.14269372681156, "finish": "length", "decode": 6.181375814496358, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n24", "ptok": 111, "ctok": 512, "ttft": 1.4757685381919146, "e2e": 84.1405727523379, "finish": "length", "decode": 6.181593685411792, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n25", "ptok": 105, "ctok": 512, "ttft": 1.475029001943767, "e2e": 84.14121935889125, "finish": "length", "decode": 6.1814909156366085, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n26", "ptok": 145, "ctok": 512, "ttft": 1.474583881907165, "e2e": 84.14121305476874, "finish": "length", "decode": 6.181456565279082, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n27", "ptok": 111, "ctok": 512, "ttft": 1.474449978210032, "e2e": 84.1412810869515, "finish": "length", "decode": 6.181443019531689, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n28", "ptok": 106, "ctok": 512, "ttft": 1.4739476102404296, "e2e": 84.14152223896235, "finish": "length", "decode": 6.1813851104169775, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n29", "ptok": 109, "ctok": 512, "ttft": 1.4744800901971757, "e2e": 84.14161863876507, "finish": "length", "decode": 6.181417767079333, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n30", "ptok": 104, "ctok": 512, "ttft": 1.4743844578042626, "e2e": 84.14386180695146, "finish": "length", "decode": 6.181244915271854, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n31", "ptok": 107, "ctok": 512, "ttft": 1.4739595940336585, "e2e": 84.14167019119486, "finish": "length", "decode": 6.181376467740556, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n32", "ptok": 116, "ctok": 512, "ttft": 1.6378640499897301, "e2e": 82.8437198321335, "finish": "length", "decode": 6.29265601578207, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n33", "ptok": 111, "ctok": 512, "ttft": 1.5231094029732049, "e2e": 82.84092326788232, "finish": "length", "decode": 6.2839915409817495, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n34", "ptok": 133, "ctok": 512, "ttft": 1.522174458950758, "e2e": 82.84100249921903, "finish": "length", "decode": 6.283911771186214, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n35", "ptok": 135, "ctok": 512, "ttft": 1.4156899871304631, "e2e": 82.84193993499503, "finish": "length", "decode": 6.275622682419937, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n36", "ptok": 111, "ctok": 512, "ttft": 1.415464194957167, "e2e": 82.8421238232404, "finish": "length", "decode": 6.275589530840358, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n37", "ptok": 105, "ctok": 512, "ttft": 1.415977330878377, "e2e": 82.84143065521494, "finish": "length", "decode": 6.275685271131787, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n38", "ptok": 145, "ctok": 512, "ttft": 1.4151229308918118, "e2e": 82.84142644610256, "finish": "length", "decode": 6.275618741401595, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n39", "ptok": 111, "ctok": 512, "ttft": 1.415461058728397, "e2e": 82.84187172586098, "finish": "length", "decode": 6.275607913218001, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n40", "ptok": 106, "ctok": 512, "ttft": 1.4138056668452919, "e2e": 82.84158415766433, "finish": "length", "decode": 6.2755019356710795, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n41", "ptok": 109, "ctok": 512, "ttft": 1.4127812669612467, "e2e": 82.84148937370628, "finish": "length", "decode": 6.275437391292522, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n42", "ptok": 104, "ctok": 512, "ttft": 1.413343810942024, "e2e": 82.84160089399666, "finish": "length", "decode": 6.27546802950759, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n43", "ptok": 107, "ctok": 512, "ttft": 1.41307578003034, "e2e": 82.84173682983965, "finish": "length", "decode": 6.275439306259674, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n44", "ptok": 116, "ctok": 512, "ttft": 1.4111945959739387, "e2e": 82.84162359824404, "finish": "length", "decode": 6.275306231402418, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n45", "ptok": 111, "ctok": 512, "ttft": 1.4114552838727832, "e2e": 82.84155294205993, "finish": "length", "decode": 6.275337341778934, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n46", "ptok": 133, "ctok": 512, "ttft": 1.4104455718770623, "e2e": 82.84167388593778, "finish": "length", "decode": 6.27524778202833, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n47", "ptok": 135, "ctok": 512, "ttft": 1.410234180279076, "e2e": 82.84158724592999, "finish": "length", "decode": 6.275235274572339, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n48", "ptok": 111, "ctok": 512, "ttft": 1.4110432998277247, "e2e": 82.84157561371103, "finish": "length", "decode": 6.275302190804626, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n49", "ptok": 105, "ctok": 512, "ttft": 1.410734100267291, "e2e": 82.8416757574305, "finish": "length", "decode": 6.275265299225097, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n50", "ptok": 145, "ctok": 512, "ttft": 1.4095123722217977, "e2e": 82.8415472288616, "finish": "length", "decode": 6.275186003586216, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n51", "ptok": 111, "ctok": 512, "ttft": 1.4079629317857325, "e2e": 82.84162006061524, "finish": "length", "decode": 6.275057370510498, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n52", "ptok": 106, "ctok": 512, "ttft": 1.23426263500005, "e2e": 82.70187716931105, "finish": "length", "decode": 6.272435839685391, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n53", "ptok": 109, "ctok": 512, "ttft": 1.2332623470574617, "e2e": 82.70190966501832, "finish": "length", "decode": 6.2723559798135975, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n54", "ptok": 104, "ctok": 512, "ttft": 1.2328153550624847, "e2e": 82.70168544119224, "finish": "length", "decode": 6.272338594656163, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n55", "ptok": 107, "ctok": 512, "ttft": 1.2316286200657487, "e2e": 82.7019068012014, "finish": "length", "decode": 6.272231495752381, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n56", "ptok": 116, "ctok": 512, "ttft": 1.2305454849265516, "e2e": 82.70113296201453, "finish": "length", "decode": 6.272207630803374, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n57", "ptok": 111, "ctok": 512, "ttft": 1.2307436442933977, "e2e": 82.70136035326868, "finish": "length", "decode": 6.272205237345627, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n58", "ptok": 133, "ctok": 512, "ttft": 1.2321593081578612, "e2e": 82.7024295530282, "finish": "length", "decode": 6.272230865108949, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n59", "ptok": 135, "ctok": 512, "ttft": 1.2305550361052155, "e2e": 82.7014884329401, "finish": "length", "decode": 6.2721803071771145, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n60", "ptok": 111, "ctok": 512, "ttft": 1.2308660917915404, "e2e": 82.701593328733, "finish": "length", "decode": 6.2721968673382635, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n61", "ptok": 105, "ctok": 512, "ttft": 1.2306587477214634, "e2e": 82.7021795050241, "finish": "length", "decode": 6.272135315149545, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n62", "ptok": 145, "ctok": 512, "ttft": 1.229797035921365, "e2e": 82.70150824077427, "finish": "length", "decode": 6.272118454754911, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 32, "tag": "c32r1n63", "ptok": 111, "ctok": 512, "ttft": 1.2288897237740457, "e2e": 82.7005771365948, "finish": "length", "decode": 6.272128652537683, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n0", "ptok": 111, "ctok": 512, "ttft": 1.3052031216211617, "e2e": 80.51144652860239, "finish": "length", "decode": 6.451520553230372, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n1", "ptok": 105, "ctok": 512, "ttft": 1.3563883998431265, "e2e": 80.67496853368357, "finish": "length", "decode": 6.442376597574643, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n2", "ptok": 145, "ctok": 512, "ttft": 1.3557389602065086, "e2e": 80.67406354192644, "finish": "length", "decode": 6.4424020232987464, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n3", "ptok": 111, "ctok": 512, "ttft": 1.3556426241993904, "e2e": 80.67434829380363, "finish": "length", "decode": 6.44236798164357, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n4", "ptok": 106, "ctok": 512, "ttft": 1.4072922058403492, "e2e": 80.8300899816677, "finish": "length", "decode": 6.4339276867100255, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n5", "ptok": 109, "ctok": 512, "ttft": 1.4061089898459613, "e2e": 80.83036777423695, "finish": "length", "decode": 6.433806852561371, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n6", "ptok": 104, "ctok": 512, "ttft": 1.4059791178442538, "e2e": 80.83144647721201, "finish": "length", "decode": 6.4337079327013935, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n7", "ptok": 107, "ctok": 512, "ttft": 1.4058103822171688, "e2e": 80.8315017730929, "finish": "length", "decode": 6.433688446673378, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n8", "ptok": 116, "ctok": 512, "ttft": 1.4057165579870343, "e2e": 80.83062450960279, "finish": "length", "decode": 6.433753109381616, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n9", "ptok": 111, "ctok": 512, "ttft": 1.4056087341159582, "e2e": 80.83080249279737, "finish": "length", "decode": 6.433728744752182, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n10", "ptok": 133, "ctok": 512, "ttft": 1.4076311332173645, "e2e": 80.8326051812619, "finish": "length", "decode": 6.4337487377237235, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n11", "ptok": 135, "ctok": 512, "ttft": 1.4069604142569005, "e2e": 80.83130218926817, "finish": "length", "decode": 6.433797194218568, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n12", "ptok": 111, "ctok": 512, "ttft": 1.4064104622229934, "e2e": 80.8311025891453, "finish": "length", "decode": 6.433769942824628, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n13", "ptok": 105, "ctok": 512, "ttft": 1.407014172989875, "e2e": 80.83285052375868, "finish": "length", "decode": 6.433678276641474, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n14", "ptok": 145, "ctok": 512, "ttft": 1.407461069058627, "e2e": 80.83160066884011, "finish": "length", "decode": 6.433815776160182, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n15", "ptok": 111, "ctok": 512, "ttft": 1.4074203339405358, "e2e": 80.83216148521751, "finish": "length", "decode": 6.433874885051241, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n16", "ptok": 106, "ctok": 512, "ttft": 1.4066264140419662, "e2e": 80.83133044606075, "finish": "length", "decode": 6.433768885172766, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n17", "ptok": 109, "ctok": 512, "ttft": 1.406652525998652, "e2e": 80.83149089291692, "finish": "length", "decode": 6.4337577752284325, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n18", "ptok": 104, "ctok": 512, "ttft": 1.4050241908989847, "e2e": 80.83147138915956, "finish": "length", "decode": 6.433627779562179, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n19", "ptok": 107, "ctok": 512, "ttft": 1.4053832148201764, "e2e": 80.83412831602618, "finish": "length", "decode": 6.433440988745831, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n20", "ptok": 116, "ctok": 512, "ttft": 1.404978847131133, "e2e": 80.83223569300026, "finish": "length", "decode": 6.433562423357044, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n21", "ptok": 111, "ctok": 512, "ttft": 1.4540798207744956, "e2e": 81.0587545959279, "finish": "length", "decode": 6.419229034019641, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n22", "ptok": 133, "ctok": 512, "ttft": 1.453896813094616, "e2e": 81.06121955486014, "finish": "length", "decode": 6.419009637891728, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n23", "ptok": 135, "ctok": 512, "ttft": 1.4543699813075364, "e2e": 81.05909897992387, "finish": "length", "decode": 6.419220811461135, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n24", "ptok": 111, "ctok": 512, "ttft": 1.454376397188753, "e2e": 81.0600054753013, "finish": "length", "decode": 6.41914743499433, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n25", "ptok": 105, "ctok": 512, "ttft": 1.4537598849274218, "e2e": 81.05946587584913, "finish": "length", "decode": 6.419140064077275, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n26", "ptok": 145, "ctok": 512, "ttft": 1.4538961728103459, "e2e": 81.0617767390795, "finish": "length", "decode": 6.418964618913735, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n27", "ptok": 111, "ctok": 512, "ttft": 1.454214812722057, "e2e": 81.06093353871256, "finish": "length", "decode": 6.419059651629405, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n28", "ptok": 106, "ctok": 512, "ttft": 1.4534726687707007, "e2e": 81.05981469107792, "finish": "length", "decode": 6.4190888879649135, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n29", "ptok": 109, "ctok": 512, "ttft": 1.4526790059171617, "e2e": 81.05940165184438, "finish": "length", "decode": 6.41906471421632, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n30", "ptok": 104, "ctok": 512, "ttft": 1.4534168299287558, "e2e": 81.06067339610308, "finish": "length", "decode": 6.419016546556802, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n31", "ptok": 107, "ctok": 512, "ttft": 1.453238413669169, "e2e": 81.05987200373784, "finish": "length", "decode": 6.419066409457032, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n32", "ptok": 116, "ctok": 512, "ttft": 1.6451068399474025, "e2e": 82.86759803676978, "finish": "length", "decode": 6.291368717947767, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n33", "ptok": 111, "ctok": 512, "ttft": 1.5344723472371697, "e2e": 82.86982768401504, "finish": "length", "decode": 6.282637789942255, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n34", "ptok": 133, "ctok": 512, "ttft": 1.5341178351081908, "e2e": 82.86990718822926, "finish": "length", "decode": 6.282600184224203, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n35", "ptok": 135, "ctok": 512, "ttft": 1.533940315246582, "e2e": 82.87012510793284, "finish": "length", "decode": 6.282569473882369, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n36", "ptok": 111, "ctok": 512, "ttft": 1.432616570033133, "e2e": 82.88071270333603, "finish": "length", "decode": 6.273938516489396, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n37", "ptok": 105, "ctok": 512, "ttft": 1.430120282806456, "e2e": 82.88063235068694, "finish": "length", "decode": 6.27375252498416, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n38", "ptok": 145, "ctok": 512, "ttft": 1.4300735467113554, "e2e": 82.87988433614373, "finish": "length", "decode": 6.2738050516832855, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n39", "ptok": 111, "ctok": 512, "ttft": 1.428183020092547, "e2e": 82.88019548682496, "finish": "length", "decode": 6.273636275563646, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n40", "ptok": 106, "ctok": 512, "ttft": 1.4287258838303387, "e2e": 82.88028452685103, "finish": "length", "decode": 6.273680956354298, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n41", "ptok": 109, "ctok": 512, "ttft": 1.4294383791275322, "e2e": 82.88059079926461, "finish": "length", "decode": 6.273712109691381, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n42", "ptok": 104, "ctok": 512, "ttft": 1.4297565869055688, "e2e": 82.88088211091235, "finish": "length", "decode": 6.273712802288575, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n43", "ptok": 107, "ctok": 512, "ttft": 1.4274201560765505, "e2e": 82.88152881385759, "finish": "length", "decode": 6.273478511586988, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n44", "ptok": 116, "ctok": 512, "ttft": 1.4280003802850842, "e2e": 82.88079491024837, "finish": "length", "decode": 6.273586619235082, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n45", "ptok": 111, "ctok": 512, "ttft": 1.427438779734075, "e2e": 82.8819812941365, "finish": "length", "decode": 6.273449924828854, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n46", "ptok": 133, "ctok": 512, "ttft": 1.4284424120560288, "e2e": 82.88128686323762, "finish": "length", "decode": 6.273575839954102, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n47", "ptok": 135, "ctok": 512, "ttft": 1.4274867796339095, "e2e": 82.88195135770366, "finish": "length", "decode": 6.273446767733816, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n48", "ptok": 111, "ctok": 512, "ttft": 1.4263915326446295, "e2e": 82.88133970974013, "finish": "length", "decode": 6.2734138449977355, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n49", "ptok": 105, "ctok": 512, "ttft": 1.4258971000090241, "e2e": 82.88138057431206, "finish": "length", "decode": 6.273373182630034, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n50", "ptok": 145, "ctok": 512, "ttft": 1.425484268926084, "e2e": 82.88218207703903, "finish": "length", "decode": 6.273283131961102, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n51", "ptok": 111, "ctok": 512, "ttft": 1.4258484290912747, "e2e": 82.88143559871241, "finish": "length", "decode": 6.273368238864009, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n52", "ptok": 106, "ctok": 512, "ttft": 1.4258065889589489, "e2e": 82.88170828577131, "finish": "length", "decode": 6.273342078276662, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n53", "ptok": 109, "ctok": 512, "ttft": 1.2507779658772051, "e2e": 82.74658429203555, "finish": "length", "decode": 6.270265239099723, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n54", "ptok": 104, "ctok": 512, "ttft": 1.2497201580554247, "e2e": 82.74621795583516, "finish": "length", "decode": 6.270218261905217, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n55", "ptok": 107, "ctok": 512, "ttft": 1.2489171819761395, "e2e": 82.74603402009234, "finish": "length", "decode": 6.270162694230916, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n56", "ptok": 116, "ctok": 512, "ttft": 1.2485192632302642, "e2e": 82.74585958803073, "finish": "length", "decode": 6.270146478425982, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n57", "ptok": 111, "ctok": 512, "ttft": 1.249148318078369, "e2e": 82.74580285185948, "finish": "length", "decode": 6.270200999373539, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n58", "ptok": 133, "ctok": 512, "ttft": 1.2494639977812767, "e2e": 82.74502360401675, "finish": "length", "decode": 6.270285290198657, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n59", "ptok": 135, "ctok": 512, "ttft": 1.247659759130329, "e2e": 82.74571453174576, "finish": "length", "decode": 6.270096362793599, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n60", "ptok": 111, "ctok": 512, "ttft": 1.2481543510220945, "e2e": 82.74540587607771, "finish": "length", "decode": 6.270156097395223, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n61", "ptok": 105, "ctok": 512, "ttft": 1.2470781109295785, "e2e": 82.74584901100025, "finish": "length", "decode": 6.270039851993336, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n62", "ptok": 145, "ctok": 512, "ttft": 1.2480790549889207, "e2e": 82.74541659699753, "finish": "length", "decode": 6.270148729836869, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 32, "tag": "c32r2n63", "ptok": 111, "ctok": 512, "ttft": 1.2472276319749653, "e2e": 82.74564621178433, "finish": "length", "decode": 6.270062703387567, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n0", "ptok": 111, "ctok": 512, "ttft": 1.3884792109020054, "e2e": 107.16789963003248, "finish": "length", "decode": 4.830812815493272, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n1", "ptok": 105, "ctok": 512, "ttft": 2.229862118139863, "e2e": 107.61723429476842, "finish": "length", "decode": 4.848779968395629, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n2", "ptok": 145, "ctok": 512, "ttft": 1.871000605635345, "e2e": 107.39638752769679, "finish": "length", "decode": 4.842440055564069, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n3", "ptok": 111, "ctok": 512, "ttft": 2.2307599731720984, "e2e": 107.61628299904987, "finish": "length", "decode": 4.848865850887081, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n4", "ptok": 106, "ctok": 512, "ttft": 2.228771893773228, "e2e": 107.61618603859097, "finish": "length", "decode": 4.848777509658633, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n5", "ptok": 109, "ctok": 512, "ttft": 2.2291590459644794, "e2e": 107.61707211798057, "finish": "length", "decode": 4.848754653970563, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n6", "ptok": 104, "ctok": 512, "ttft": 2.2282532709650695, "e2e": 107.61569613590837, "finish": "length", "decode": 4.8487772998684635, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n7", "ptok": 107, "ctok": 512, "ttft": 2.2279169028624892, "e2e": 107.61669664690271, "finish": "length", "decode": 4.848714919742535, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n8", "ptok": 116, "ctok": 512, "ttft": 2.2276012552902102, "e2e": 107.61560512706637, "finish": "length", "decode": 4.848751795565166, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n9", "ptok": 111, "ctok": 512, "ttft": 2.227303174789995, "e2e": 107.61591443885118, "finish": "length", "decode": 4.848722335490971, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n10", "ptok": 133, "ctok": 512, "ttft": 2.2273514149710536, "e2e": 107.6158930468373, "finish": "length", "decode": 4.848727260953895, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n11", "ptok": 135, "ctok": 512, "ttft": 2.2272379589267075, "e2e": 107.61718450207263, "finish": "length", "decode": 4.848661449598422, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n12", "ptok": 111, "ctok": 512, "ttft": 2.2267600880004466, "e2e": 107.61626034323126, "finish": "length", "decode": 4.848682445805853, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n13", "ptok": 105, "ctok": 512, "ttft": 2.2269297032617033, "e2e": 107.6158128711395, "finish": "length", "decode": 4.8487097985316865, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n14", "ptok": 145, "ctok": 512, "ttft": 2.226372247096151, "e2e": 107.61726563796401, "finish": "length", "decode": 4.848618033511578, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n15", "ptok": 111, "ctok": 512, "ttft": 2.226266279350966, "e2e": 107.6160829514265, "finish": "length", "decode": 4.848667005779072, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n16", "ptok": 106, "ctok": 512, "ttft": 2.226065814960748, "e2e": 107.61551970336586, "finish": "length", "decode": 4.848684615824588, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n17", "ptok": 109, "ctok": 512, "ttft": 2.2257104557938874, "e2e": 107.61646099807695, "finish": "length", "decode": 4.848625543226208, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n18", "ptok": 104, "ctok": 512, "ttft": 2.225860184058547, "e2e": 107.61660119099542, "finish": "length", "decode": 4.848624967560577, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n19", "ptok": 107, "ctok": 512, "ttft": 2.2251514000818133, "e2e": 107.6155922790058, "finish": "length", "decode": 4.848639311982285, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n20", "ptok": 116, "ctok": 512, "ttft": 2.2950733290053904, "e2e": 107.8814630000852, "finish": "length", "decode": 4.839643314171675, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n21", "ptok": 111, "ctok": 512, "ttft": 2.294589440803975, "e2e": 107.88195061590523, "finish": "length", "decode": 4.839596100708105, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n22", "ptok": 133, "ctok": 512, "ttft": 2.2942845448851585, "e2e": 107.8811593358405, "finish": "length", "decode": 4.839618412567597, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n23", "ptok": 135, "ctok": 512, "ttft": 2.2941984650678933, "e2e": 107.88175997603685, "finish": "length", "decode": 4.839587705968549, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n24", "ptok": 111, "ctok": 512, "ttft": 2.293885169085115, "e2e": 107.88217074330896, "finish": "length", "decode": 4.839554088371522, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n25", "ptok": 105, "ctok": 512, "ttft": 2.2936396980658174, "e2e": 107.88168634427711, "finish": "length", "decode": 4.839571877263331, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n26", "ptok": 145, "ctok": 512, "ttft": 2.2941840179264545, "e2e": 107.88299815123901, "finish": "length", "decode": 4.839530382338996, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n27", "ptok": 111, "ctok": 512, "ttft": 2.2933489298447967, "e2e": 107.88187423208728, "finish": "length", "decode": 4.839543294254436, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n28", "ptok": 106, "ctok": 512, "ttft": 2.293251282069832, "e2e": 107.88211419899017, "finish": "length", "decode": 4.839542857189977, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n29", "ptok": 109, "ctok": 512, "ttft": 2.293293986003846, "e2e": 107.88214250328019, "finish": "length", "decode": 4.839527784127679, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n30", "ptok": 104, "ctok": 512, "ttft": 2.2927648019976914, "e2e": 107.8816157518886, "finish": "length", "decode": 4.839527408619187, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n31", "ptok": 107, "ctok": 512, "ttft": 2.292856242042035, "e2e": 107.88229877501726, "finish": "length", "decode": 4.839499892461374, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n32", "ptok": 116, "ctok": 512, "ttft": 2.2925525777973235, "e2e": 107.88238221500069, "finish": "length", "decode": 4.839503784975034, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n33", "ptok": 111, "ctok": 512, "ttft": 2.2928064349107444, "e2e": 107.88308306317776, "finish": "length", "decode": 4.839461547648901, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n34", "ptok": 133, "ctok": 512, "ttft": 2.2921890430152416, "e2e": 107.88298576697707, "finish": "length", "decode": 4.839438631544013, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n35", "ptok": 135, "ctok": 512, "ttft": 2.291572099085897, "e2e": 107.882086743135, "finish": "length", "decode": 4.839451083213767, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n36", "ptok": 111, "ctok": 512, "ttft": 2.291943219024688, "e2e": 107.88296570302919, "finish": "length", "decode": 4.839428767774998, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n37", "ptok": 105, "ctok": 512, "ttft": 2.364226778037846, "e2e": 108.12573291920125, "finish": "length", "decode": 4.831627745105993, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n38", "ptok": 145, "ctok": 512, "ttft": 2.3649739138782024, "e2e": 108.12541991099715, "finish": "length", "decode": 4.8316776320421235, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n39", "ptok": 111, "ctok": 512, "ttft": 2.3643525382503867, "e2e": 108.12577077420428, "finish": "length", "decode": 4.831631656451103, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n40", "ptok": 106, "ctok": 512, "ttft": 2.3648711619898677, "e2e": 108.12575019802898, "finish": "length", "decode": 4.831656047588997, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n41", "ptok": 109, "ctok": 512, "ttft": 2.364836410153657, "e2e": 108.12586386222392, "finish": "length", "decode": 4.831649308181609, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n42", "ptok": 104, "ctok": 512, "ttft": 2.3637939309701324, "e2e": 108.12595703080297, "finish": "length", "decode": 4.8315968767162945, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n43", "ptok": 107, "ctok": 512, "ttft": 2.364656107034534, "e2e": 108.12599298311397, "finish": "length", "decode": 4.831638827788117, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n44", "ptok": 116, "ctok": 512, "ttft": 2.364498474635184, "e2e": 108.12606861488894, "finish": "length", "decode": 4.831624694167176, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n45", "ptok": 111, "ctok": 512, "ttft": 2.364576170220971, "e2e": 108.1261335592717, "finish": "length", "decode": 4.8316251838581685, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n46", "ptok": 133, "ctok": 512, "ttft": 2.3636957709677517, "e2e": 108.12608856614679, "finish": "length", "decode": 4.831586353451163, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n47", "ptok": 135, "ctok": 512, "ttft": 2.363606027327478, "e2e": 108.12611559033394, "finish": "length", "decode": 4.831580919716331, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n48", "ptok": 111, "ctok": 512, "ttft": 2.3639451297931373, "e2e": 108.12638154206797, "finish": "length", "decode": 4.831584246872051, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n49", "ptok": 105, "ctok": 512, "ttft": 2.363119659014046, "e2e": 108.12576971808448, "finish": "length", "decode": 4.831578210862756, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n50", "ptok": 145, "ctok": 512, "ttft": 2.362810572143644, "e2e": 108.12581287138164, "finish": "length", "decode": 4.8315614104564055, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n51", "ptok": 111, "ctok": 512, "ttft": 2.3625325239263475, "e2e": 108.1257113032043, "finish": "length", "decode": 4.831554058063118, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n52", "ptok": 106, "ctok": 512, "ttft": 2.362631866708398, "e2e": 108.12577338283882, "finish": "length", "decode": 4.831552914123144, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n53", "ptok": 109, "ctok": 512, "ttft": 2.3621979961171746, "e2e": 108.12571667833254, "finish": "length", "decode": 4.831535230975403, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n54", "ptok": 104, "ctok": 512, "ttft": 2.447859675157815, "e2e": 108.61034179897979, "finish": "length", "decode": 4.813379755505658, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n55", "ptok": 107, "ctok": 512, "ttft": 2.447737834881991, "e2e": 108.61030167108402, "finish": "length", "decode": 4.813374851557105, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n56", "ptok": 116, "ctok": 512, "ttft": 2.4474233724176884, "e2e": 108.61036515934393, "finish": "length", "decode": 4.813357235178924, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n57", "ptok": 111, "ctok": 512, "ttft": 2.447304059751332, "e2e": 108.61037651868537, "finish": "length", "decode": 4.813350998704001, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n58", "ptok": 133, "ctok": 512, "ttft": 2.4471881720237434, "e2e": 108.61030069505796, "finish": "length", "decode": 4.813349539139511, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n59", "ptok": 135, "ctok": 512, "ttft": 2.4469998199492693, "e2e": 108.61028080666438, "finish": "length", "decode": 4.813341531164285, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n60", "ptok": 111, "ctok": 512, "ttft": 2.44668583618477, "e2e": 108.6103877350688, "finish": "length", "decode": 4.813323418105426, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n61", "ptok": 105, "ctok": 512, "ttft": 2.446705723647028, "e2e": 108.61060626292601, "finish": "length", "decode": 4.81331442944016, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n62", "ptok": 145, "ctok": 512, "ttft": 2.4464750038459897, "e2e": 108.6101844869554, "finish": "length", "decode": 4.813323175079642, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n63", "ptok": 111, "ctok": 512, "ttft": 2.4463815479539335, "e2e": 108.61048389412463, "finish": "length", "decode": 4.813305768704019, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n64", "ptok": 106, "ctok": 512, "ttft": 1.8508222047239542, "e2e": 81.4811909487471, "finish": "length", "decode": 6.417163001628938, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n65", "ptok": 109, "ctok": 512, "ttft": 1.6727121472358704, "e2e": 81.41438987897709, "finish": "length", "decode": 6.40820157567938, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n66", "ptok": 104, "ctok": 512, "ttft": 1.5051463688723743, "e2e": 81.35849780915305, "finish": "length", "decode": 6.399241395950681, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n67", "ptok": 107, "ctok": 512, "ttft": 1.502670113928616, "e2e": 81.35906523279846, "finish": "length", "decode": 6.398993420313371, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n68", "ptok": 116, "ctok": 512, "ttft": 1.504048336762935, "e2e": 81.35961550381035, "finish": "length", "decode": 6.399056127213773, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n69", "ptok": 111, "ctok": 512, "ttft": 1.502329682931304, "e2e": 81.35976204881445, "finish": "length", "decode": 6.39891656702431, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n70", "ptok": 133, "ctok": 512, "ttft": 1.5021901298314333, "e2e": 81.36066174320877, "finish": "length", "decode": 6.398829856686706, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n71", "ptok": 135, "ctok": 512, "ttft": 1.501969266217202, "e2e": 81.35990291228518, "finish": "length", "decode": 6.398874141001669, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n72", "ptok": 111, "ctok": 512, "ttft": 1.502275346312672, "e2e": 81.3592022722587, "finish": "length", "decode": 6.398956420423043, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n73", "ptok": 105, "ctok": 512, "ttft": 1.5012687076814473, "e2e": 81.36069195205346, "finish": "length", "decode": 6.398753758551457, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n74", "ptok": 145, "ctok": 512, "ttft": 1.5006016995757818, "e2e": 81.36140572698787, "finish": "length", "decode": 6.39863626371457, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n75", "ptok": 111, "ctok": 512, "ttft": 1.5002674120478332, "e2e": 81.36168097378686, "finish": "length", "decode": 6.398594256811703, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n76", "ptok": 106, "ctok": 512, "ttft": 1.5010646269656718, "e2e": 81.36023071920499, "finish": "length", "decode": 6.398773533585571, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n77", "ptok": 109, "ctok": 512, "ttft": 1.500672611873597, "e2e": 81.36174635076895, "finish": "length", "decode": 6.398624641515407, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n78", "ptok": 104, "ctok": 512, "ttft": 1.5010275719687343, "e2e": 81.36218822281808, "finish": "length", "decode": 6.398615358896885, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n79", "ptok": 107, "ctok": 512, "ttft": 1.500559524167329, "e2e": 81.36326694115996, "finish": "length", "decode": 6.398491672503432, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n80", "ptok": 116, "ctok": 512, "ttft": 1.4994269800372422, "e2e": 81.36175563000143, "finish": "length", "decode": 6.398523086844909, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n81", "ptok": 111, "ctok": 512, "ttft": 1.4997645639814436, "e2e": 81.36209577415138, "finish": "length", "decode": 6.398516126041522, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n82", "ptok": 133, "ctok": 512, "ttft": 1.548628211952746, "e2e": 81.46622651536018, "finish": "length", "decode": 6.394092041692589, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n83", "ptok": 135, "ctok": 512, "ttft": 1.4976589647121727, "e2e": 81.36196062201634, "finish": "length", "decode": 6.398362644126988, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n84", "ptok": 111, "ctok": 512, "ttft": 1.283730034250766, "e2e": 81.20244240015745, "finish": "length", "decode": 6.394006882923434, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n85", "ptok": 105, "ctok": 512, "ttft": 1.2831868031062186, "e2e": 81.201758896932, "finish": "length", "decode": 6.394014644274906, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n86", "ptok": 145, "ctok": 512, "ttft": 1.2843016819097102, "e2e": 81.20231745578349, "finish": "length", "decode": 6.394060658066471, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n87", "ptok": 111, "ctok": 512, "ttft": 1.2835611710324883, "e2e": 81.20242486475036, "finish": "length", "decode": 6.393991822620923, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n88", "ptok": 106, "ctok": 512, "ttft": 1.2829342749901116, "e2e": 81.20224542496726, "finish": "length", "decode": 6.393957800323472, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n89", "ptok": 109, "ctok": 512, "ttft": 1.2831420511938632, "e2e": 81.20257600024343, "finish": "length", "decode": 6.3939426404455375, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n90", "ptok": 104, "ctok": 512, "ttft": 1.2827150109224021, "e2e": 81.20354278292507, "finish": "length", "decode": 6.393838384967585, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n91", "ptok": 107, "ctok": 512, "ttft": 1.281430035829544, "e2e": 81.20226270519197, "finish": "length", "decode": 6.393835721086421, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n92", "ptok": 116, "ctok": 512, "ttft": 1.282082388177514, "e2e": 81.20252111973241, "finish": "length", "decode": 6.393866214287507, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n93", "ptok": 111, "ctok": 512, "ttft": 1.2818210278637707, "e2e": 81.20304588787258, "finish": "length", "decode": 6.393804935214029, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n94", "ptok": 133, "ctok": 512, "ttft": 1.2810430596582592, "e2e": 81.20311771193519, "finish": "length", "decode": 6.393738038023469, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 1, "conc": 64, "tag": "c64r1n95", "ptok": 135, "ctok": 512, "ttft": 1.2807966438122094, "e2e": 81.20323697477579, "finish": "length", "decode": 6.393709916716849, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n0", "ptok": 111, "ctok": 512, "ttft": 1.9392631095834076, "e2e": 108.85160139901564, "finish": "length", "decode": 4.779621832523285, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n1", "ptok": 105, "ctok": 512, "ttft": 1.4446826041676104, "e2e": 108.6299347593449, "finish": "length", "decode": 4.767450934215301, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n2", "ptok": 145, "ctok": 512, "ttft": 1.938647333998233, "e2e": 108.85037424834445, "finish": "length", "decode": 4.779652531772672, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n3", "ptok": 111, "ctok": 512, "ttft": 1.9387300708331168, "e2e": 108.85210357513279, "finish": "length", "decode": 4.779573132109152, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n4", "ptok": 106, "ctok": 512, "ttft": 1.938181574922055, "e2e": 108.85116200800985, "finish": "length", "decode": 4.779591608580284, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n5", "ptok": 109, "ctok": 512, "ttft": 2.2673750333487988, "e2e": 109.07023677742109, "finish": "length", "decode": 4.784520070285571, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n6", "ptok": 104, "ctok": 512, "ttft": 2.267301464919001, "e2e": 109.07077037682757, "finish": "length", "decode": 4.7844920049009785, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n7", "ptok": 107, "ctok": 512, "ttft": 2.267135097179562, "e2e": 109.07146020093933, "finish": "length", "decode": 4.784458665277918, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n8", "ptok": 116, "ctok": 512, "ttft": 2.2671744571998715, "e2e": 109.07193437591195, "finish": "length", "decode": 4.784441322982576, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n9", "ptok": 111, "ctok": 512, "ttft": 2.266560504678637, "e2e": 109.07149386359379, "finish": "length", "decode": 4.784430379145418, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n10", "ptok": 133, "ctok": 512, "ttft": 2.266048521734774, "e2e": 109.07170551270247, "finish": "length", "decode": 4.784401092736655, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n11", "ptok": 135, "ctok": 512, "ttft": 2.266032937914133, "e2e": 109.07202383177355, "finish": "length", "decode": 4.7843837380093035, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n12", "ptok": 111, "ctok": 512, "ttft": 2.2657902822829783, "e2e": 109.0724474801682, "finish": "length", "decode": 4.7843537612759475, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n13", "ptok": 105, "ctok": 512, "ttft": 2.2654438503086567, "e2e": 109.07257951144129, "finish": "length", "decode": 4.78433357230699, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n14", "ptok": 145, "ctok": 512, "ttft": 2.2648317073471844, "e2e": 109.07239992823452, "finish": "length", "decode": 4.784312810810392, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n15", "ptok": 111, "ctok": 512, "ttft": 2.264954953920096, "e2e": 109.07282429467887, "finish": "length", "decode": 4.7843018603649, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n16", "ptok": 106, "ctok": 512, "ttft": 2.2647441858425736, "e2e": 109.07312709465623, "finish": "length", "decode": 4.784271413779271, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n17", "ptok": 109, "ctok": 512, "ttft": 2.2640094510279596, "e2e": 109.07282533496618, "finish": "length", "decode": 4.784256046636776, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n18", "ptok": 104, "ctok": 512, "ttft": 2.263494491111487, "e2e": 109.07286528730765, "finish": "length", "decode": 4.784236556487482, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n19", "ptok": 107, "ctok": 512, "ttft": 2.263202667236328, "e2e": 109.07317271037027, "finish": "length", "decode": 4.784204902439576, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n20", "ptok": 116, "ctok": 512, "ttft": 2.2632369878701866, "e2e": 109.07406717399135, "finish": "length", "decode": 4.784167697604256, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n21", "ptok": 111, "ctok": 512, "ttft": 2.2630010042339563, "e2e": 109.07339943107218, "finish": "length", "decode": 4.7841872696219845, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n22", "ptok": 133, "ctok": 512, "ttft": 2.335194008424878, "e2e": 109.33819662826136, "finish": "length", "decode": 4.775570188008411, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n23", "ptok": 135, "ctok": 512, "ttft": 2.334895895794034, "e2e": 109.33799120411277, "finish": "length", "decode": 4.775564828828364, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n24", "ptok": 111, "ctok": 512, "ttft": 2.3343481682240963, "e2e": 109.33940939605236, "finish": "length", "decode": 4.775476444171789, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n25", "ptok": 105, "ctok": 512, "ttft": 2.333993464242667, "e2e": 109.3375193811953, "finish": "length", "decode": 4.7755446089111455, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n26", "ptok": 145, "ctok": 512, "ttft": 2.333908568136394, "e2e": 109.33765154099092, "finish": "length", "decode": 4.775536098567086, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n27", "ptok": 111, "ctok": 512, "ttft": 2.333781079854816, "e2e": 109.3378865798004, "finish": "length", "decode": 4.775519370042265, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n28", "ptok": 106, "ctok": 512, "ttft": 2.3337531611323357, "e2e": 109.33782698074356, "finish": "length", "decode": 4.775520409025254, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n29", "ptok": 109, "ctok": 512, "ttft": 2.3335374328307807, "e2e": 109.3378146449104, "finish": "length", "decode": 4.775512150105983, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n30", "ptok": 104, "ctok": 512, "ttft": 2.3334602806717157, "e2e": 109.33789570070803, "finish": "length", "decode": 4.775505048711413, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n31", "ptok": 107, "ctok": 512, "ttft": 2.333078217227012, "e2e": 109.33732821326703, "finish": "length", "decode": 4.775512054425259, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n32", "ptok": 116, "ctok": 512, "ttft": 2.333108888939023, "e2e": 109.3377781319432, "finish": "length", "decode": 4.775493381669828, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n33", "ptok": 111, "ctok": 512, "ttft": 2.3331737206317484, "e2e": 109.3383326116018, "finish": "length", "decode": 4.775471382983552, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n34", "ptok": 133, "ctok": 512, "ttft": 2.332869241014123, "e2e": 109.33805229188874, "finish": "length", "decode": 4.775471082375826, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n35", "ptok": 135, "ctok": 512, "ttft": 2.332150314003229, "e2e": 109.33785970043391, "finish": "length", "decode": 4.775446743957381, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n36", "ptok": 111, "ctok": 512, "ttft": 2.3317617708817124, "e2e": 109.33731986116618, "finish": "length", "decode": 4.7754536224000335, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n37", "ptok": 105, "ctok": 512, "ttft": 2.331218139268458, "e2e": 109.33686637319624, "finish": "length", "decode": 4.775449409520927, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n38", "ptok": 145, "ctok": 512, "ttft": 2.331117033958435, "e2e": 109.33629613276571, "finish": "length", "decode": 4.775474533392207, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n39", "ptok": 111, "ctok": 512, "ttft": 2.4096409929916263, "e2e": 109.60379966534674, "finish": "length", "decode": 4.767054549746215, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n40", "ptok": 106, "ctok": 512, "ttft": 2.409610961098224, "e2e": 109.60415672138333, "finish": "length", "decode": 4.76703489638752, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n41", "ptok": 109, "ctok": 512, "ttft": 2.40918801818043, "e2e": 109.60387617675588, "finish": "length", "decode": 4.767028521821627, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n42", "ptok": 104, "ctok": 512, "ttft": 2.409006610047072, "e2e": 109.60396041721106, "finish": "length", "decode": 4.767017443293008, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n43", "ptok": 107, "ctok": 512, "ttft": 2.4086623219773173, "e2e": 109.60385489696637, "finish": "length", "decode": 4.767011262229448, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n44", "ptok": 116, "ctok": 512, "ttft": 2.4083827226422727, "e2e": 109.60357867367566, "finish": "length", "decode": 4.767006623791659, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n45", "ptok": 111, "ctok": 512, "ttft": 2.408090850804001, "e2e": 109.6033379859291, "finish": "length", "decode": 4.767006519194929, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n46", "ptok": 133, "ctok": 512, "ttft": 2.4073219881393015, "e2e": 109.60283609805629, "finish": "length", "decode": 4.766991969298288, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n47", "ptok": 135, "ctok": 512, "ttft": 2.4073050119914114, "e2e": 109.6027886737138, "finish": "length", "decode": 4.7669950900574705, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n48", "ptok": 111, "ctok": 512, "ttft": 2.4057887252420187, "e2e": 109.60140577936545, "finish": "length", "decode": 4.766988018236612, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n49", "ptok": 105, "ctok": 512, "ttft": 2.404930149205029, "e2e": 109.60077395522967, "finish": "length", "decode": 4.7669800997322564, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n50", "ptok": 145, "ctok": 512, "ttft": 2.403992517851293, "e2e": 109.60024238703772, "finish": "length", "decode": 4.7669601844756535, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n51", "ptok": 111, "ctok": 512, "ttft": 2.403849733993411, "e2e": 109.59971978003159, "finish": "length", "decode": 4.76697766492015, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n52", "ptok": 106, "ctok": 512, "ttft": 2.403854022268206, "e2e": 109.60021506017074, "finish": "length", "decode": 4.766956517306929, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n53", "ptok": 109, "ctok": 512, "ttft": 2.4037827579304576, "e2e": 109.60037617990747, "finish": "length", "decode": 4.766944522677974, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n54", "ptok": 104, "ctok": 512, "ttft": 2.403656037990004, "e2e": 109.60035077203065, "finish": "length", "decode": 4.7669403966540385, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n55", "ptok": 107, "ctok": 512, "ttft": 2.4033623738214374, "e2e": 109.60022181086242, "finish": "length", "decode": 4.766932815612045, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n56", "ptok": 116, "ctok": 512, "ttft": 2.5025330539792776, "e2e": 110.07457653898746, "finish": "length", "decode": 4.750308002210971, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n57", "ptok": 111, "ctok": 512, "ttft": 2.402876229956746, "e2e": 109.59988117124885, "finish": "length", "decode": 4.766926440552981, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n58", "ptok": 133, "ctok": 512, "ttft": 2.501911119092256, "e2e": 110.07423129118979, "finish": "length", "decode": 4.750294108001165, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n59", "ptok": 135, "ctok": 512, "ttft": 2.5017583668231964, "e2e": 110.07449095509946, "finish": "length", "decode": 4.750276473393715, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n60", "ptok": 111, "ctok": 512, "ttft": 2.5010717269033194, "e2e": 110.07398730702698, "finish": "length", "decode": 4.750268523433023, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n61", "ptok": 105, "ctok": 512, "ttft": 2.499602288939059, "e2e": 110.07287618797272, "finish": "length", "decode": 4.750253790778474, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n62", "ptok": 145, "ctok": 512, "ttft": 2.4990383847616613, "e2e": 110.07202084502205, "finish": "length", "decode": 4.750267012858163, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n63", "ptok": 111, "ctok": 512, "ttft": 2.49870976107195, "e2e": 110.07183335581794, "finish": "length", "decode": 4.750261234842624, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n64", "ptok": 106, "ctok": 512, "ttft": 1.828044645022601, "e2e": 82.12401358922943, "finish": "length", "decode": 6.363966162608923, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n65", "ptok": 109, "ctok": 512, "ttft": 1.659746089950204, "e2e": 82.07406835677102, "finish": "length", "decode": 6.354596648805533, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n66", "ptok": 104, "ctok": 512, "ttft": 1.6587949553504586, "e2e": 82.07372518908232, "finish": "length", "decode": 6.354543352231594, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n67", "ptok": 107, "ctok": 512, "ttft": 1.6583856912329793, "e2e": 82.07349394122139, "finish": "length", "decode": 6.354531505272284, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n68", "ptok": 116, "ctok": 512, "ttft": 1.6576416436582804, "e2e": 82.07375453272834, "finish": "length", "decode": 6.354451397353826, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n69", "ptok": 111, "ctok": 512, "ttft": 1.489738850388676, "e2e": 82.01124190399423, "finish": "length", "decode": 6.3461400515958015, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n70", "ptok": 133, "ctok": 512, "ttft": 1.489624289330095, "e2e": 82.01069196825847, "finish": "length", "decode": 6.346171319630715, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n71", "ptok": 135, "ctok": 512, "ttft": 1.4883072660304606, "e2e": 82.0102247367613, "finish": "length", "decode": 6.3461003072431605, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n72", "ptok": 111, "ctok": 512, "ttft": 1.4868785957805812, "e2e": 82.00966030498967, "finish": "length", "decode": 6.346032243443511, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n73", "ptok": 105, "ctok": 512, "ttft": 1.486727748066187, "e2e": 82.00949414493516, "finish": "length", "decode": 6.346034838538285, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n74", "ptok": 145, "ctok": 512, "ttft": 1.487592323217541, "e2e": 82.00923148915172, "finish": "length", "decode": 6.346122445379932, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n75", "ptok": 111, "ctok": 512, "ttft": 1.486848291940987, "e2e": 82.00912278611213, "finish": "length", "decode": 6.346074579355133, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n76", "ptok": 106, "ctok": 512, "ttft": 1.4864083398133516, "e2e": 82.00838512182236, "finish": "length", "decode": 6.346100274506984, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n77", "ptok": 109, "ctok": 512, "ttft": 1.4848605170845985, "e2e": 82.00829153787345, "finish": "length", "decode": 6.345980904873251, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n78", "ptok": 104, "ctok": 512, "ttft": 1.4840220059268177, "e2e": 82.00826621009037, "finish": "length", "decode": 6.345918459727523, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n79", "ptok": 107, "ctok": 512, "ttft": 1.484511286020279, "e2e": 82.00753662688658, "finish": "length", "decode": 6.346013963302713, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n80", "ptok": 116, "ctok": 512, "ttft": 1.4832761497236788, "e2e": 82.00830404972658, "finish": "length", "decode": 6.345856714263348, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n81", "ptok": 111, "ctok": 512, "ttft": 1.4825185989029706, "e2e": 82.00753808300942, "finish": "length", "decode": 6.345857368679805, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n82", "ptok": 133, "ctok": 512, "ttft": 1.4828427587635815, "e2e": 82.00642150687054, "finish": "length", "decode": 6.34596859560379, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n83", "ptok": 135, "ctok": 512, "ttft": 1.4818913522176445, "e2e": 82.00599326798692, "finish": "length", "decode": 6.345927373194627, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n84", "ptok": 111, "ctok": 512, "ttft": 1.4810564881190658, "e2e": 82.00591186014935, "finish": "length", "decode": 6.345869016860277, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n85", "ptok": 105, "ctok": 512, "ttft": 1.4806684567593038, "e2e": 82.00578146008775, "finish": "length", "decode": 6.345849996273199, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n86", "ptok": 145, "ctok": 512, "ttft": 1.2681414252147079, "e2e": 81.82105029094964, "finish": "length", "decode": 6.34366034990242, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n87", "ptok": 111, "ctok": 512, "ttft": 1.267624449916184, "e2e": 81.82087715528905, "finish": "length", "decode": 6.343631859658829, "kind": "code"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n88", "ptok": 106, "ctok": 512, "ttft": 1.2669252343475819, "e2e": 81.8215477312915, "finish": "length", "decode": 6.34352506405398, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n89", "ptok": 109, "ctok": 512, "ttft": 1.2674978896975517, "e2e": 81.82123829098418, "finish": "length", "decode": 6.343593134663, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n90", "ptok": 104, "ctok": 512, "ttft": 1.2659157630987465, "e2e": 81.8199400040321, "finish": "length", "decode": 6.343571959241733, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n91", "ptok": 107, "ctok": 512, "ttft": 1.2666017948649824, "e2e": 81.81988926790655, "finish": "length", "decode": 6.3436603826501, "kind": "prose"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n92", "ptok": 116, "ctok": 512, "ttft": 1.2669762098230422, "e2e": 81.81948038889095, "finish": "length", "decode": 6.343689743776735, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n93", "ptok": 111, "ctok": 512, "ttft": 1.2659072829410434, "e2e": 81.82047392381355, "finish": "length", "decode": 6.3435294436982, "kind": "json"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n94", "ptok": 133, "ctok": 512, "ttft": 1.2654192671179771, "e2e": 81.81924675637856, "finish": "length", "decode": 6.343587663757483, "kind": "reason"}
+{"label": "vllm-gptoss120b", "run": 2, "conc": 64, "tag": "c64r2n95", "ptok": 135, "ctok": 512, "ttft": 1.2666104659438133, "e2e": 81.81966822780669, "finish": "length", "decode": 6.3436479033881366, "kind": "reason"}
+
+### nvidia-smi samples, one every 2 s
+timestamp, power.draw [W], clocks.current.graphics [MHz], temperature.gpu
+2026/12/03 01:56:35.164, 11.11 W, 2398 MHz, 41
+2026/12/03 01:56:37.171, 34.16 W, 2528 MHz, 45
+2026/12/03 01:56:39.172, 34.62 W, 2522 MHz, 46
+2026/12/03 01:56:41.172, 34.40 W, 2522 MHz, 47
+2026/12/03 01:56:43.172, 34.55 W, 2522 MHz, 47
+2026/12/03 01:56:45.173, 35.10 W, 2522 MHz, 48
+2026/12/03 01:56:47.173, 35.11 W, 2522 MHz, 48
+2026/12/03 01:56:49.173, 35.06 W, 2522 MHz, 48
+2026/12/03 01:56:51.174, 35.26 W, 2522 MHz, 48
+2026/12/03 01:56:53.174, 34.77 W, 2522 MHz, 49
+2026/12/03 01:56:55.174, 35.27 W, 2522 MHz, 49
+2026/12/03 01:56:57.175, 35.30 W, 2522 MHz, 49
+2026/12/03 01:56:59.175, 37.32 W, 2515 MHz, 50
+2026/12/03 01:57:01.176, 35.42 W, 2522 MHz, 50
+2026/12/03 01:57:03.176, 35.45 W, 2522 MHz, 50
+2026/12/03 01:57:05.176, 35.47 W, 2522 MHz, 50
+2026/12/03 01:57:07.177, 35.44 W, 2522 MHz, 51
+2026/12/03 01:57:09.177, 35.57 W, 2522 MHz, 51
+2026/12/03 01:57:11.178, 35.62 W, 2522 MHz, 51
+2026/12/03 01:57:13.178, 35.59 W, 2522 MHz, 51
+2026/12/03 01:57:15.178, 35.62 W, 2522 MHz, 51
+2026/12/03 01:57:17.179, 35.63 W, 2522 MHz, 51
+2026/12/03 01:57:19.179, 35.72 W, 2522 MHz, 51
+2026/12/03 01:57:21.180, 35.76 W, 2522 MHz, 52
+2026/12/03 01:57:23.180, 35.78 W, 2522 MHz, 52
+2026/12/03 01:57:25.180, 35.74 W, 2522 MHz, 52
+2026/12/03 01:57:27.181, 35.79 W, 2522 MHz, 52
+2026/12/03 01:57:29.181, 38.05 W, 2522 MHz, 53
+2026/12/03 01:57:31.182, 35.93 W, 2522 MHz, 53
+2026/12/03 01:57:33.182, 35.87 W, 2522 MHz, 53
+2026/12/03 01:57:35.182, 35.89 W, 2522 MHz, 53
+2026/12/03 01:57:37.183, 36.00 W, 2522 MHz, 53
+2026/12/03 01:57:39.183, 36.03 W, 2522 MHz, 53
+2026/12/03 01:57:41.183, 35.97 W, 2522 MHz, 53
+2026/12/03 01:57:43.183, 37.88 W, 2515 MHz, 55
+2026/12/03 01:57:45.184, 36.00 W, 2496 MHz, 54
+2026/12/03 01:57:47.184, 36.22 W, 2502 MHz, 54
+2026/12/03 01:57:49.184, 36.17 W, 2502 MHz, 54
+2026/12/03 01:57:51.185, 36.13 W, 2502 MHz, 54
+2026/12/03 01:57:53.185, 36.18 W, 2496 MHz, 54
+2026/12/03 01:57:55.185, 35.86 W, 2502 MHz, 54
+2026/12/03 01:57:57.186, 36.27 W, 2502 MHz, 54
+2026/12/03 01:57:59.186, 36.18 W, 2496 MHz, 55
+2026/12/03 01:58:01.186, 36.24 W, 2496 MHz, 55
+2026/12/03 01:58:03.187, 36.27 W, 2502 MHz, 55
+2026/12/03 01:58:05.187, 36.35 W, 2496 MHz, 55
+2026/12/03 01:58:07.188, 36.33 W, 2496 MHz, 55
+2026/12/03 01:58:09.188, 36.33 W, 2502 MHz, 55
+2026/12/03 01:58:11.189, 36.28 W, 2496 MHz, 55
+2026/12/03 01:58:13.189, 38.34 W, 2502 MHz, 55
+2026/12/03 01:58:15.189, 36.39 W, 2502 MHz, 56
+2026/12/03 01:58:17.190, 36.48 W, 2496 MHz, 56
+2026/12/03 01:58:19.190, 36.52 W, 2496 MHz, 56
+2026/12/03 01:58:21.190, 36.49 W, 2496 MHz, 56
+2026/12/03 01:58:23.191, 36.59 W, 2496 MHz, 56
+2026/12/03 01:58:25.191, 36.57 W, 2502 MHz, 56
+2026/12/03 01:58:27.192, 36.66 W, 2502 MHz, 56
+2026/12/03 01:58:29.192, 36.46 W, 2496 MHz, 56
+2026/12/03 01:58:31.192, 36.55 W, 2496 MHz, 56
+2026/12/03 01:58:33.193, 36.63 W, 2502 MHz, 56
+2026/12/03 01:58:35.193, 36.62 W, 2496 MHz, 57
+2026/12/03 01:58:37.194, 36.63 W, 2502 MHz, 57
+2026/12/03 01:58:39.194, 36.62 W, 2502 MHz, 57
+2026/12/03 01:58:41.195, 36.68 W, 2496 MHz, 57
+2026/12/03 01:58:43.195, 39.08 W, 2502 MHz, 57
+2026/12/03 01:58:45.195, 36.69 W, 2496 MHz, 57
+2026/12/03 01:58:47.196, 36.67 W, 2502 MHz, 57
+2026/12/03 01:58:49.196, 36.74 W, 2502 MHz, 57
+2026/12/03 01:58:51.196, 36.78 W, 2496 MHz, 57
+2026/12/03 01:58:53.197, 37.04 W, 2502 MHz, 57
+2026/12/03 01:58:55.197, 36.78 W, 2502 MHz, 57
+2026/12/03 01:58:57.198, 36.62 W, 2502 MHz, 57
+2026/12/03 01:58:59.198, 36.72 W, 2502 MHz, 57
+2026/12/03 01:59:01.199, 36.81 W, 2496 MHz, 58
+2026/12/03 01:59:03.199, 36.86 W, 2502 MHz, 58
+2026/12/03 01:59:05.200, 36.80 W, 2496 MHz, 58
+2026/12/03 01:59:07.200, 36.83 W, 2502 MHz, 58
+2026/12/03 01:59:09.200, 36.94 W, 2496 MHz, 58
+2026/12/03 01:59:11.201, 36.90 W, 2509 MHz, 58
+2026/12/03 01:59:13.201, 39.36 W, 2502 MHz, 58
+2026/12/03 01:59:15.202, 36.84 W, 2502 MHz, 58
+2026/12/03 01:59:17.202, 36.90 W, 2502 MHz, 58
+2026/12/03 01:59:19.202, 36.90 W, 2502 MHz, 58
+2026/12/03 01:59:21.203, 37.01 W, 2502 MHz, 58
+2026/12/03 01:59:23.203, 36.83 W, 2502 MHz, 58
+2026/12/03 01:59:25.203, 36.90 W, 2496 MHz, 59
+2026/12/03 01:59:27.204, 36.64 W, 2509 MHz, 59
+2026/12/03 01:59:29.204, 36.90 W, 2496 MHz, 59
+2026/12/03 01:59:31.204, 37.00 W, 2502 MHz, 59
+2026/12/03 01:59:33.205, 37.09 W, 2502 MHz, 59
+2026/12/03 01:59:35.205, 36.96 W, 2502 MHz, 59
+2026/12/03 01:59:37.205, 37.09 W, 2496 MHz, 59
+2026/12/03 01:59:39.206, 37.17 W, 2502 MHz, 59
+2026/12/03 01:59:41.206, 37.06 W, 2502 MHz, 59
+2026/12/03 01:59:43.207, 39.16 W, 2496 MHz, 59
+2026/12/03 01:59:45.207, 37.12 W, 2502 MHz, 59
+2026/12/03 01:59:47.208, 37.18 W, 2502 MHz, 59
+2026/12/03 01:59:49.208, 37.19 W, 2496 MHz, 59
+2026/12/03 01:59:51.209, 37.15 W, 2496 MHz, 59
+2026/12/03 01:59:53.209, 37.18 W, 2496 MHz, 59
+2026/12/03 01:59:55.209, 36.91 W, 2502 MHz, 60
+2026/12/03 01:59:57.210, 37.10 W, 2496 MHz, 60
+2026/12/03 01:59:59.210, 37.17 W, 2496 MHz, 60
+2026/12/03 02:00:01.211, 37.07 W, 2496 MHz, 60
+2026/12/03 02:00:03.212, 37.18 W, 2502 MHz, 60
+2026/12/03 02:00:05.212, 37.21 W, 2502 MHz, 60
+2026/12/03 02:00:07.213, 36.93 W, 2502 MHz, 60
+2026/12/03 02:00:09.213, 36.44 W, 2502 MHz, 60
+2026/12/03 02:00:11.214, 37.02 W, 2502 MHz, 60
+2026/12/03 02:00:13.215, 39.87 W, 2496 MHz, 60
+2026/12/03 02:00:15.215, 37.06 W, 2502 MHz, 60
+2026/12/03 02:00:17.215, 37.38 W, 2502 MHz, 60
+2026/12/03 02:00:19.216, 36.67 W, 2509 MHz, 60
+2026/12/03 02:00:21.216, 37.03 W, 2496 MHz, 60
+2026/12/03 02:00:23.216, 37.32 W, 2502 MHz, 61
+2026/12/03 02:00:25.216, 36.75 W, 2502 MHz, 61
+2026/12/03 02:00:27.217, 37.41 W, 2502 MHz, 61
+2026/12/03 02:00:29.217, 37.37 W, 2496 MHz, 61
+2026/12/03 02:00:31.217, 37.48 W, 2502 MHz, 61
+2026/12/03 02:00:33.218, 37.42 W, 2496 MHz, 61
+2026/12/03 02:00:35.218, 37.11 W, 2496 MHz, 61
+2026/12/03 02:00:37.218, 37.36 W, 2502 MHz, 61
+2026/12/03 02:00:39.219, 37.47 W, 2502 MHz, 61
+2026/12/03 02:00:41.219, 37.56 W, 2502 MHz, 61
+2026/12/03 02:00:43.219, 39.58 W, 2496 MHz, 61
+2026/12/03 02:00:45.220, 37.47 W, 2502 MHz, 61
+2026/12/03 02:00:47.220, 37.49 W, 2496 MHz, 61
+2026/12/03 02:00:49.220, 37.58 W, 2496 MHz, 61
+2026/12/03 02:00:51.221, 37.58 W, 2502 MHz, 61
+2026/12/03 02:00:53.221, 37.48 W, 2502 MHz, 61
+2026/12/03 02:00:55.222, 37.59 W, 2502 MHz, 61
+2026/12/03 02:00:57.222, 37.53 W, 2496 MHz, 62
+2026/12/03 02:00:59.222, 37.67 W, 2502 MHz, 62
+2026/12/03 02:01:01.223, 37.58 W, 2496 MHz, 61
+2026/12/03 02:01:03.223, 37.62 W, 2502 MHz, 61
+2026/12/03 02:01:05.224, 37.59 W, 2502 MHz, 62
+2026/12/03 02:01:07.224, 37.62 W, 2502 MHz, 62
+2026/12/03 02:01:09.224, 37.64 W, 2496 MHz, 61
+2026/12/03 02:01:11.225, 37.60 W, 2502 MHz, 61
+2026/12/03 02:01:13.225, 39.60 W, 2483 MHz, 62
+2026/12/03 02:01:15.226, 37.58 W, 2496 MHz, 62
+2026/12/03 02:01:17.227, 37.65 W, 2496 MHz, 62
+2026/12/03 02:01:19.227, 37.71 W, 2496 MHz, 62
+2026/12/03 02:01:21.227, 37.65 W, 2502 MHz, 62
+2026/12/03 02:01:23.227, 37.47 W, 2502 MHz, 62
+2026/12/03 02:01:25.228, 37.56 W, 2502 MHz, 62
+2026/12/03 02:01:27.228, 37.66 W, 2496 MHz, 62
+2026/12/03 02:01:29.229, 37.57 W, 2502 MHz, 62
+2026/12/03 02:01:31.229, 37.63 W, 2502 MHz, 62
+2026/12/03 02:01:33.230, 37.67 W, 2502 MHz, 62
+2026/12/03 02:01:35.231, 37.58 W, 2496 MHz, 62
+2026/12/03 02:01:37.231, 37.49 W, 2496 MHz, 62
+2026/12/03 02:01:39.232, 37.72 W, 2496 MHz, 62
+2026/12/03 02:01:41.232, 37.67 W, 2502 MHz, 62
+2026/12/03 02:01:43.232, 40.01 W, 2502 MHz, 62
+2026/12/03 02:01:45.233, 37.74 W, 2496 MHz, 62
+2026/12/03 02:01:47.234, 37.66 W, 2496 MHz, 62
+2026/12/03 02:01:49.234, 37.72 W, 2502 MHz, 62
+2026/12/03 02:01:51.235, 37.70 W, 2502 MHz, 62
+2026/12/03 02:01:53.235, 37.69 W, 2502 MHz, 62
+2026/12/03 02:01:55.236, 37.71 W, 2496 MHz, 62
+2026/12/03 02:01:57.236, 37.65 W, 2496 MHz, 62
+2026/12/03 02:01:59.237, 37.45 W, 2483 MHz, 62
+2026/12/03 02:02:01.237, 37.59 W, 2483 MHz, 62
+2026/12/03 02:02:03.238, 37.69 W, 2483 MHz, 62
+2026/12/03 02:02:05.238, 37.72 W, 2483 MHz, 62
+2026/12/03 02:02:07.239, 37.69 W, 2483 MHz, 62
+2026/12/03 02:02:09.239, 37.62 W, 2483 MHz, 63
+2026/12/03 02:02:11.239, 37.75 W, 2483 MHz, 63
+2026/12/03 02:02:13.240, 40.11 W, 2483 MHz, 63
+2026/12/03 02:02:15.240, 37.75 W, 2483 MHz, 63
+2026/12/03 02:02:17.240, 37.65 W, 2483 MHz, 62
+2026/12/03 02:02:19.241, 37.69 W, 2476 MHz, 63
+2026/12/03 02:02:21.241, 37.75 W, 2483 MHz, 63
+2026/12/03 02:02:23.241, 37.70 W, 2483 MHz, 63
+2026/12/03 02:02:25.242, 37.74 W, 2476 MHz, 63
+2026/12/03 02:02:27.242, 37.65 W, 2476 MHz, 63
+2026/12/03 02:02:29.243, 37.77 W, 2483 MHz, 63
+2026/12/03 02:02:31.243, 37.76 W, 2483 MHz, 63
+2026/12/03 02:02:33.244, 37.84 W, 2483 MHz, 63
+2026/12/03 02:02:35.244, 37.75 W, 2483 MHz, 63
+2026/12/03 02:02:37.244, 37.72 W, 2483 MHz, 63
+2026/12/03 02:02:39.245, 37.84 W, 2483 MHz, 63
+2026/12/03 02:02:41.245, 37.81 W, 2483 MHz, 63
+2026/12/03 02:02:43.245, 41.92 W, 2483 MHz, 63
+2026/12/03 02:02:45.246, 37.90 W, 2489 MHz, 63
+2026/12/03 02:02:47.247, 38.10 W, 2489 MHz, 63
+2026/12/03 02:02:49.247, 38.24 W, 2489 MHz, 63
+2026/12/03 02:02:51.248, 38.45 W, 2489 MHz, 64
+2026/12/03 02:02:53.248, 38.42 W, 2489 MHz, 63
+2026/12/03 02:02:55.249, 38.38 W, 2489 MHz, 64
+2026/12/03 02:02:57.249, 38.35 W, 2489 MHz, 64
+2026/12/03 02:02:59.250, 38.44 W, 2489 MHz, 64
+2026/12/03 02:03:01.250, 38.33 W, 2489 MHz, 64
+2026/12/03 02:03:03.251, 38.44 W, 2489 MHz, 64
+2026/12/03 02:03:05.251, 38.34 W, 2489 MHz, 64
+2026/12/03 02:03:07.252, 38.54 W, 2489 MHz, 64
+2026/12/03 02:03:09.252, 38.45 W, 2489 MHz, 64
+2026/12/03 02:03:11.252, 38.49 W, 2489 MHz, 64
+2026/12/03 02:03:13.253, 38.38 W, 2489 MHz, 64
+2026/12/03 02:03:15.253, 38.33 W, 2489 MHz, 64
+2026/12/03 02:03:17.253, 39.82 W, 2489 MHz, 67
+2026/12/03 02:03:19.254, 38.53 W, 2489 MHz, 64
+2026/12/03 02:03:21.254, 38.24 W, 2489 MHz, 64
+2026/12/03 02:03:23.255, 38.35 W, 2489 MHz, 64
+2026/12/03 02:03:25.255, 38.45 W, 2489 MHz, 64
+2026/12/03 02:03:27.255, 38.39 W, 2489 MHz, 64
+2026/12/03 02:03:29.256, 38.50 W, 2489 MHz, 64
+2026/12/03 02:03:31.256, 38.45 W, 2489 MHz, 64
+2026/12/03 02:03:33.257, 38.55 W, 2489 MHz, 64
+2026/12/03 02:03:35.258, 42.68 W, 2489 MHz, 64
+2026/12/03 02:03:37.258, 38.50 W, 2489 MHz, 64
+2026/12/03 02:03:39.259, 38.45 W, 2489 MHz, 64
+2026/12/03 02:03:41.259, 38.35 W, 2489 MHz, 64
+2026/12/03 02:03:43.259, 38.42 W, 2489 MHz, 64
+2026/12/03 02:03:45.260, 38.53 W, 2489 MHz, 64
+2026/12/03 02:03:47.260, 38.28 W, 2489 MHz, 64
+2026/12/03 02:03:49.260, 38.48 W, 2489 MHz, 64
+2026/12/03 02:03:51.261, 38.36 W, 2489 MHz, 64
+2026/12/03 02:03:53.261, 38.49 W, 2489 MHz, 64
+2026/12/03 02:03:55.262, 38.62 W, 2489 MHz, 65
+2026/12/03 02:03:57.263, 38.54 W, 2489 MHz, 65
+2026/12/03 02:03:59.263, 38.49 W, 2489 MHz, 65
+2026/12/03 02:04:01.263, 38.70 W, 2489 MHz, 65
+2026/12/03 02:04:03.264, 38.72 W, 2489 MHz, 65
+2026/12/03 02:04:05.264, 38.55 W, 2489 MHz, 65
+2026/12/03 02:04:07.264, 38.61 W, 2489 MHz, 65
+2026/12/03 02:04:09.265, 41.22 W, 2489 MHz, 65
+2026/12/03 02:04:11.265, 38.57 W, 2489 MHz, 65
+2026/12/03 02:04:13.265, 38.56 W, 2489 MHz, 65
+2026/12/03 02:04:15.266, 38.69 W, 2489 MHz, 65
+2026/12/03 02:04:17.267, 38.74 W, 2489 MHz, 65
+2026/12/03 02:04:19.267, 38.63 W, 2489 MHz, 65
+2026/12/03 02:04:21.268, 38.63 W, 2489 MHz, 65
+2026/12/03 02:04:23.268, 38.66 W, 2489 MHz, 65
+2026/12/03 02:04:25.268, 38.65 W, 2489 MHz, 65
+2026/12/03 02:04:27.269, 42.64 W, 2483 MHz, 65
+2026/12/03 02:04:29.269, 38.54 W, 2489 MHz, 65
+2026/12/03 02:04:31.269, 38.69 W, 2489 MHz, 65
+2026/12/03 02:04:33.270, 38.77 W, 2489 MHz, 65
+2026/12/03 02:04:35.270, 38.72 W, 2489 MHz, 65
+2026/12/03 02:04:37.270, 38.71 W, 2489 MHz, 65
+2026/12/03 02:04:39.271, 38.70 W, 2489 MHz, 65
+2026/12/03 02:04:41.272, 38.79 W, 2489 MHz, 65
+2026/12/03 02:04:43.272, 38.75 W, 2489 MHz, 65
+2026/12/03 02:04:45.272, 40.37 W, 2489 MHz, 65
+2026/12/03 02:04:47.273, 38.63 W, 2489 MHz, 65
+2026/12/03 02:04:49.273, 38.80 W, 2489 MHz, 65
+2026/12/03 02:04:51.273, 38.75 W, 2489 MHz, 65
+2026/12/03 02:04:53.274, 38.66 W, 2489 MHz, 65
+2026/12/03 02:04:55.274, 38.86 W, 2489 MHz, 65
+2026/12/03 02:04:57.274, 38.64 W, 2489 MHz, 65
+2026/12/03 02:04:59.275, 38.95 W, 2489 MHz, 65
+2026/12/03 02:05:01.275, 38.77 W, 2489 MHz, 65
+2026/12/03 02:05:03.276, 38.60 W, 2489 MHz, 65
+2026/12/03 02:05:05.277, 38.87 W, 2489 MHz, 66
+2026/12/03 02:05:07.277, 38.61 W, 2489 MHz, 66
+2026/12/03 02:05:09.277, 38.85 W, 2489 MHz, 66
+2026/12/03 02:05:11.278, 38.73 W, 2489 MHz, 66
+2026/12/03 02:05:13.278, 38.73 W, 2489 MHz, 65
+2026/12/03 02:05:15.279, 38.83 W, 2489 MHz, 66
+2026/12/03 02:05:17.279, 38.87 W, 2489 MHz, 66
+2026/12/03 02:05:19.280, 42.67 W, 2483 MHz, 68
+2026/12/03 02:05:21.280, 38.91 W, 2489 MHz, 66
+2026/12/03 02:05:23.281, 38.95 W, 2489 MHz, 66
+2026/12/03 02:05:25.281, 39.00 W, 2489 MHz, 66
+2026/12/03 02:05:27.282, 38.91 W, 2489 MHz, 66
+2026/12/03 02:05:29.282, 38.82 W, 2489 MHz, 66
+2026/12/03 02:05:31.282, 38.86 W, 2489 MHz, 66
+2026/12/03 02:05:33.283, 39.01 W, 2489 MHz, 66
+2026/12/03 02:05:35.283, 39.02 W, 2489 MHz, 66
+2026/12/03 02:05:37.283, 42.04 W, 2489 MHz, 66
+2026/12/03 02:05:39.284, 38.90 W, 2489 MHz, 66
+2026/12/03 02:05:41.284, 39.06 W, 2489 MHz, 66
+2026/12/03 02:05:43.285, 39.04 W, 2489 MHz, 66
+2026/12/03 02:05:45.285, 39.12 W, 2489 MHz, 66
+2026/12/03 02:05:47.285, 38.62 W, 2489 MHz, 66
+2026/12/03 02:05:49.286, 38.99 W, 2489 MHz, 66
+2026/12/03 02:05:51.286, 39.11 W, 2489 MHz, 66
+2026/12/03 02:05:53.286, 39.14 W, 2489 MHz, 66
+2026/12/03 02:05:55.287, 38.95 W, 2489 MHz, 66
+2026/12/03 02:05:57.287, 38.95 W, 2489 MHz, 66
+2026/12/03 02:05:59.287, 39.09 W, 2489 MHz, 66
+2026/12/03 02:06:01.288, 39.13 W, 2489 MHz, 66
+2026/12/03 02:06:03.289, 39.04 W, 2489 MHz, 66
+2026/12/03 02:06:05.289, 38.62 W, 2489 MHz, 66
+2026/12/03 02:06:07.290, 38.93 W, 2489 MHz, 66
+2026/12/03 02:06:09.291, 39.07 W, 2489 MHz, 67
+2026/12/03 02:06:11.292, 38.87 W, 2483 MHz, 67
+2026/12/03 02:06:13.292, 41.05 W, 2489 MHz, 67
+2026/12/03 02:06:15.293, 40.85 W, 2489 MHz, 67
+2026/12/03 02:06:17.293, 40.83 W, 2489 MHz, 67
+2026/12/03 02:06:19.294, 40.97 W, 2489 MHz, 67
+2026/12/03 02:06:21.294, 41.04 W, 2489 MHz, 67
+2026/12/03 02:06:23.295, 40.01 W, 2489 MHz, 67
+2026/12/03 02:06:25.295, 40.69 W, 2489 MHz, 67
+2026/12/03 02:06:27.295, 40.85 W, 2489 MHz, 67
+2026/12/03 02:06:29.296, 40.88 W, 2489 MHz, 68
+2026/12/03 02:06:31.296, 40.68 W, 2489 MHz, 68
+2026/12/03 02:06:33.296, 40.90 W, 2489 MHz, 68
+2026/12/03 02:06:35.297, 41.27 W, 2489 MHz, 68
+2026/12/03 02:06:37.297, 46.72 W, 2489 MHz, 68
+2026/12/03 02:06:39.297, 40.17 W, 2489 MHz, 68
+2026/12/03 02:06:41.298, 39.59 W, 2489 MHz, 68
+2026/12/03 02:06:43.298, 40.49 W, 2489 MHz, 68
+2026/12/03 02:06:45.299, 40.59 W, 2489 MHz, 68
+2026/12/03 02:06:47.299, 39.94 W, 2489 MHz, 69
+2026/12/03 02:06:49.299, 40.71 W, 2489 MHz, 69
+2026/12/03 02:06:51.300, 41.03 W, 2489 MHz, 69
+2026/12/03 02:06:53.300, 41.40 W, 2489 MHz, 69
+2026/12/03 02:06:55.301, 41.32 W, 2489 MHz, 69
+2026/12/03 02:06:57.301, 40.78 W, 2489 MHz, 69
+2026/12/03 02:06:59.301, 41.16 W, 2489 MHz, 68
+2026/12/03 02:07:01.302, 48.10 W, 2489 MHz, 72
+2026/12/03 02:07:03.303, 41.42 W, 2489 MHz, 68
+2026/12/03 02:07:05.303, 41.33 W, 2489 MHz, 68
+2026/12/03 02:07:07.303, 40.96 W, 2489 MHz, 68
+2026/12/03 02:07:09.304, 40.79 W, 2489 MHz, 68
+2026/12/03 02:07:11.304, 40.61 W, 2489 MHz, 68
+2026/12/03 02:07:13.305, 39.05 W, 2489 MHz, 67
+2026/12/03 02:07:15.305, 40.38 W, 2489 MHz, 68
+2026/12/03 02:07:17.306, 40.76 W, 2489 MHz, 68
+2026/12/03 02:07:19.306, 40.74 W, 2489 MHz, 67
+2026/12/03 02:07:21.306, 39.70 W, 2489 MHz, 67
+2026/12/03 02:07:23.307, 40.52 W, 2489 MHz, 67
+2026/12/03 02:07:25.307, 40.96 W, 2489 MHz, 67
+2026/12/03 02:07:27.307, 40.20 W, 2489 MHz, 67
+2026/12/03 02:07:29.308, 40.94 W, 2489 MHz, 67
+2026/12/03 02:07:31.308, 40.71 W, 2489 MHz, 67
+2026/12/03 02:07:33.309, 39.88 W, 2489 MHz, 67
+2026/12/03 02:07:35.310, 40.67 W, 2489 MHz, 67
+2026/12/03 02:07:37.311, 40.75 W, 2489 MHz, 67
+2026/12/03 02:07:39.311, 40.88 W, 2489 MHz, 66
+2026/12/03 02:07:41.312, 40.10 W, 2489 MHz, 66
+2026/12/03 02:07:43.313, 40.73 W, 2489 MHz, 66
+2026/12/03 02:07:45.314, 40.58 W, 2489 MHz, 66
+2026/12/03 02:07:47.315, 40.78 W, 2489 MHz, 66
+2026/12/03 02:07:49.316, 40.73 W, 2489 MHz, 66
+2026/12/03 02:07:51.316, 40.44 W, 2489 MHz, 66
+2026/12/03 02:07:53.317, 45.56 W, 2476 MHz, 66
+2026/12/03 02:07:55.317, 39.12 W, 2489 MHz, 66
+2026/12/03 02:07:57.318, 39.58 W, 2489 MHz, 66
+2026/12/03 02:07:59.318, 40.57 W, 2489 MHz, 66
+2026/12/03 02:08:01.319, 40.58 W, 2489 MHz, 66
+2026/12/03 02:08:03.320, 40.49 W, 2489 MHz, 66
+2026/12/03 02:08:05.320, 40.65 W, 2489 MHz, 65
+2026/12/03 02:08:07.321, 40.54 W, 2489 MHz, 65
+2026/12/03 02:08:09.321, 40.52 W, 2489 MHz, 65
+2026/12/03 02:08:11.322, 40.37 W, 2489 MHz, 65
+2026/12/03 02:08:13.322, 40.42 W, 2489 MHz, 65
+2026/12/03 02:08:15.323, 40.51 W, 2489 MHz, 65
+2026/12/03 02:08:17.323, 47.49 W, 2489 MHz, 65
+2026/12/03 02:08:19.324, 40.62 W, 2489 MHz, 65
+2026/12/03 02:08:21.324, 40.52 W, 2489 MHz, 65
+2026/12/03 02:08:23.325, 40.71 W, 2489 MHz, 65
+2026/12/03 02:08:25.325, 40.66 W, 2489 MHz, 65
+2026/12/03 02:08:27.326, 40.67 W, 2489 MHz, 65
+2026/12/03 02:08:29.326, 40.48 W, 2489 MHz, 65
+2026/12/03 02:08:31.327, 40.55 W, 2489 MHz, 65
+2026/12/03 02:08:33.327, 40.60 W, 2489 MHz, 65
+2026/12/03 02:08:35.328, 40.48 W, 2489 MHz, 64
+2026/12/03 02:08:37.329, 40.63 W, 2489 MHz, 65
+2026/12/03 02:08:39.329, 40.59 W, 2489 MHz, 64
+2026/12/03 02:08:41.329, 40.61 W, 2489 MHz, 64
+2026/12/03 02:08:43.330, 51.42 W, 2489 MHz, 65
+2026/12/03 02:08:45.330, 41.95 W, 2489 MHz, 65
+2026/12/03 02:08:47.331, 41.83 W, 2489 MHz, 65
+2026/12/03 02:08:49.332, 41.92 W, 2489 MHz, 65
+2026/12/03 02:08:51.332, 41.99 W, 2489 MHz, 65
+2026/12/03 02:08:53.333, 42.05 W, 2489 MHz, 65
+2026/12/03 02:08:55.333, 41.96 W, 2489 MHz, 65
+2026/12/03 02:08:57.334, 41.96 W, 2489 MHz, 65
+2026/12/03 02:08:59.334, 42.13 W, 2489 MHz, 65
+2026/12/03 02:09:01.335, 42.05 W, 2489 MHz, 64
+2026/12/03 02:09:03.335, 41.95 W, 2489 MHz, 64
+2026/12/03 02:09:05.335, 41.89 W, 2489 MHz, 64
+2026/12/03 02:09:07.336, 41.84 W, 2489 MHz, 64
+2026/12/03 02:09:09.337, 41.95 W, 2489 MHz, 64
+2026/12/03 02:09:11.337, 41.89 W, 2489 MHz, 64
+2026/12/03 02:09:13.338, 41.89 W, 2489 MHz, 64
+2026/12/03 02:09:15.339, 41.81 W, 2489 MHz, 64
+2026/12/03 02:09:17.340, 42.08 W, 2489 MHz, 64
+2026/12/03 02:09:19.341, 41.94 W, 2489 MHz, 64
+2026/12/03 02:09:21.341, 41.01 W, 2489 MHz, 64
+2026/12/03 02:09:23.342, 40.32 W, 2489 MHz, 64
+2026/12/03 02:09:25.343, 40.37 W, 2489 MHz, 64
+2026/12/03 02:09:27.343, 40.40 W, 2489 MHz, 64
+2026/12/03 02:09:29.344, 40.44 W, 2489 MHz, 64
+2026/12/03 02:09:31.344, 40.42 W, 2489 MHz, 64
+2026/12/03 02:09:33.345, 40.38 W, 2489 MHz, 63
+2026/12/03 02:09:35.345, 40.43 W, 2489 MHz, 64
+2026/12/03 02:09:37.346, 40.39 W, 2489 MHz, 64
+2026/12/03 02:09:39.346, 40.34 W, 2489 MHz, 64
+2026/12/03 02:09:41.346, 40.19 W, 2489 MHz, 63
+2026/12/03 02:09:43.347, 40.39 W, 2489 MHz, 63
+2026/12/03 02:09:45.347, 40.50 W, 2489 MHz, 64
+2026/12/03 02:09:47.348, 41.59 W, 2489 MHz, 64
+2026/12/03 02:09:49.348, 41.68 W, 2489 MHz, 64
+2026/12/03 02:09:51.349, 41.72 W, 2489 MHz, 64
+2026/12/03 02:09:53.350, 41.84 W, 2489 MHz, 64
+2026/12/03 02:09:55.350, 41.89 W, 2489 MHz, 64
+2026/12/03 02:09:57.350, 41.81 W, 2489 MHz, 64
+2026/12/03 02:09:59.351, 41.73 W, 2489 MHz, 64
+2026/12/03 02:10:01.351, 41.67 W, 2489 MHz, 64
+2026/12/03 02:10:03.352, 41.98 W, 2489 MHz, 64
+2026/12/03 02:10:05.352, 41.80 W, 2489 MHz, 64
+2026/12/03 02:10:07.353, 41.77 W, 2489 MHz, 64
+2026/12/03 02:10:09.353, 41.76 W, 2489 MHz, 64
+2026/12/03 02:10:11.353, 41.78 W, 2489 MHz, 64
+2026/12/03 02:10:13.354, 41.75 W, 2489 MHz, 64
+2026/12/03 02:10:15.354, 41.85 W, 2489 MHz, 64
+2026/12/03 02:10:17.355, 41.75 W, 2489 MHz, 64
+2026/12/03 02:10:19.355, 41.69 W, 2489 MHz, 64
+2026/12/03 02:10:21.355, 41.91 W, 2489 MHz, 64
+2026/12/03 02:10:23.356, 41.87 W, 2489 MHz, 64
+2026/12/03 02:10:25.356, 40.26 W, 2489 MHz, 64
+2026/12/03 02:10:27.357, 40.16 W, 2489 MHz, 63
+2026/12/03 02:10:29.357, 40.33 W, 2489 MHz, 64
+2026/12/03 02:10:31.357, 40.24 W, 2489 MHz, 63
+2026/12/03 02:10:33.358, 40.32 W, 2489 MHz, 63
+2026/12/03 02:10:35.359, 40.27 W, 2489 MHz, 63
+2026/12/03 02:10:37.359, 40.23 W, 2489 MHz, 63
+2026/12/03 02:10:39.360, 40.23 W, 2489 MHz, 63
+2026/12/03 02:10:41.360, 40.31 W, 2489 MHz, 63
+2026/12/03 02:10:43.361, 40.18 W, 2489 MHz, 63
+2026/12/03 02:10:45.361, 40.19 W, 2489 MHz, 63
+2026/12/03 02:10:47.361, 40.35 W, 2489 MHz, 63
+2026/12/03 02:10:49.362, 40.50 W, 2489 MHz, 63
+2026/12/03 02:10:51.362, 42.37 W, 2489 MHz, 64
+2026/12/03 02:10:53.363, 42.15 W, 2483 MHz, 64
+2026/12/03 02:10:55.364, 42.09 W, 2489 MHz, 64
+2026/12/03 02:10:57.364, 42.18 W, 2483 MHz, 64
+2026/12/03 02:10:59.364, 42.21 W, 2483 MHz, 64
+2026/12/03 02:11:01.365, 42.12 W, 2483 MHz, 64
+2026/12/03 02:11:03.365, 42.06 W, 2483 MHz, 64
+2026/12/03 02:11:05.366, 42.18 W, 2483 MHz, 64
+2026/12/03 02:11:07.367, 42.11 W, 2483 MHz, 64
+2026/12/03 02:11:09.367, 42.11 W, 2483 MHz, 64
+2026/12/03 02:11:11.368, 41.91 W, 2483 MHz, 63
+2026/12/03 02:11:13.368, 41.89 W, 2483 MHz, 64
+2026/12/03 02:11:15.369, 42.45 W, 2483 MHz, 64
+2026/12/03 02:11:17.370, 42.11 W, 2483 MHz, 64
+2026/12/03 02:11:19.370, 42.18 W, 2483 MHz, 64
+2026/12/03 02:11:21.371, 42.08 W, 2483 MHz, 64
+2026/12/03 02:11:23.371, 42.18 W, 2483 MHz, 64
+2026/12/03 02:11:25.372, 42.16 W, 2483 MHz, 64
+2026/12/03 02:11:27.374, 42.15 W, 2483 MHz, 64
+2026/12/03 02:11:29.374, 42.06 W, 2483 MHz, 64
+2026/12/03 02:11:31.375, 42.10 W, 2483 MHz, 64
+2026/12/03 02:11:33.376, 42.13 W, 2483 MHz, 64
+2026/12/03 02:11:35.376, 42.16 W, 2483 MHz, 64
+2026/12/03 02:11:37.377, 41.86 W, 2483 MHz, 63
+2026/12/03 02:11:39.377, 42.16 W, 2489 MHz, 64
+2026/12/03 02:11:41.377, 42.23 W, 2483 MHz, 64
+2026/12/03 02:11:43.378, 42.17 W, 2483 MHz, 64
+2026/12/03 02:11:45.379, 42.24 W, 2483 MHz, 64
+2026/12/03 02:11:47.379, 42.12 W, 2483 MHz, 64
+2026/12/03 02:11:49.380, 42.81 W, 2489 MHz, 64
+2026/12/03 02:11:51.380, 42.23 W, 2483 MHz, 64
+2026/12/03 02:11:53.381, 42.28 W, 2483 MHz, 64
+2026/12/03 02:11:55.382, 42.18 W, 2483 MHz, 64
+2026/12/03 02:11:57.383, 42.15 W, 2483 MHz, 64
+2026/12/03 02:11:59.383, 42.17 W, 2483 MHz, 63
+2026/12/03 02:12:01.384, 42.07 W, 2483 MHz, 64
+2026/12/03 02:12:03.385, 42.01 W, 2483 MHz, 64
+2026/12/03 02:12:05.385, 42.09 W, 2483 MHz, 64
+2026/12/03 02:12:07.386, 42.25 W, 2483 MHz, 64
+2026/12/03 02:12:09.387, 42.27 W, 2483 MHz, 64
+2026/12/03 02:12:11.387, 42.27 W, 2483 MHz, 64
+2026/12/03 02:12:13.387, 41.94 W, 2483 MHz, 64
+2026/12/03 02:12:15.388, 42.23 W, 2489 MHz, 64
+2026/12/03 02:12:17.388, 42.12 W, 2483 MHz, 64
+2026/12/03 02:12:19.389, 42.15 W, 2483 MHz, 64
+2026/12/03 02:12:21.389, 41.88 W, 2483 MHz, 64
+2026/12/03 02:12:23.390, 42.03 W, 2483 MHz, 63
+2026/12/03 02:12:25.390, 42.15 W, 2483 MHz, 64
+2026/12/03 02:12:27.391, 42.18 W, 2483 MHz, 64
+2026/12/03 02:12:29.391, 42.15 W, 2483 MHz, 64
+2026/12/03 02:12:31.392, 42.11 W, 2483 MHz, 64
+2026/12/03 02:12:33.392, 42.17 W, 2483 MHz, 64
+2026/12/03 02:12:35.393, 42.22 W, 2483 MHz, 64
+2026/12/03 02:12:37.393, 42.31 W, 2483 MHz, 64
+2026/12/03 02:12:39.394, 42.25 W, 2483 MHz, 64
+2026/12/03 02:12:41.394, 42.34 W, 2483 MHz, 64
+2026/12/03 02:12:43.395, 42.30 W, 2483 MHz, 64
+2026/12/03 02:12:45.395, 44.62 W, 2489 MHz, 64
+2026/12/03 02:12:47.396, 42.46 W, 2489 MHz, 64
+2026/12/03 02:12:49.396, 42.25 W, 2483 MHz, 64
+2026/12/03 02:12:51.397, 42.22 W, 2489 MHz, 64
+2026/12/03 02:12:53.397, 42.31 W, 2483 MHz, 64
+2026/12/03 02:12:55.398, 42.29 W, 2489 MHz, 64
+2026/12/03 02:12:57.398, 42.13 W, 2483 MHz, 64
+2026/12/03 02:12:59.399, 42.12 W, 2483 MHz, 64
+2026/12/03 02:13:01.400, 42.34 W, 2483 MHz, 64
+2026/12/03 02:13:03.401, 42.08 W, 2483 MHz, 64
+2026/12/03 02:13:05.401, 42.37 W, 2483 MHz, 64
+2026/12/03 02:13:07.402, 42.35 W, 2483 MHz, 64
+2026/12/03 02:13:09.403, 42.39 W, 2483 MHz, 64
+2026/12/03 02:13:11.403, 42.40 W, 2483 MHz, 64
+2026/12/03 02:13:13.404, 41.84 W, 2483 MHz, 64
+2026/12/03 02:13:15.405, 41.92 W, 2483 MHz, 64
+2026/12/03 02:13:17.406, 41.68 W, 2483 MHz, 64
+2026/12/03 02:13:19.406, 41.43 W, 2483 MHz, 64
+2026/12/03 02:13:21.407, 41.84 W, 2483 MHz, 64
+2026/12/03 02:13:23.407, 41.76 W, 2483 MHz, 64
+2026/12/03 02:13:25.408, 41.26 W, 2483 MHz, 64
+2026/12/03 02:13:27.408, 41.79 W, 2483 MHz, 64
+2026/12/03 02:13:29.408, 42.15 W, 2483 MHz, 64
+2026/12/03 02:13:31.409, 41.33 W, 2483 MHz, 64
+2026/12/03 02:13:33.409, 41.62 W, 2483 MHz, 65
+2026/12/03 02:13:35.410, 41.79 W, 2483 MHz, 65
+2026/12/03 02:13:37.410, 42.02 W, 2483 MHz, 65
+2026/12/03 02:13:39.410, 41.91 W, 2483 MHz, 64
+2026/12/03 02:13:41.410, 41.60 W, 2483 MHz, 64
+2026/12/03 02:13:43.411, 61.33 W, 2476 MHz, 65
+2026/12/03 02:13:45.411, 41.17 W, 2489 MHz, 65
+2026/12/03 02:13:47.412, 41.52 W, 2483 MHz, 65
+2026/12/03 02:13:49.412, 41.97 W, 2489 MHz, 65
+2026/12/03 02:13:51.413, 41.11 W, 2483 MHz, 65
+2026/12/03 02:13:53.413, 41.27 W, 2483 MHz, 65
+2026/12/03 02:13:55.414, 42.19 W, 2483 MHz, 65
+2026/12/03 02:13:57.414, 41.79 W, 2483 MHz, 65
+2026/12/03 02:13:59.415, 41.66 W, 2483 MHz, 65
+2026/12/03 02:14:01.415, 41.38 W, 2483 MHz, 65
+2026/12/03 02:14:03.416, 41.93 W, 2483 MHz, 65
+2026/12/03 02:14:05.416, 41.88 W, 2483 MHz, 65
+2026/12/03 02:14:07.417, 41.19 W, 2483 MHz, 65
+2026/12/03 02:14:09.417, 42.59 W, 2489 MHz, 66
+2026/12/03 02:14:11.417, 42.64 W, 2483 MHz, 66
+2026/12/03 02:14:13.418, 42.30 W, 2483 MHz, 65
+2026/12/03 02:14:15.419, 42.45 W, 2483 MHz, 65
+2026/12/03 02:14:17.419, 42.44 W, 2483 MHz, 65
+2026/12/03 02:14:19.420, 41.77 W, 2483 MHz, 65
+2026/12/03 02:14:21.420, 41.98 W, 2483 MHz, 65
+2026/12/03 02:14:23.421, 41.95 W, 2483 MHz, 65
+2026/12/03 02:14:25.421, 40.76 W, 2483 MHz, 65
+2026/12/03 02:14:27.422, 41.28 W, 2483 MHz, 65
+2026/12/03 02:14:29.422, 41.81 W, 2483 MHz, 65
+2026/12/03 02:14:31.423, 42.04 W, 2483 MHz, 66
+2026/12/03 02:14:33.423, 41.71 W, 2483 MHz, 66
+2026/12/03 02:14:35.424, 41.53 W, 2483 MHz, 66
+2026/12/03 02:14:37.424, 41.47 W, 2483 MHz, 65
+2026/12/03 02:14:39.425, 41.83 W, 2483 MHz, 66
+2026/12/03 02:14:41.425, 59.78 W, 2476 MHz, 72
+2026/12/03 02:14:43.426, 42.97 W, 2483 MHz, 66
+2026/12/03 02:14:45.427, 42.50 W, 2483 MHz, 66
+2026/12/03 02:14:47.427, 43.04 W, 2483 MHz, 66
+2026/12/03 02:14:49.428, 41.60 W, 2476 MHz, 66
+2026/12/03 02:14:51.428, 42.46 W, 2483 MHz, 66
+2026/12/03 02:14:53.429, 42.67 W, 2476 MHz, 66
+2026/12/03 02:14:55.429, 41.71 W, 2476 MHz, 66
+2026/12/03 02:14:57.429, 42.49 W, 2483 MHz, 67
+2026/12/03 02:14:59.430, 42.11 W, 2476 MHz, 66
+2026/12/03 02:15:01.430, 42.58 W, 2476 MHz, 66
+2026/12/03 02:15:03.431, 41.96 W, 2476 MHz, 65
+2026/12/03 02:15:05.432, 42.36 W, 2483 MHz, 66
+2026/12/03 02:15:07.432, 42.63 W, 2483 MHz, 66
+2026/12/03 02:15:09.433, 41.78 W, 2476 MHz, 65
+2026/12/03 02:15:11.433, 41.97 W, 2476 MHz, 66
+2026/12/03 02:15:13.433, 42.41 W, 2476 MHz, 66
+2026/12/03 02:15:15.434, 42.71 W, 2476 MHz, 66
+2026/12/03 02:15:17.435, 42.31 W, 2483 MHz, 65
+2026/12/03 02:15:19.435, 41.86 W, 2476 MHz, 66
+2026/12/03 02:15:21.436, 41.77 W, 2483 MHz, 66
+2026/12/03 02:15:23.436, 41.45 W, 2476 MHz, 66
+2026/12/03 02:15:25.437, 42.61 W, 2476 MHz, 66
+2026/12/03 02:15:27.437, 42.48 W, 2476 MHz, 66
+2026/12/03 02:15:29.438, 41.98 W, 2476 MHz, 66
+2026/12/03 02:15:31.438, 42.46 W, 2483 MHz, 66
+2026/12/03 02:15:33.439, 41.08 W, 2476 MHz, 66
+2026/12/03 02:15:35.439, 41.56 W, 2483 MHz, 65
+2026/12/03 02:15:37.440, 41.98 W, 2476 MHz, 66
+2026/12/03 02:15:39.441, 42.65 W, 2476 MHz, 66
+2026/12/03 02:15:41.441, 42.06 W, 2476 MHz, 66
+2026/12/03 02:15:43.442, 42.59 W, 2483 MHz, 66
+2026/12/03 02:15:45.443, 42.34 W, 2476 MHz, 66
+2026/12/03 02:15:47.443, 40.65 W, 2483 MHz, 65
+2026/12/03 02:15:49.444, 41.80 W, 2483 MHz, 65
+2026/12/03 02:15:51.444, 42.59 W, 2483 MHz, 66
+2026/12/03 02:15:53.445, 42.73 W, 2476 MHz, 65
+2026/12/03 02:15:55.445, 42.69 W, 2476 MHz, 65
+2026/12/03 02:15:57.446, 42.01 W, 2476 MHz, 65
+2026/12/03 02:15:59.446, 42.69 W, 2476 MHz, 65
+2026/12/03 02:16:01.447, 42.70 W, 2476 MHz, 65
+2026/12/03 02:16:03.448, 42.69 W, 2476 MHz, 65
+2026/12/03 02:16:05.448, 66.68 W, 2476 MHz, 72
+2026/12/03 02:16:07.449, 43.66 W, 2483 MHz, 65
+2026/12/03 02:16:09.450, 43.48 W, 2483 MHz, 65
+2026/12/03 02:16:11.450, 43.56 W, 2483 MHz, 65
+2026/12/03 02:16:13.451, 43.27 W, 2483 MHz, 65
+2026/12/03 02:16:15.451, 43.08 W, 2483 MHz, 65
+2026/12/03 02:16:17.451, 43.06 W, 2483 MHz, 65
+2026/12/03 02:16:19.452, 42.93 W, 2483 MHz, 65
+2026/12/03 02:16:21.452, 42.82 W, 2476 MHz, 65
+2026/12/03 02:16:23.453, 42.83 W, 2476 MHz, 65
+2026/12/03 02:16:25.454, 42.80 W, 2476 MHz, 65
+2026/12/03 02:16:27.455, 42.78 W, 2476 MHz, 65
+2026/12/03 02:16:29.455, 42.73 W, 2476 MHz, 65
+2026/12/03 02:16:31.455, 42.71 W, 2476 MHz, 65
+2026/12/03 02:16:33.456, 42.56 W, 2476 MHz, 65
+2026/12/03 02:16:35.457, 42.79 W, 2483 MHz, 65
+2026/12/03 02:16:37.458, 42.46 W, 2476 MHz, 65
+2026/12/03 02:16:39.458, 42.67 W, 2483 MHz, 65
+2026/12/03 02:16:41.459, 42.79 W, 2483 MHz, 65
+2026/12/03 02:16:43.459, 42.62 W, 2476 MHz, 65
+2026/12/03 02:16:45.460, 42.80 W, 2483 MHz, 65
+2026/12/03 02:16:47.461, 42.61 W, 2483 MHz, 65
+2026/12/03 02:16:49.462, 42.53 W, 2483 MHz, 65
+2026/12/03 02:16:51.462, 42.48 W, 2476 MHz, 65
+2026/12/03 02:16:53.463, 42.74 W, 2476 MHz, 65
+2026/12/03 02:16:55.464, 42.63 W, 2476 MHz, 64
+2026/12/03 02:16:57.464, 42.43 W, 2476 MHz, 64
+2026/12/03 02:16:59.465, 42.55 W, 2476 MHz, 65
+2026/12/03 02:17:01.465, 42.64 W, 2476 MHz, 64
+2026/12/03 02:17:03.466, 42.58 W, 2476 MHz, 64
+2026/12/03 02:17:05.467, 42.47 W, 2476 MHz, 64
+2026/12/03 02:17:07.467, 42.50 W, 2483 MHz, 64
+2026/12/03 02:17:09.468, 42.45 W, 2476 MHz, 64
+2026/12/03 02:17:11.469, 42.53 W, 2476 MHz, 64
+2026/12/03 02:17:13.469, 42.48 W, 2476 MHz, 64
+2026/12/03 02:17:15.470, 42.53 W, 2476 MHz, 64
+2026/12/03 02:17:17.471, 42.49 W, 2476 MHz, 64
+2026/12/03 02:17:19.472, 42.61 W, 2476 MHz, 64
+2026/12/03 02:17:21.473, 42.54 W, 2476 MHz, 64
+2026/12/03 02:17:23.474, 42.51 W, 2483 MHz, 64
+2026/12/03 02:17:25.475, 42.51 W, 2476 MHz, 64
+2026/12/03 02:17:27.475, 42.12 W, 2483 MHz, 64
+2026/12/03 02:17:29.477, 55.81 W, 2483 MHz, 65
+2026/12/03 02:17:31.478, 43.31 W, 2483 MHz, 64
+2026/12/03 02:17:33.479, 43.40 W, 2483 MHz, 64
+2026/12/03 02:17:35.479, 42.82 W, 2483 MHz, 64
+2026/12/03 02:17:37.480, 42.84 W, 2483 MHz, 64
+2026/12/03 02:17:39.480, 42.81 W, 2483 MHz, 64
+2026/12/03 02:17:41.481, 42.63 W, 2476 MHz, 64
+2026/12/03 02:17:43.481, 42.68 W, 2476 MHz, 64
+2026/12/03 02:17:45.482, 42.77 W, 2476 MHz, 64
+2026/12/03 02:17:47.482, 42.68 W, 2476 MHz, 64
+2026/12/03 02:17:49.483, 42.65 W, 2476 MHz, 64
+2026/12/03 02:17:51.483, 42.55 W, 2476 MHz, 64
+2026/12/03 02:17:53.484, 42.48 W, 2476 MHz, 64
+2026/12/03 02:17:55.484, 42.63 W, 2476 MHz, 64
+2026/12/03 02:17:57.484, 42.52 W, 2476 MHz, 64
+2026/12/03 02:17:59.485, 42.60 W, 2476 MHz, 64
+2026/12/03 02:18:01.486, 42.59 W, 2476 MHz, 64
+2026/12/03 02:18:03.486, 42.68 W, 2476 MHz, 64
+2026/12/03 02:18:05.486, 42.59 W, 2476 MHz, 65
+2026/12/03 02:18:07.487, 42.66 W, 2483 MHz, 64
+2026/12/03 02:18:09.488, 42.48 W, 2476 MHz, 64
+2026/12/03 02:18:11.488, 42.60 W, 2483 MHz, 64
+2026/12/03 02:18:13.489, 42.64 W, 2483 MHz, 64
+2026/12/03 02:18:15.489, 42.54 W, 2476 MHz, 64
+2026/12/03 02:18:17.490, 42.51 W, 2476 MHz, 64
+2026/12/03 02:18:19.490, 42.53 W, 2476 MHz, 64
+2026/12/03 02:18:21.491, 42.60 W, 2476 MHz, 64
+2026/12/03 02:18:23.492, 42.61 W, 2476 MHz, 64
+2026/12/03 02:18:25.493, 42.51 W, 2476 MHz, 64
+2026/12/03 02:18:27.493, 42.51 W, 2476 MHz, 64
+2026/12/03 02:18:29.494, 42.56 W, 2476 MHz, 64
+2026/12/03 02:18:31.495, 42.61 W, 2483 MHz, 64
+2026/12/03 02:18:33.496, 42.40 W, 2476 MHz, 64
+2026/12/03 02:18:35.496, 42.48 W, 2483 MHz, 64
+2026/12/03 02:18:37.497, 42.50 W, 2476 MHz, 64
+2026/12/03 02:18:39.498, 42.50 W, 2476 MHz, 64
+2026/12/03 02:18:41.498, 42.43 W, 2476 MHz, 64
+2026/12/03 02:18:43.499, 42.59 W, 2476 MHz, 64
+2026/12/03 02:18:45.499, 42.51 W, 2483 MHz, 64
+2026/12/03 02:18:47.500, 42.37 W, 2476 MHz, 64
+2026/12/03 02:18:49.500, 77.91 W, 2470 MHz, 70
+2026/12/03 02:18:51.501, 43.41 W, 2483 MHz, 64
+2026/12/03 02:18:53.502, 42.78 W, 2483 MHz, 64
+2026/12/03 02:18:55.503, 43.16 W, 2483 MHz, 64
+2026/12/03 02:18:57.504, 42.92 W, 2483 MHz, 64
+2026/12/03 02:18:59.504, 42.77 W, 2483 MHz, 64
+2026/12/03 02:19:01.505, 42.66 W, 2483 MHz, 64
+2026/12/03 02:19:03.505, 42.58 W, 2483 MHz, 65
+2026/12/03 02:19:05.506, 42.69 W, 2476 MHz, 64
+2026/12/03 02:19:07.506, 42.73 W, 2476 MHz, 64
+2026/12/03 02:19:09.507, 42.49 W, 2483 MHz, 64
+2026/12/03 02:19:11.507, 42.48 W, 2476 MHz, 64
+2026/12/03 02:19:13.508, 42.55 W, 2476 MHz, 64
+2026/12/03 02:19:15.508, 42.60 W, 2476 MHz, 64
+2026/12/03 02:19:17.509, 42.49 W, 2476 MHz, 64
+2026/12/03 02:19:19.509, 42.46 W, 2476 MHz, 64
+2026/12/03 02:19:21.509, 42.48 W, 2476 MHz, 64
+2026/12/03 02:19:23.510, 42.54 W, 2476 MHz, 64
+2026/12/03 02:19:25.510, 42.71 W, 2476 MHz, 64
+2026/12/03 02:19:27.510, 42.60 W, 2483 MHz, 64
+2026/12/03 02:19:29.511, 42.44 W, 2476 MHz, 64
+2026/12/03 02:19:31.511, 42.44 W, 2476 MHz, 64
+2026/12/03 02:19:33.512, 42.42 W, 2476 MHz, 64
+2026/12/03 02:19:35.513, 42.42 W, 2476 MHz, 64
+2026/12/03 02:19:37.513, 42.31 W, 2476 MHz, 64
+2026/12/03 02:19:39.513, 42.41 W, 2483 MHz, 64
+2026/12/03 02:19:41.514, 42.42 W, 2476 MHz, 64
+2026/12/03 02:19:43.515, 42.45 W, 2476 MHz, 64
+2026/12/03 02:19:45.515, 42.36 W, 2476 MHz, 64
+2026/12/03 02:19:47.516, 42.33 W, 2476 MHz, 64
+2026/12/03 02:19:49.516, 42.33 W, 2476 MHz, 64
+2026/12/03 02:19:51.517, 42.42 W, 2476 MHz, 64
+2026/12/03 02:19:53.517, 42.21 W, 2476 MHz, 64
+2026/12/03 02:19:55.518, 42.36 W, 2483 MHz, 64
+2026/12/03 02:19:57.518, 42.32 W, 2476 MHz, 64
+2026/12/03 02:19:59.518, 42.35 W, 2476 MHz, 64
+2026/12/03 02:20:01.519, 42.36 W, 2476 MHz, 64
+2026/12/03 02:20:03.520, 42.36 W, 2476 MHz, 64
+2026/12/03 02:20:05.520, 42.28 W, 2476 MHz, 64
+2026/12/03 02:20:07.521, 42.42 W, 2476 MHz, 64
+2026/12/03 02:20:09.522, 42.30 W, 2483 MHz, 64
+2026/12/03 02:20:11.522, 44.29 W, 2476 MHz, 64
+2026/12/03 02:20:13.522, 79.31 W, 2476 MHz, 68
+2026/12/03 02:20:15.523, 47.02 W, 2483 MHz, 65
+2026/12/03 02:20:17.524, 46.07 W, 2476 MHz, 65
+2026/12/03 02:20:19.524, 46.51 W, 2483 MHz, 65
+2026/12/03 02:20:21.525, 46.61 W, 2476 MHz, 65
+2026/12/03 02:20:23.525, 45.74 W, 2476 MHz, 65
+2026/12/03 02:20:25.525, 45.44 W, 2476 MHz, 65
+2026/12/03 02:20:27.526, 45.10 W, 2476 MHz, 65
+2026/12/03 02:20:29.526, 45.32 W, 2476 MHz, 65
+2026/12/03 02:20:31.526, 45.00 W, 2476 MHz, 65
+2026/12/03 02:20:33.527, 44.89 W, 2476 MHz, 65
+2026/12/03 02:20:35.527, 44.95 W, 2476 MHz, 65
+2026/12/03 02:20:37.527, 44.76 W, 2476 MHz, 65
+2026/12/03 02:20:39.528, 44.55 W, 2476 MHz, 65
+2026/12/03 02:20:41.528, 44.55 W, 2476 MHz, 64
+2026/12/03 02:20:43.529, 44.69 W, 2476 MHz, 65
+2026/12/03 02:20:45.529, 44.77 W, 2476 MHz, 65
+2026/12/03 02:20:47.530, 44.95 W, 2476 MHz, 65
+2026/12/03 02:20:49.530, 44.55 W, 2476 MHz, 64
+2026/12/03 02:20:51.531, 44.53 W, 2476 MHz, 65
+2026/12/03 02:20:53.531, 44.90 W, 2476 MHz, 64
+2026/12/03 02:20:55.531, 44.78 W, 2476 MHz, 64
+2026/12/03 02:20:57.532, 44.79 W, 2476 MHz, 65
+2026/12/03 02:20:59.532, 44.51 W, 2476 MHz, 64
+2026/12/03 02:21:01.533, 44.74 W, 2476 MHz, 65
+2026/12/03 02:21:03.533, 44.37 W, 2476 MHz, 64
+2026/12/03 02:21:05.533, 44.22 W, 2476 MHz, 64
+2026/12/03 02:21:07.534, 44.34 W, 2476 MHz, 65
+2026/12/03 02:21:09.535, 44.20 W, 2476 MHz, 64
+2026/12/03 02:21:11.535, 44.05 W, 2476 MHz, 64
+2026/12/03 02:21:13.535, 44.33 W, 2476 MHz, 64
+2026/12/03 02:21:15.536, 44.14 W, 2476 MHz, 64
+2026/12/03 02:21:17.536, 44.12 W, 2476 MHz, 64
+2026/12/03 02:21:19.537, 44.16 W, 2476 MHz, 64
+2026/12/03 02:21:21.537, 44.06 W, 2470 MHz, 64
+2026/12/03 02:21:23.538, 44.25 W, 2476 MHz, 64
+2026/12/03 02:21:25.538, 44.12 W, 2476 MHz, 64
+2026/12/03 02:21:27.538, 43.97 W, 2476 MHz, 64
+2026/12/03 02:21:29.538, 44.25 W, 2476 MHz, 64
+2026/12/03 02:21:31.539, 44.12 W, 2476 MHz, 64
+2026/12/03 02:21:33.539, 44.13 W, 2476 MHz, 64
+2026/12/03 02:21:35.540, 44.01 W, 2476 MHz, 64
+2026/12/03 02:21:37.540, 44.02 W, 2476 MHz, 64
+2026/12/03 02:21:39.540, 43.95 W, 2470 MHz, 64
+2026/12/03 02:21:41.541, 44.14 W, 2476 MHz, 64
+2026/12/03 02:21:43.541, 43.95 W, 2476 MHz, 65
+2026/12/03 02:21:45.542, 44.01 W, 2476 MHz, 64
+2026/12/03 02:21:47.542, 44.18 W, 2476 MHz, 65
+2026/12/03 02:21:49.542, 44.20 W, 2476 MHz, 65
+2026/12/03 02:21:51.543, 43.93 W, 2476 MHz, 65
+2026/12/03 02:21:53.543, 44.17 W, 2476 MHz, 65
+2026/12/03 02:21:55.544, 43.98 W, 2476 MHz, 65
+2026/12/03 02:21:57.544, 44.17 W, 2470 MHz, 65
+2026/12/03 02:21:59.545, 57.30 W, 2483 MHz, 71
+2026/12/03 02:22:01.546, 44.05 W, 2483 MHz, 65
+2026/12/03 02:22:03.546, 43.18 W, 2483 MHz, 65
+2026/12/03 02:22:05.547, 43.28 W, 2483 MHz, 65
+2026/12/03 02:22:07.547, 43.07 W, 2483 MHz, 65
+2026/12/03 02:22:09.548, 42.89 W, 2483 MHz, 65
+2026/12/03 02:22:11.549, 42.83 W, 2476 MHz, 65
+2026/12/03 02:22:13.549, 42.89 W, 2483 MHz, 65
+2026/12/03 02:22:15.550, 42.90 W, 2483 MHz, 65
+2026/12/03 02:22:17.550, 42.76 W, 2483 MHz, 65
+2026/12/03 02:22:19.551, 42.59 W, 2476 MHz, 65
+2026/12/03 02:22:21.551, 42.73 W, 2483 MHz, 65
+2026/12/03 02:22:23.552, 42.79 W, 2483 MHz, 65
+2026/12/03 02:22:25.552, 42.78 W, 2483 MHz, 65
+2026/12/03 02:22:27.553, 42.74 W, 2476 MHz, 64
+2026/12/03 02:22:29.554, 42.69 W, 2483 MHz, 64
+2026/12/03 02:22:31.555, 42.79 W, 2483 MHz, 64
+2026/12/03 02:22:33.556, 42.72 W, 2476 MHz, 64
+2026/12/03 02:22:35.556, 42.70 W, 2476 MHz, 64
+2026/12/03 02:22:37.557, 42.63 W, 2476 MHz, 64
+2026/12/03 02:22:39.558, 42.33 W, 2483 MHz, 64
+2026/12/03 02:22:41.559, 42.55 W, 2483 MHz, 64
+2026/12/03 02:22:43.561, 42.54 W, 2483 MHz, 64
+2026/12/03 02:22:45.562, 42.56 W, 2476 MHz, 64
+2026/12/03 02:22:47.563, 42.48 W, 2476 MHz, 64
+2026/12/03 02:22:49.563, 42.52 W, 2476 MHz, 64
+2026/12/03 02:22:51.564, 42.35 W, 2476 MHz, 65
+2026/12/03 02:22:53.565, 42.28 W, 2476 MHz, 64
+2026/12/03 02:22:55.566, 42.30 W, 2476 MHz, 64
+2026/12/03 02:22:57.566, 41.79 W, 2483 MHz, 64
+2026/12/03 02:22:59.567, 41.36 W, 2476 MHz, 65
+2026/12/03 02:23:01.567, 41.72 W, 2483 MHz, 65
+2026/12/03 02:23:03.567, 42.00 W, 2476 MHz, 65
+2026/12/03 02:23:05.568, 41.45 W, 2476 MHz, 64
+2026/12/03 02:23:07.568, 42.11 W, 2476 MHz, 65
+2026/12/03 02:23:09.569, 41.59 W, 2476 MHz, 65
+2026/12/03 02:23:11.569, 42.07 W, 2476 MHz, 65
+2026/12/03 02:23:13.570, 42.11 W, 2476 MHz, 65
+2026/12/03 02:23:15.570, 41.69 W, 2476 MHz, 65
+2026/12/03 02:23:17.571, 42.28 W, 2476 MHz, 65
+2026/12/03 02:23:19.571, 42.54 W, 2476 MHz, 65
+2026/12/03 02:23:21.572, 81.43 W, 2463 MHz, 72
+2026/12/03 02:23:23.572, 50.23 W, 2483 MHz, 67
+2026/12/03 02:23:25.572, 46.57 W, 2476 MHz, 66
+2026/12/03 02:23:27.573, 45.41 W, 2483 MHz, 66
+2026/12/03 02:23:29.573, 45.66 W, 2476 MHz, 66
+2026/12/03 02:23:31.574, 45.50 W, 2476 MHz, 66
+2026/12/03 02:23:33.574, 45.25 W, 2476 MHz, 66
+2026/12/03 02:23:35.575, 44.52 W, 2476 MHz, 66
+2026/12/03 02:23:37.575, 45.33 W, 2476 MHz, 66
+2026/12/03 02:23:39.576, 45.07 W, 2476 MHz, 66
+2026/12/03 02:23:41.576, 44.62 W, 2470 MHz, 66
+2026/12/03 02:23:43.577, 44.65 W, 2476 MHz, 66
+2026/12/03 02:23:45.578, 43.90 W, 2476 MHz, 66
+2026/12/03 02:23:47.579, 44.58 W, 2476 MHz, 66
+2026/12/03 02:23:49.579, 44.44 W, 2476 MHz, 66
+2026/12/03 02:23:51.580, 43.49 W, 2476 MHz, 66
+2026/12/03 02:23:53.580, 44.41 W, 2476 MHz, 66
+2026/12/03 02:23:55.581, 44.63 W, 2476 MHz, 66
+2026/12/03 02:23:57.581, 44.04 W, 2476 MHz, 66
+2026/12/03 02:23:59.582, 44.62 W, 2476 MHz, 66
+2026/12/03 02:24:01.582, 44.59 W, 2476 MHz, 66
+2026/12/03 02:24:03.583, 44.73 W, 2476 MHz, 66
+2026/12/03 02:24:05.583, 45.07 W, 2476 MHz, 66
+2026/12/03 02:24:07.584, 44.77 W, 2476 MHz, 66
+2026/12/03 02:24:09.584, 45.18 W, 2476 MHz, 66
+2026/12/03 02:24:11.585, 44.85 W, 2476 MHz, 66
+2026/12/03 02:24:13.585, 45.10 W, 2476 MHz, 66
+2026/12/03 02:24:15.586, 44.72 W, 2476 MHz, 66
+2026/12/03 02:24:17.586, 44.72 W, 2476 MHz, 65
+2026/12/03 02:24:19.587, 44.49 W, 2476 MHz, 65
+2026/12/03 02:24:21.587, 44.63 W, 2476 MHz, 65
+2026/12/03 02:24:23.587, 44.53 W, 2476 MHz, 65
+2026/12/03 02:24:25.588, 44.19 W, 2476 MHz, 65
+2026/12/03 02:24:27.589, 44.28 W, 2470 MHz, 65
+2026/12/03 02:24:29.589, 44.35 W, 2476 MHz, 65
+2026/12/03 02:24:31.589, 44.60 W, 2476 MHz, 65
+2026/12/03 02:24:33.590, 44.19 W, 2476 MHz, 65
+2026/12/03 02:24:35.590, 44.14 W, 2476 MHz, 65
+2026/12/03 02:24:37.591, 44.06 W, 2470 MHz, 65
+2026/12/03 02:24:39.591, 43.94 W, 2476 MHz, 65
+2026/12/03 02:24:41.592, 44.08 W, 2470 MHz, 65
+2026/12/03 02:24:43.592, 44.05 W, 2476 MHz, 65
+2026/12/03 02:24:45.593, 44.38 W, 2476 MHz, 65
+2026/12/03 02:24:47.593, 44.40 W, 2476 MHz, 65
+2026/12/03 02:24:49.593, 44.34 W, 2476 MHz, 65
+2026/12/03 02:24:51.594, 44.13 W, 2476 MHz, 65
+2026/12/03 02:24:53.595, 44.20 W, 2470 MHz, 65
+2026/12/03 02:24:55.595, 44.19 W, 2470 MHz, 65
+2026/12/03 02:24:57.595, 44.02 W, 2476 MHz, 65
+2026/12/03 02:24:59.596, 44.06 W, 2476 MHz, 65
+2026/12/03 02:25:01.596, 44.12 W, 2476 MHz, 65
+2026/12/03 02:25:03.597, 44.03 W, 2470 MHz, 65
+2026/12/03 02:25:05.597, 44.21 W, 2476 MHz, 65
+2026/12/03 02:25:07.597, 43.95 W, 2476 MHz, 65
+2026/12/03 02:25:09.598, 46.77 W, 2476 MHz, 67
+2026/12/03 02:25:11.598, 47.47 W, 2483 MHz, 65
+2026/12/03 02:25:13.599, 43.19 W, 2483 MHz, 65
+2026/12/03 02:25:15.599, 43.10 W, 2483 MHz, 65
+2026/12/03 02:25:17.600, 43.03 W, 2483 MHz, 65
+2026/12/03 02:25:19.600, 42.75 W, 2476 MHz, 65
+2026/12/03 02:25:21.601, 42.87 W, 2483 MHz, 65
+2026/12/03 02:25:23.601, 42.59 W, 2483 MHz, 65
+2026/12/03 02:25:25.602, 42.72 W, 2483 MHz, 65
+2026/12/03 02:25:27.602, 42.75 W, 2483 MHz, 65
+2026/12/03 02:25:29.603, 42.72 W, 2476 MHz, 65
+2026/12/03 02:25:31.603, 42.64 W, 2476 MHz, 65
+2026/12/03 02:25:33.603, 42.60 W, 2476 MHz, 65
+2026/12/03 02:25:35.604, 42.65 W, 2476 MHz, 65
+2026/12/03 02:25:37.604, 42.57 W, 2476 MHz, 64
+2026/12/03 02:25:39.605, 42.60 W, 2476 MHz, 65
+2026/12/03 02:25:41.605, 42.64 W, 2483 MHz, 64
+2026/12/03 02:25:43.606, 42.53 W, 2476 MHz, 64
+2026/12/03 02:25:45.606, 42.26 W, 2476 MHz, 65
+2026/12/03 02:25:47.607, 42.63 W, 2476 MHz, 65
+2026/12/03 02:25:49.607, 42.65 W, 2476 MHz, 64
+2026/12/03 02:25:51.607, 42.59 W, 2476 MHz, 64
+2026/12/03 02:25:53.608, 42.55 W, 2476 MHz, 64
+2026/12/03 02:25:55.608, 42.56 W, 2483 MHz, 64
+2026/12/03 02:25:57.609, 42.47 W, 2476 MHz, 64
+2026/12/03 02:25:59.609, 42.61 W, 2476 MHz, 64
+2026/12/03 02:26:01.610, 42.52 W, 2476 MHz, 64
+2026/12/03 02:26:03.610, 42.47 W, 2476 MHz, 64
+2026/12/03 02:26:05.611, 42.47 W, 2476 MHz, 64
+2026/12/03 02:26:07.611, 42.56 W, 2476 MHz, 64
+2026/12/03 02:26:09.612, 42.51 W, 2476 MHz, 64
+2026/12/03 02:26:11.612, 42.51 W, 2476 MHz, 64
+2026/12/03 02:26:13.613, 42.42 W, 2476 MHz, 64
+2026/12/03 02:26:15.613, 42.53 W, 2483 MHz, 64
+2026/12/03 02:26:17.614, 42.62 W, 2483 MHz, 64
+2026/12/03 02:26:19.614, 42.41 W, 2476 MHz, 64
+2026/12/03 02:26:21.614, 42.40 W, 2483 MHz, 64
+2026/12/03 02:26:23.615, 42.43 W, 2476 MHz, 64
+2026/12/03 02:26:25.615, 42.50 W, 2483 MHz, 64
+2026/12/03 02:26:27.616, 42.45 W, 2476 MHz, 64
+2026/12/03 02:26:29.616, 42.46 W, 2476 MHz, 64
+
+### server log: draft acceptance lines, then the first lines of the log
+(APIServer pid=1) INFO 12-03 02:24:34 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 294.4 tokens/s, Running: 64 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 10.2%
+(APIServer pid=1) INFO 12-03 02:24:44 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 288.0 tokens/s, Running: 64 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 10.5%
+(APIServer pid=1) INFO 12-03 02:24:54 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 294.1 tokens/s, Running: 64 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 11.3%
+(APIServer pid=1) INFO 12-03 02:25:04 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 281.6 tokens/s, Running: 64 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 12.0%
+(APIServer pid=1) INFO 12-03 02:25:14 [loggers.py:347] Engine 000: Avg prompt throughput: 370.7 tokens/s, Avg generation throughput: 259.2 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 64 reqs, GPU KV cache usage: 2.8%
+(APIServer pid=1) INFO 12-03 02:25:24 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 224.0 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 3.2%
+(APIServer pid=1) INFO 12-03 02:25:34 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 207.9 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 3.7%
+(APIServer pid=1) INFO 12-03 02:25:44 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 195.2 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 4.2%
+(APIServer pid=1) INFO 12-03 02:25:54 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 195.1 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 4.6%
+(APIServer pid=1) INFO 12-03 02:26:04 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 195.2 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 5.1%
+(APIServer pid=1) INFO 12-03 02:26:14 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 188.8 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 5.6%
+(APIServer pid=1) INFO 12-03 02:26:24 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 195.1 tokens/s, Running: 32 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 5.9%
